@@ -1,0 +1,151 @@
+"use client";
+
+import { useState, FormEvent } from "react";
+
+export default function ContactSection() {
+  const [firstName, setFirstName] = useState("");
+  const [email, setEmail] = useState("");
+  const [phone, setPhone] = useState("");
+  const [message, setMessage] = useState("");
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    if (!firstName.trim() || !email.trim() || !phone.trim()) return;
+    setSubmitted(true);
+  };
+
+  return (
+    <section className="w-full bg-white py-5 sm:py-6 px-1 sm:px-2">
+      <div className="w-full flex flex-col lg:flex-row items-stretch gap-3 lg:gap-4">
+        {/* Left Side: Full Image Matched to Form Height */}
+        <div className="w-full lg:w-[45%] h-64 sm:h-72 lg:h-[395px] flex items-center justify-center bg-white  p-2 overflow-hidden">
+          <img
+            src="/image/contactus1.jpg"
+            alt="Hair Wash & Care Steps"
+            className="max-w-full max-h-full w-auto h-auto object-contain brightness-105 contrast-105 block select-none"
+          />
+        </div>
+
+        {/* Right Side: Contact Us Form Matched to Same Height */}
+        <div className="w-full lg:w-[55%] lg:h-[395px] flex flex-col justify-between bg-[#f7f7f7] p-4 sm:p-5 border border-[#ece5dd]">
+          <h2 className="inline-block w-fit bg-[#b89f56] text-white font-[family-name:var(--font-cormorant)] text-xl sm:text-2xl font-semibold px-3 py-0.5 mb-2.5">
+            Contact Us
+          </h2>
+
+          <form onSubmit={handleSubmit} className="space-y-2 flex-1 flex flex-col justify-between">
+            {/* First Name */}
+            <div>
+              <label
+                htmlFor="firstName"
+                className="block text-xs font-medium text-[#555555] mb-0.5"
+              >
+                First Name <span className="text-red-500">*</span>
+              </label>
+              <input
+                id="firstName"
+                type="text"
+                required
+                value={firstName}
+                onChange={(e) => {
+                  setFirstName(e.target.value);
+                  setSubmitted(false);
+                }}
+                className="w-full bg-transparent border-b border-[#b8b8b8] focus:border-[#a89046] py-0.5 text-xs sm:text-sm text-[#2b211d] outline-none transition-colors"
+              />
+            </div>
+
+            {/* Email Address */}
+            <div>
+              <label
+                htmlFor="email"
+                className="block text-xs font-medium text-[#555555] mb-0.5"
+              >
+                Email Address <span className="text-red-500">*</span>
+              </label>
+              <input
+                id="email"
+                type="email"
+                required
+                value={email}
+                onChange={(e) => {
+                  setEmail(e.target.value);
+                  setSubmitted(false);
+                }}
+                className="w-full bg-transparent border-b border-[#b8b8b8] focus:border-[#a89046] py-0.5 text-xs sm:text-sm text-[#2b211d] outline-none transition-colors"
+              />
+            </div>
+
+            {/* Phone Number */}
+            <div>
+              <label
+                htmlFor="phone"
+                className="block text-xs font-medium text-[#555555] mb-0.5"
+              >
+                Phone Number <span className="text-red-500">*</span>
+              </label>
+              <input
+                id="phone"
+                type="tel"
+                required
+                maxLength={10}
+                value={phone}
+                onChange={(e) => {
+                  const digitsOnly = e.target.value
+                    .replace(/\D/g, "")
+                    .slice(0, 10);
+                  setPhone(digitsOnly);
+                  setSubmitted(false);
+                }}
+                className="w-full bg-transparent border-b border-[#b8b8b8] focus:border-[#a89046] py-0.5 text-xs sm:text-sm text-[#2b211d] outline-none transition-colors"
+              />
+              <div className="text-right text-[10px] text-[#666666]">
+                {phone.length} / 10
+              </div>
+            </div>
+
+            {/* Message */}
+            <div>
+              <label
+                htmlFor="message"
+                className="block text-xs font-medium text-[#555555] mb-0.5"
+              >
+                Message
+              </label>
+              <textarea
+                id="message"
+                rows={1}
+                maxLength={180}
+                value={message}
+                onChange={(e) => {
+                  setMessage(e.target.value.slice(0, 180));
+                  setSubmitted(false);
+                }}
+                className="w-full bg-transparent border-b border-[#b8b8b8] focus:border-[#a89046] py-0.5 text-xs sm:text-sm text-[#2b211d] outline-none resize-none transition-colors"
+              />
+              <div className="text-right text-[10px] text-[#666666]">
+                {message.length} / 180
+              </div>
+            </div>
+
+            {/* Submit Button & Confirmation */}
+            <div className="pt-1 flex flex-wrap items-center gap-3">
+              <button
+                type="submit"
+                className="bg-[#563d33] text-white px-5 py-1.5 text-xs font-semibold hover:bg-[#3e2b24] transition-colors cursor-pointer"
+              >
+                Send Message
+              </button>
+
+              {submitted && (
+                <span className="text-xs font-medium text-[#563d33]">
+                  Thank you! Your inquiry has been recorded.
+                </span>
+              )}
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  );
+}
