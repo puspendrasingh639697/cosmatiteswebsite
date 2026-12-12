@@ -51,43 +51,59 @@ const faqs = [
 ];
 
 export default function FaqSection() {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const [openIndex, setOpenIndex] = useState(0);
 
-  const handleToggle = (index: number) => {
+  const handleToggle = (index) => {
     setOpenIndex((prev) => (prev === index ? null : index));
   };
 
   return (
-    <section className="w-full bg-white py-12 sm:py-16 px-4 sm:px-6 lg:px-8 border-t border-[#efe4dc]">
-      <div className="max-w-5xl mx-auto">
-        <h2 className="text-center font-[family-name:var(--font-cormorant)] text-3xl sm:text-4xl lg:text-[42px] font-semibold text-[#a89046] mb-8 sm:mb-10">
-          Frequently Asked Questions
-        </h2>
+    <section
+      id="faq-section"
+      aria-labelledby="faq-section-heading"
+      className="w-full scroll-mt-0  bg-[#F8F5EF] px-5 py-12 font-[family-name:var(--font-jakarta),sans-serif] sm:px-8 sm:py-16 lg:px-12"
+    >
+      <div className="mx-auto max-w-5xl">
+        <div className="mb-8 text-center sm:mb-10">
+          
+          <h2
+            id="faq-section-heading"
+            className="mt-1.5 font-[family-name:var(--font-cormorant),serif] text-3xl font-semibold leading-[1.15] text-[#00583F] sm:text-4xl lg:text-[42px]"
+          >
+            Frequently Asked <span className="text-[#D6B65C]">Questions</span>
+          </h2>
+          <div className="mx-auto mt-2.5 h-[2px] w-16 rounded-full bg-[#D6B65C]" />
+        </div>
 
-        <div className="border border-[#e6e0d8] divide-y divide-[#e6e0d8] bg-white">
+        <div className="divide-y divide-[#E8DCD0] overflow-hidden rounded-lg border border-[#E8DCD0] bg-white shadow-xs">
           {faqs.map((faq, index) => {
             const isOpen = openIndex === index;
 
             return (
-              <div key={faq.question} className="w-full">
+              <div
+                key={faq.question}
+                className={`w-full transition-colors ${
+                  isOpen ? "bg-[#F8F5EF]/60" : "bg-white"
+                }`}
+              >
                 <button
                   type="button"
                   onClick={() => handleToggle(index)}
                   aria-expanded={isOpen}
-                  className="w-full flex items-center gap-3 px-4 sm:px-5 py-4 text-left bg-white hover:bg-[#fcfaf8] transition-colors cursor-pointer"
+                  className="flex w-full cursor-pointer items-center gap-3 px-4 py-4 text-left transition-colors hover:bg-[#F8F5EF] sm:px-5"
                 >
                   <span
                     aria-hidden="true"
-                    className={`text-base sm:text-lg font-semibold leading-none select-none ${
-                      isOpen ? "text-[#a89046]" : "text-[#2b211d]"
+                    className={`text-base font-semibold leading-none select-none sm:text-lg ${
+                      isOpen ? "text-[#D6B65C]" : "text-[#00583F]"
                     }`}
                   >
                     {isOpen ? "−" : "+"}
                   </span>
 
                   <span
-                    className={`text-sm sm:text-[15px] font-semibold leading-snug ${
-                      isOpen ? "text-[#a89046]" : "text-[#2b211d]"
+                    className={`text-sm font-semibold leading-snug sm:text-[15px] ${
+                      isOpen ? "text-[#00583F]" : "text-[#263C32]"
                     }`}
                   >
                     {faq.question}
@@ -95,8 +111,8 @@ export default function FaqSection() {
                 </button>
 
                 {isOpen && (
-                  <div className="px-4 sm:px-5 pb-5 pt-2.5 border-t border-[#ece6de] bg-white">
-                    <p className="m-0 text-xs sm:text-sm text-[#3d312c] leading-[1.7]">
+                  <div className="border-t border-[#E8DCD0] bg-white px-4 pt-2.5 pb-5 sm:px-5">
+                    <p className="m-0 text-xs leading-[1.7] text-[#263C32] sm:text-sm">
                       {faq.answer}
                     </p>
                   </div>

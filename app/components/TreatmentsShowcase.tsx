@@ -2,47 +2,64 @@ import Link from "next/link";
 
 export default function TreatmentsShowcase() {
   return (
-    <section className="w-full bg-white pt-14 sm:pt-16 lg:pt-20 border-t border-[#efe4dc]">
+    <section
+      id="treatments-showcase"
+      aria-labelledby="treatments-showcase-heading"
+      className="w-full scroll-mt-24 border-t border-[#E8DCD0] bg-[#F8F5EF] pt-14 sm:pt-16 lg:pt-20"
+    >
       {/* Top Centered Heading & Intro */}
-      <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8 mb-10 sm:mb-12">
-        <h2 className="font-[family-name:var(--font-cormorant)] text-3xl sm:text-4xl lg:text-[44px] font-semibold text-[#a89046] leading-tight">
-          Comprehensive Range of Aesthetic Treatments in Delhi
-        </h2>
-        <p className="text-xs sm:text-sm md:text-[15px] text-[#2b211d] leading-[1.75] mt-4">
-          Dr. Neha Batra&apos;s Delhi clinic provides a variety of modern Aesthetic
-          treatments such as Botox, dermal fillers, lip fillers, and laser hair
-          removal. These treatments address anti-aging, body contouring, and a
-          variety of skincare concerns. Whether you wish to look younger or
-          address a specific issue, we provide safe and exceptional care
-          tailored to your needs. Each therapy is tailored to your specific
-          requirements and provides the finest possible outcomes.
-        </p>
+      <div className="mx-auto mb-10 max-w-7xl px-6 text-center sm:mb-12 sm:px-10 lg:px-14">
+        <div className="mx-auto max-w-4xl">
+          <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#00583F]">
+            Aesthetic &amp; Dermatology Suite
+          </p>
+          <h2
+            id="treatments-showcase-heading"
+            className="mt-1.5 font-[family-name:var(--font-cormorant),serif] text-[32px] font-semibold leading-[1.15] text-[#00583F] sm:text-[38px] lg:text-[44px]"
+          >
+            Comprehensive Range of Aesthetic Treatments in{" "}
+            <span className="text-[#D6B65C]">Delhi</span>
+          </h2>
+          <div className="mx-auto mt-3 h-[2px] w-16 rounded-full bg-[#D6B65C]" />
+          <p className="mt-4 font-[family-name:var(--font-jakarta),sans-serif] text-[13px] leading-[1.78] text-[#263C32] sm:text-[14px] md:text-[15px]">
+            Dr. Neha Batra&apos;s Delhi clinic provides a variety of modern
+            Aesthetic treatments such as Botox, dermal fillers, lip fillers, and
+            laser hair removal. These treatments address anti-aging, body
+            contouring, and a variety of skincare concerns. Whether you wish to
+            look younger or address a specific issue, we provide safe and
+            exceptional care tailored to your needs. Each therapy is tailored to
+            your specific requirements and provides the finest possible outcomes.
+          </p>
+        </div>
       </div>
 
-      {/* Full-Width Banner Without Top/Bottom Cropping */}
-      <div className="relative w-full overflow-hidden bg-[#f9f1f5] border-y border-[#f0e5ea]">
-        {/* Full Image Shown Without Cropping */}
-        <img
-          src="/image/baner2.png"
-          alt="Effective Anti-Aging Treatments for Youthful Skin"
-          className="w-full h-auto max-h-[460px] sm:max-h-[500px] object-contain object-right ml-auto block select-none"
-        />
+      {/* Full-Width Responsive Banner Strip */}
+      <div className="relative w-full overflow-hidden border-y border-[#E8DCD0] bg-[#E8DCD0]/45">
+        <div className="relative mx-auto flex max-w-7xl flex-col sm:block">
+          {/* Banner Image */}
+          <div className="h-60 w-full overflow-hidden sm:h-[440px] lg:h-[480px]">
+            <img
+              src="/image/baner2.png"
+              alt="Effective Anti-Aging Treatments for Youthful Skin"
+              className="block h-full w-full select-none object-cover object-center sm:ml-auto sm:object-contain sm:object-right"
+            />
+          </div>
 
-        {/* Soft Left Wash so Left Text Stands Out Clearly */}
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-r from-[#f9f1f5] via-[#f9f1f5]/85 to-transparent sm:from-[#f9f1f5]/95 sm:via-[#f9f1f5]/50 sm:to-transparent"
-        />
+          {/* Soft Left Cream Wash on Tablet/Desktop */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none hidden sm:absolute sm:inset-0 sm:block sm:bg-gradient-to-r sm:from-[#F8F5EF] sm:via-[#F8F5EF]/80 sm:to-transparent lg:from-[#F8F5EF]/95 lg:via-[#F8F5EF]/50 lg:to-transparent"
+          />
 
-        {/* Left Content Positioned Safely Inside Left Zone */}
-        <div className="absolute inset-0 z-10 flex items-center">
-          <div className="max-w-7xl mx-auto w-full px-5 sm:px-8 lg:px-12">
-            <div className="max-w-[330px] sm:max-w-[400px] lg:max-w-[460px] space-y-3.5 sm:space-y-4">
-              <h3 className="font-[family-name:var(--font-cormorant)] text-2xl sm:text-4xl lg:text-[42px] font-semibold text-[#a89046] leading-[1.12]">
-                Effective Anti-Aging Treatments for Youthful Skin
+          {/* Left Content: Clean Stack on Mobile, Overlay on sm+ */}
+          <div className="z-10 bg-[#F8F5EF] px-6 py-7 sm:absolute sm:inset-0 sm:flex sm:items-center sm:bg-transparent sm:px-10 sm:py-0 lg:px-14">
+            <div className="max-w-full space-y-3 sm:max-w-[390px] sm:space-y-4 lg:max-w-[460px]">
+              <h3 className="font-[family-name:var(--font-cormorant),serif] text-[26px] font-semibold leading-[1.12] text-[#00583F] sm:text-[36px] lg:text-[42px]">
+                Effective Anti-Aging Treatments for{" "}
+                <span className="text-[#D6B65C]">Youthful Skin</span>
               </h3>
 
-              <p className="text-xs sm:text-sm text-[#2b211d] leading-[1.7]">
+              <p className="font-[family-name:var(--font-jakarta),sans-serif] text-[13px] leading-[1.72] text-[#263C32] sm:text-[14px]">
                 For people who do not want to look older, our anti-ageing
                 treatments are there. It helps reduce wrinkles while tightening
                 your skin. Some options include Botox and dermal fillers, which
@@ -52,9 +69,10 @@ export default function TreatmentsShowcase() {
               <div className="pt-1">
                 <Link
                   href="/skin-treatment"
-                  className="inline-block bg-[#563d33] text-white px-5 py-2.5 rounded text-xs sm:text-sm font-semibold hover:bg-[#3e2b24] transition-colors shadow-xs"
+                  className="inline-flex items-center gap-2 rounded-md border border-[#D6B65C] bg-[#00583F] px-5 py-2.5 text-[12px] font-semibold text-white shadow-xs transition-colors hover:bg-[#D6B65C] hover:text-[#263C32] sm:text-[14px]"
                 >
-                  Explore Treatments
+                  <span>Explore Treatments</span>
+                  <span aria-hidden="true">&rarr;</span>
                 </Link>
               </div>
             </div>

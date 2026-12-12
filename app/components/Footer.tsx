@@ -1,133 +1,175 @@
-import Link from "next/link";
+import React from 'react'
 
-const serviceLinks = [
-  { label: "Best Botox Treatment in Delhi", href: "/skin-treatment" },
-  { label: "Lip Filler Treatments in Delhi", href: "/skin-treatment" },
-  { label: "Dermal Fillers Treatment in Delhi", href: "/skin-treatment" },
-  { label: "Laser Hair Removal in Delhi", href: "/hair-treatment" },
-  { label: "Best Hydrafacial Treatment in Delhi", href: "/skin-treatment" },
-  {
-    label: "Full Body Laser Hair Removal Cost Delhi",
-    href: "/hair-treatment",
-  },
-];
-
-export default function Footer() {
+function Footer() {
   return (
-    <footer className="w-full">
-      {/* Main 3-Column Dark Footer */}
-      <div className="w-full bg-[#242424] text-white py-12 sm:py-14 px-4 sm:px-6 lg:px-10 border-t border-[#333333]">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-12 text-center">
-          {/* Column 1: ABOUT */}
-          <div className="flex flex-col items-center">
-            <h2 className="font-[family-name:var(--font-cormorant)] text-xl sm:text-2xl font-medium tracking-[0.14em] uppercase text-white">
-              ABOUT
-            </h2>
-            <span
-              aria-hidden="true"
-              className="mt-2 mb-6 block w-12 h-[1.5px] bg-[#b8923f]"
-            />
-
-            <p className="max-w-xs text-xs sm:text-[13.5px] text-[#e5e2dc] leading-[1.8]">
-              Dr Neha Batra is a well known Cosmetic and Aesthetic physician
-              based in New Delhi, India
-            </p>
-
-            <div className="mt-6">
-              <Link
-                href="/about"
-                className="inline-block border border-[#8e7437] px-6 py-2.5 text-[11px] sm:text-xs font-medium tracking-[0.14em] uppercase text-white hover:bg-[#b8923f] hover:text-[#181818] hover:border-[#b8923f] transition-colors"
+    <footer
+      id="sec-footer"
+      data-section-name="Footer Section"
+      className="relative overflow-hidden bg-[#143628] pt-12 pb-8 text-white"
+    >
+      <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 gap-8 border-b border-white/15 pb-8 sm:grid-cols-2 lg:grid-cols-12">
+          {/* Brand Column */}
+          <div className="space-y-3 lg:col-span-5">
+            <div className="flex items-center gap-3">
+              <svg
+                className="h-9 w-9 text-[#EBC37A]"
+                viewBox="0 0 48 48"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                aria-hidden="true"
               >
-                KNOW MORE
-              </Link>
+                <path d="M24 8C20 15 19 22 24 30C29 22 28 15 24 8Z" />
+                <path d="M24 30C17 26 12 20 12 13C18 15 22 20 24 30Z" />
+                <path d="M24 30C31 26 36 20 36 13C30 15 26 20 24 30Z" />
+                <path d="M24 32C15 31 8 27 6 21C13 21 19 24 24 32Z" />
+                <path d="M24 32C33 31 40 27 42 21C35 21 29 24 24 32Z" />
+                <path d="M10 36C18 39 30 39 38 36" strokeLinecap="round" />
+              </svg>
+              <div className="leading-tight">
+                <span className="block font-serif text-lg font-semibold tracking-wider text-white">
+                  COSMATITES
+                </span>
+                <span className="block font-serif text-sm tracking-[0.22em] text-[#EBC37A]">
+                  CLINIC
+                </span>
+              </div>
             </div>
+            <p className="text-xs text-white/75">Confidence. Care. Beauty.</p>
           </div>
 
-          {/* Column 2: CONTACT US */}
-          <div className="flex flex-col items-center">
-            <h2 className="font-[family-name:var(--font-cormorant)] text-xl sm:text-2xl font-medium tracking-[0.14em] uppercase text-white">
-              CONTACT US
-            </h2>
-            <span
-              aria-hidden="true"
-              className="mt-2 mb-6 block w-12 h-[1.5px] bg-[#b8923f]"
-            />
-
-            <address className="not-italic text-xs sm:text-[13.5px] text-[#e5e2dc] leading-[1.85] space-y-0.5">
-              <p>Q-4, Lower Ground Floor,</p>
-              <p>Rajouri Garden</p>
-              <p>New Delhi-110027</p>
-              <p className="pt-1">
-                <span className="text-[#a8a29e]">Tel: </span>
-                <a
-                  href="tel:9810015077"
-                  className="text-white hover:text-[#c69d46] transition-colors"
-                >
-                  9810015077
+          {/* Quick Links */}
+          <div className="space-y-2.5 lg:col-span-2">
+            <h4 className="font-sans text-sm font-bold text-white">
+              Quick Links
+            </h4>
+            <ul className="space-y-1.5 text-xs text-white/80">
+              <li>
+                <a href="#sec-hero" className="transition hover:text-[#EBC37A]">
+                  Home
                 </a>
-              </p>
-              <p>
-                <a
-                  href="mailto:info@drnehabatra.com"
-                  className="text-[#c69d46] hover:underline transition-colors"
-                >
-                  info@drnehabatra.com
+              </li>
+              <li>
+                <a href="#sec-hero" className="transition hover:text-[#EBC37A]">
+                  About Us
                 </a>
-              </p>
-            </address>
-          </div>
-
-          {/* Column 3: Services */}
-          <div className="flex flex-col items-center">
-            <h2 className="font-[family-name:var(--font-cormorant)] text-xl sm:text-2xl font-medium tracking-[0.14em] uppercase text-white">
-              Services
-            </h2>
-            <span
-              aria-hidden="true"
-              className="mt-2 mb-6 block w-12 h-[1.5px] bg-[#b8923f]"
-            />
-
-            <ul className="space-y-2.5 text-xs sm:text-[13.5px] text-[#e5e2dc]">
-              {serviceLinks.map((item) => (
-                <li key={item.label}>
-                  <Link
-                    href={item.href}
-                    className="hover:text-[#c69d46] transition-colors"
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
+              </li>
+              <li>
+                <a
+                  href="#sec-specialities"
+                  className="transition hover:text-[#EBC37A]"
+                >
+                  Services
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#sec-testimonials"
+                  className="transition hover:text-[#EBC37A]"
+                >
+                  Testimonials
+                </a>
+              </li>
             </ul>
           </div>
+
+          {/* Our Services */}
+          <div className="space-y-2.5 lg:col-span-3">
+            <h4 className="font-sans text-sm font-bold text-white">
+              Our Services
+            </h4>
+            <ul className="space-y-1.5 text-xs text-white/80">
+              <li>
+                <a
+                  href="#sec-specialities"
+                  className="transition hover:text-[#EBC37A]"
+                >
+                  Hair Transplant
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#sec-specialities"
+                  className="transition hover:text-[#EBC37A]"
+                >
+                  Dimple Creation
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#sec-specialities"
+                  className="transition hover:text-[#EBC37A]"
+                >
+                  Skin Care
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#sec-specialities"
+                  className="transition hover:text-[#EBC37A]"
+                >
+                  Expert Consultation
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          {/* Follow Us */}
+          <div className="space-y-3 lg:col-span-2">
+            <h4 className="font-sans text-sm font-bold text-white">
+              Follow Us
+            </h4>
+            <div className="flex items-center gap-2.5">
+              <a
+                href="#sec-footer"
+                aria-label="Facebook"
+                className="flex h-8 w-8 items-center justify-center rounded-full bg-[#EBC37A] text-xs font-bold text-[#143628] transition hover:bg-[#dfb362]"
+              >
+                f
+              </a>
+              <a
+                href="#sec-footer"
+                aria-label="Instagram"
+                className="flex h-8 w-8 items-center justify-center rounded-full bg-[#EBC37A] text-xs font-bold text-[#143628] transition hover:bg-[#dfb362]"
+              >
+                in
+              </a>
+              <a
+                href="#sec-footer"
+                aria-label="YouTube"
+                className="flex h-8 w-8 items-center justify-center rounded-full bg-[#EBC37A] text-xs font-bold text-[#143628] transition hover:bg-[#dfb362]"
+              >
+                ▶
+              </a>
+              <a
+                href="#sec-footer"
+                aria-label="LinkedIn"
+                className="flex h-8 w-8 items-center justify-center rounded-full bg-[#EBC37A] text-xs font-bold text-[#143628] transition hover:bg-[#dfb362]"
+              >
+                li
+              </a>
+            </div>
+          </div>
         </div>
+
+        <p className="pt-6 text-center text-xs text-white/75">
+          © 2026 Cosmatites Clinic. All rights reserved.
+        </p>
       </div>
 
-      {/* Bottom White Legal & Copyright Bar */}
-      <div className="w-full bg-white text-[#181818] py-3.5 px-4 sm:px-6 lg:px-10 border-t border-[#e8e8e8]">
-        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] sm:text-xs">
-          <p className="m-0 text-[#181818]">
-            Designed by Spettro Vision Pvt. Ltd © 2026 All Rights Reserved
-          </p>
-
-          <nav
-            aria-label="Legal links"
-            className="flex items-center flex-wrap justify-center gap-1.5 text-[#a89046]"
-          >
-            <Link href="/privacy-policy" className="hover:underline">
-              Privacy Policy
-            </Link>
-            <span className="text-[#999999]">/</span>
-            <Link href="/disclaimer" className="hover:underline">
-              Disclaimer
-            </Link>
-            <span className="text-[#999999]">/</span>
-            <Link href="/terms-and-conditions" className="hover:underline">
-              Terms and Conditions
-            </Link>
-          </nav>
-        </div>
-      </div>
+      {/* Bottom Gold Ribbon Wave Accent */}
+      <svg
+        className="pointer-events-none absolute bottom-0 left-0 h-10 w-full text-[#EBC37A]/80"
+        viewBox="0 0 1440 60"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path d="M0,20 Q180,60 360,60 L0,60 Z" fill="currentColor" />
+        <path d="M1440,20 Q1260,60 1080,60 L1440,60 Z" fill="currentColor" />
+      </svg>
     </footer>
-  );
+  )
 }
+
+export default Footer
