@@ -1,0 +1,109 @@
+{
+  "hero": {
+    "title": "Facial Injury Treatment",
+    "showImage": false,
+    "referenceImage": "/lip/threadlift5.webp"
+  },
+  "contentSection": {
+    "heading": "Facial Injury Treatment",
+    "subHeading": "Compassionate Care for Facial Injuries",
+    "description": "Facial injuries can occur from accidents, sports-related incidents, or falls, leading to both physical and emotional trauma. At Dr. Ritesh Aesthetics, our experienced team provides comprehensive treatment for facial injuries, focusing on restoring both appearance and function.",
+    "commonInjuriesHeading": "Common Facial Injuries We Treat:",
+    "commonInjuries": [
+      {
+        "title": "Lacerations and Cuts",
+        "description": "Injuries to the skin that may require stitches or specialized care to promote healing and minimize scarring."
+      },
+      {
+        "title": "Fractures",
+        "description": "Broken bones in the facial area, including the jaw, cheekbones, and nasal bones, which may need surgical intervention."
+      },
+      {
+        "title": "Soft Tissue Injuries",
+        "description": "Damage to muscles, fat, and connective tissue in the face that may require evaluation and treatment."
+      },
+      {
+        "title": "Dental Injuries",
+        "description": "Injuries to the teeth or gums that may involve extraction, root canal treatment, or restorative procedures."
+      }
+    ],
+    "processHeading": "The Treatment Process:",
+    "processSteps": [
+      {
+        "number": "1.",
+        "title": "Initial Assessment",
+        "description": "Upon arrival, we evaluate the extent of your injuries and may conduct essential imaging, such as X-rays or CT scans, to better understand the damage."
+      },
+      {
+        "number": "2.",
+        "title": "Pain Management",
+        "description": "Your comfort is a priority, and we administer pain relief as needed throughout your treatment process."
+      },
+      {
+        "number": "3.",
+        "title": "Surgical Intervention",
+        "description": "If necessary, we perform surgeries to repair fractures, close cuts, or restore facial symmetry."
+      },
+      {
+        "number": "4.",
+        "title": "Follow-Up Care",
+        "description": "After your treatment, we provide thorough care instructions and schedule follow-up appointments to monitor your recovery progress."
+      }
+    ],
+    "benefitsHeading": "Benefits of Timely Treatment:",
+    "benefits": [
+      {
+        "title": "Minimized Scarring",
+        "description": "Early treatment helps reduce the appearance of scars and promotes better healing."
+      },
+      {
+        "title": "Restored Functionality",
+        "description": "Effective treatment ensures the restoration of facial function, including speaking and eating."
+      },
+      {
+        "title": "Emotional Support",
+        "description": "Our caring team understands the emotional impact of facial injuries and is committed to providing supportive care throughout your recovery."
+      }
+    ]
+  },
+  "faqSection": {
+    "heading": "Frequently Asked Questions",
+    "defaultOpenIndex": 0,
+    "items": [
+      {
+        "question": "1. What types of facial injuries require immediate medical attention?",
+        "answer": "Facial injuries such as deep cuts, fractures, broken bones, severe swelling, and dental injuries should be assessed immediately by a medical professional to avoid complications like infection, scarring, or functional impairment."
+      },
+      {
+        "question": "2. How long does recovery take after facial injury treatment?",
+        "answer": "Recovery time depends on the type and extent of the injury—whether soft tissue care, dental procedures, or surgical fracture repair—and is closely guided through follow-up appointments."
+      },
+      {
+        "question": "3. Will facial injury treatment leave permanent scars?",
+        "answer": "Timely treatment, proper wound or fracture care, and following aftercare instructions help minimize scarring and support smoother healing."
+      },
+      {
+        "question": "4. Can facial injuries affect facial functions like speaking or chewing?",
+        "answer": "Yes, injuries involving the jaw, facial bones, soft tissues, or teeth can impact functions like speaking and eating, and timely treatment focuses on restoring both appearance and function."
+      }
+    ]
+  },
+  "footerSection": {
+    "brandName": "Dr. Ritesh Aesthetics",
+    "brandTagline": "Spectrum Metro Mall, Sector 75, Noida • Facial injury assessment and restorative care.",
+    "addressTitle": "Address",
+    "addressLines": [
+      "Spectrum Metro Mall,",
+      "Sector 75, Noida,",
+      "Uttar Pradesh"
+    ],
+    "phoneTitle": "Phone",
+    "phoneDisplay": "+91 98765 43210",
+    "phoneHref": "tel:+919876543210",
+    "hoursNote": "Initial Evaluation & Follow-Up Care",
+    "emailTitle": "Email",
+    "emailDisplay": "info@cosmatites.com",
+    "emailHref": "mailto:info@cosmatites.com",
+    "copyrightText": "© 2026 Dr. Ritesh Aesthetics Clinic. All rights reserved."
+  }
+}

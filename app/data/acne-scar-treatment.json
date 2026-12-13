@@ -1,0 +1,242 @@
+{
+  "hero": {
+    "eyebrow": "Dermatology & Scar Revision • Sector 75 Noida",
+    "titlePrefix": "Best Acne Scar Treatment in",
+    "titleHighlight": "Sector 75 Noida",
+    "subtitle": "Get personalized acne scar treatment at Dr. Ritesh Aesthetics using advanced laser, RF microneedling, and combination therapies tailored to your scar type for smoother, more even-looking skin.",
+    "primaryCtaText": "Book Appointment",
+    "primaryCtaHref": "#schedule-appointment",
+    "secondaryCtaText": "Explore Treatments",
+    "secondaryCtaHref": "#advanced-treatments",
+    "image": "/gallery/gallery7.png",
+    "imageAlt": "Best Acne Scar Treatment in Sector 75 Noida at Dr. Ritesh Aesthetics Clinic"
+  },
+  "introSection": {
+    "heading": "Acne Scar Treatment in Noida for Smooth, Even-Toned Skin",
+    "paragraphs": [
+      "Acne eventually fades. The scars often don’t.",
+      "If you’ve been trying to hide pitted skin with makeup, filters, or careful lighting, you already know how frustrating acne scars can be. They linger long after breakouts stop. They affect how your skin reflects light. And sometimes, they quietly affect how you see yourself.",
+      "The good news? Modern dermatology offers highly effective solutions. If you’re searching for Acne Scar Treatment in Noida or specifically Acne Scar Treatment in Sector 75 Noida, you’re in the right place.",
+      "At Dr. Ritesh Aesthetics, the focus is simple: evidence-based treatments, personalized planning, and natural-looking results. No exaggerated promises. Just medically sound solutions tailored to your skin.",
+      "Let’s break it down."
+    ]
+  },
+  "scarTypesSection": {
+    "heading": "Understanding the Different Types of Acne Scars",
+    "intro": "Before deciding the right treatment, we need to know the type of scar. Not all acne scars are the same, and treating them correctly starts with accurate diagnosis.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Ice Pick Scars",
+        "description": "These are narrow, deep scars that look like tiny punctures in the skin. They extend into the deeper layers and can’t be treated effectively with creams alone."
+      },
+      {
+        "number": "02",
+        "title": "Boxcar Scars",
+        "description": "Boxcar scars are wider with sharp, defined edges. They often create a shadowed appearance on the cheeks or temples."
+      },
+      {
+        "number": "03",
+        "title": "Rolling Scars",
+        "description": "These create uneven, wave-like texture across the skin. They are caused by fibrous bands pulling the skin downward."
+      }
+    ],
+    "closingNote": "Many patients have a combination of these scar types. That’s why a single treatment rarely works for everyone. What this really means is that acne scar treatment needs to be customized."
+  },
+  "treatmentsSection": {
+    "heading": "Advanced Acne Scar Treatments at Dr. Ritesh Aesthetics",
+    "introParagraphs": [
+      "When people search for acne scar treatment near me, they’re generally looking for something effective, safe, and backed by medical information. That’s exactly what we provide.",
+      "Dr. Ritesh Aesthetics provides advanced treatments—clinically proven procedures designed to improve skin texture, stimulate collagen, and reduce scar depth."
+    ],
+    "items": [
+      {
+        "title": "Fractional CO2 Laser",
+        "paragraphs": [
+          "Fractional CO2 laser is one of the most effective options for deeper scars. It works by creating controlled micro-injuries in the skin, stimulating collagen remodeling from within.",
+          "Over time, the skin turns smoother, firmer, and more even. This is especially helpful for boxcar and ice pick scars."
+        ]
+      },
+      {
+        "title": "Laser Resurfacing",
+        "paragraphs": [
+          "Laser resurfacing helps enhance overall skin texture and tone while targeting superficial and moderate scars. It removes damaged outer layers and encourages new skin regeneration.",
+          "Patients often see visible improvement in skin smoothness after a few sessions.",
+          "If you’ve been researching acne scar laser treatment price or laser treatment for acne scars cost, it’s important to know that pricing depends on the technology used and the number of sessions required."
+        ]
+      },
+      {
+        "title": "Microneedling RF (Radiofrequency)",
+        "paragraphs": [
+          "Microneedling RF combines controlled micro-injury with radiofrequency energy to stimulate deeper collagen production.",
+          "It’s particularly effective for rolling scars and for patients who want minimal downtime. Skin gradually becomes tighter and smoother as collagen rebuilds."
+        ]
+      },
+      {
+        "title": "Subcision",
+        "paragraphs": [
+          "Subcision is a minor in-clinic procedure used primarily for rolling scars. A specialized instrument is inserted beneath the skin to release fibrous bands pulling the scar downward.",
+          "Once released, the skin lifts naturally and heals more evenly."
+        ]
+      },
+      {
+        "title": "Chemical Peels",
+        "paragraphs": [
+          "Chemical peels enhance superficial scarring, pigmentation, and overall texture. They are often combined with other treatments for enhanced results."
+        ]
+      },
+      {
+        "title": "PRP Therapy (Platelet-Rich Plasma)",
+        "paragraphs": [
+          "PRP uses your body’s own growth factors to accelerate healing and improve skin regeneration. It’s frequently combined with microneedling or laser treatments for better collagen stimulation."
+        ]
+      }
+    ]
+  },
+  "customizedPlanSection": {
+    "heading": "Customized Treatment Plans",
+    "lead": "Here’s the important part: no two scar patterns are identical.",
+    "subLead": "At Dr. Ritesh Aesthetics, every acne scar treatment plan is customized based on:",
+    "factors": [
+      "Scar type",
+      "Skin thickness",
+      "Skin tone",
+      "Lifestyle",
+      "Downtime preference"
+    ],
+    "closingParagraphs": [
+      "Often, combination therapy gives the best outcome. For example, subcision may be followed by laser resurfacing or microneedling RF.",
+      "The goal isn’t just temporary improvement. It’s long-term collagen remodeling and visible skin refinement."
+    ]
+  },
+  "costSection": {
+    "heading": "Acne Scar Treatment Cost in Noida",
+    "lead": "Let’s address what most people want to know.",
+    "subLead": "The acne scar treatment cost depends on several factors:",
+    "factors": [
+      "Type and depth of scars",
+      "Number of sessions required",
+      "Technology used",
+      "Combination treatments"
+    ],
+    "paragraphs": [
+      "For laser procedures, the laser treatment for acne scars cost in India generally starts in the mid-range and varies depending on clinic expertise and equipment quality.",
+      "Similarly, the acne scar laser treatment price or overall laser treatment for acne scars cost can differ depending on whether fractional CO2, RF microneedling, or advanced resurfacing is used.",
+      "Instead of quoting fixed numbers online, we prefer a detailed consultation. That way, you get a realistic treatment plan and transparent cost estimate based on your skin’s actual condition.",
+      "Affordable doesn’t mean compromising on safety or technology. It means fair pricing for high-quality care."
+    ]
+  },
+  "whyChooseSection": {
+    "heading": "Why Choose Dr. Ritesh Aesthetics in Sector 75 Noida",
+    "intro": "When choosing Acne Scar Treatment in Sector 75 Noida, experience and technology matter. Here’s what sets us apart.",
+    "items": [
+      {
+        "title": "US FDA Approved Technology",
+        "description": "We use advanced equipment that meets international safety standards. This ensures effective results with controlled downtime and predictable outcomes."
+      },
+      {
+        "title": "Experienced Professionals",
+        "description": "Treatments are performed by trained professionals with strong clinical understanding of skin structure, scar behavior, and collagen response. This reduces risks and improves results."
+      },
+      {
+        "title": "Advanced Infrastructure",
+        "description": "The clinic is equipped with modern procedural rooms and updated aesthetic systems. Hygiene protocols are strictly followed."
+      },
+      {
+        "title": "Open 7 Days",
+        "description": "Skin concerns don’t follow a weekday schedule. That’s why consultations and procedures are available throughout the week for convenience."
+      },
+      {
+        "title": "Affordable Pricing",
+        "description": "We believe quality aesthetic care should be accessible. Treatment plans are designed to balance effectiveness and budget."
+      }
+    ]
+  },
+  "moreServicesSection": {
+    "heading": "More Than Just Acne Scar Treatment",
+    "intro": "Dr. Ritesh Aesthetics is known for comprehensive aesthetic and clinical services including:",
+    "services": [
+      "Hair transplant procedures",
+      "Skin rejuvenation treatments",
+      "Anti-aging solutions",
+      "Dermal fillers",
+      "Dental services"
+    ],
+    "closingParagraphs": [
+      "The clinic focuses on personalized care using modern technology and patient-centric planning.",
+      "Conveniently located in Sector 75 Noida, it is easily accessible for patients searching for reliable acne scar treatment nearby."
+    ]
+  },
+  "appointmentSidebar": {
+    "formTitle": "Schedule an Appointment",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Your Email",
+    "phonePlaceholder": "Your Mobile Number",
+    "messagePlaceholder": "Your Message",
+    "submitLabel": "Submit",
+    "successMessage": "Thank you! Your appointment request has been recorded.",
+    "clinicLabel": "Clinic Location",
+    "clinicAddress": "Dr. Ritesh Aesthetics, Sector 75, Noida, Uttar Pradesh",
+    "clinicHours": "Open 7 Days • Personalized Dermatology & Aesthetic Care",
+    "mapTitle": "Dr. Ritesh Aesthetics Sector 75 Noida Map",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Sector+75,+Noida,+Uttar+Pradesh&output=embed",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Dr.+Ritesh+Aesthetics+Sector+75+Noida"
+  },
+  "faqSection": {
+    "heading": "Frequently Asked Questions",
+    "image": "/skincare/leser.webp",
+    "imageAlt": "Acne scar skin assessment and laser care",
+    "defaultOpenIndex": 2,
+    "items": [
+      {
+        "question": "1. How many sessions are required for acne scar treatment?",
+        "answer": "Most patients require 3 to 6 sessions spaced a few weeks apart, depending on scar depth, skin type, and whether combination therapies like MNRF or fractional laser are used."
+      },
+      {
+        "question": "2. Is laser treatment painful?",
+        "answer": "A topical numbing cream is applied prior to the procedure so discomfort stays minimal—most patients describe it as a mild warm or prickling sensation."
+      },
+      {
+        "question": "3. When will I see results?",
+        "answer": "Some improvement may be visible after the first session, but significant changes usually develop gradually over 2–3 months as collagen rebuilds."
+      },
+      {
+        "question": "4. Is acne scar treatment permanent?",
+        "answer": "Collagen remodeling achieved through medical scar revision produces long-lasting structural improvement, provided active acne is controlled and proper sun care is maintained."
+      },
+      {
+        "question": "5. What is the recovery time?",
+        "answer": "Mild redness or sensitivity typically subsides within 24 to 72 hours for MNRF and gentle peels, while deeper fractional laser sessions may take 3 to 5 days for surface recovery."
+      }
+    ]
+  },
+  "consultationCtaSection": {
+    "heading": "Book Your Consultation Today",
+    "paragraphs": [
+      "If acne scars have been holding you back, you don’t have to settle for uneven skin.",
+      "Whether you’re actively searching for Acne Scar Treatment in Noida or specifically looking for expert care in Sector 75, Dr. Ritesh Aesthetics offers personalized, medically guided solutions designed for real results."
+    ],
+    "ctaText": "MAKE AN APPOINTMENT",
+    "ctaHref": "#schedule-appointment",
+    "image": "/skincare/leser1.webp",
+    "imageAlt": "Smooth skin consultation for acne scar care in Sector 75 Noida"
+  },
+  "footerSection": {
+    "brandName": "Dr. Ritesh Aesthetics",
+    "brandTagline": "Evidence-based dermatology, acne scar revision, hair restoration, and personalized aesthetic care in Sector 75, Noida.",
+    "addressTitle": "Address",
+    "addressLines": [
+      "Sector 75, Noida,",
+      "Gautam Buddha Nagar,",
+      "Uttar Pradesh 201301"
+    ],
+    "phoneTitle": "Phone",
+    "phoneDisplay": "+91 98765 43210",
+    "phoneHref": "tel:+919876543210",
+    "hoursNote": "Open 7 Days • 10:00 AM – 8:00 PM",
+    "emailTitle": "Email",
+    "emailDisplay": "info@cosmatites.com",
+    "emailHref": "mailto:info@cosmatites.com",
+    "copyrightText": "© 2026 Dr. Ritesh Aesthetics • Cosmatites Clinic. All rights reserved."
+  }
+}

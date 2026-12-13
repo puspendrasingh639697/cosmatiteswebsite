@@ -1,0 +1,112 @@
+{
+  "hero": {
+    "eyebrow": "Skin Exfoliation & Brightening • Noida",
+    "titlePrefix": "Chemical Peel Treatment in",
+    "titleHighlight": "Noida",
+    "subtitle": "Revitalize Your Skin with Chemical Peel Treatment in Noida — addressing dullness, fine lines, acne scars, and pigmentation for smoother, brighter, and healthier skin.",
+    "primaryCtaText": "Book Appointment",
+    "primaryCtaHref": "#schedule-appointment",
+    "secondaryCtaText": "Explore Details",
+    "secondaryCtaHref": "#chemical-peel-overview",
+    "image": "/lip/chemicalpel.png",
+    "imageAlt": "Chemical Peel Treatment in Noida at Dr. Ritesh Aesthetics"
+  },
+  "revitalizeSection": {
+    "heading": "Revitalize Your Skin with Chemical Peel Treatment in Noida",
+    "subHeading": "Revitalize Your Skin",
+    "description": "Our chemical peel treatments effectively address concerns like dullness, fine lines, acne scars, and pigmentation. By removing damaged skin layers, we promote smoother, brighter, and healthier skin.",
+    "typesHeading": "Types of Chemical Peels:",
+    "types": [
+      {
+        "title": "1. Light Peels",
+        "description": "Mild exfoliation for minimal downtime."
+      },
+      {
+        "title": "2. Medium Peels",
+        "description": "Deeper exfoliation to treat pigmentation and wrinkles."
+      },
+      {
+        "title": "3. Deep Peels",
+        "description": "Intensive treatment for severe skin concerns."
+      }
+    ]
+  },
+  "benefitsAndCareSection": {
+    "image": "/lip/chemicalpel1.webp",
+    "imageAlt": "Chemical peel facial application and post-treatment care in Noida",
+    "benefitsHeading": "Benefits of Chemical Peels",
+    "benefits": [
+      {
+        "title": "1. Improved Skin Texture",
+        "description": "Reduces blemishes, fine lines, and uneven skin tone."
+      },
+      {
+        "title": "2. Radiant Complexion",
+        "description": "Stimulates new skin growth for a youthful glow."
+      },
+      {
+        "title": "3. Tailored Treatments",
+        "description": "Custom plans for your unique skin type and concerns."
+      }
+    ],
+    "careHeading": "Post-Treatment Care",
+    "careBullets": [
+      "Avoid sun exposure and use SPF daily.",
+      "Follow skincare recommendations for optimal results.",
+      "Expect mild peeling or redness, which subsides within days."
+    ],
+    "ctaText": "MAKE AN APPOINTMENT",
+    "ctaHref": "#schedule-appointment"
+  },
+  "appointmentSidebar": {
+    "formTitle": "Schedule an Appointment",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Your Email",
+    "phonePlaceholder": "Your Mobile Number",
+    "messagePlaceholder": "Your Message",
+    "submitLabel": "Submit",
+    "successMessage": "Thank you! Your appointment request has been recorded.",
+    "clinicLabel": "Clinic Location",
+    "clinicAddress": "Dr. Ritesh Aesthetics, Spectrum Metro Mall, Sector 75, Noida",
+    "clinicHours": "Dermatology & Chemical Peel Care • Noida",
+    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75 Noida Map",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+Noida,+Uttar+Pradesh&output=embed",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+Noida"
+  },
+  "faqSection": {
+    "heading": "Frequently Asked Questions",
+    "defaultOpenIndex": 0,
+    "items": [
+      {
+        "question": "1. How often can I get a chemical peel?",
+        "answer": "Light peels can be done every 4-6 weeks, while deeper peels may require longer intervals for recovery."
+      },
+      {
+        "question": "2. What should I avoid after a chemical peel?",
+        "answer": "Avoid direct sun exposure and apply SPF daily, skip harsh exfoliants or picking at peeling skin, and follow your clinic’s skincare recommendations for smooth recovery."
+      },
+      {
+        "question": "3. Are chemical peels safe for all skin types?",
+        "answer": "Yes, when tailored to your individual skin type and concerns—light, medium, or deep formulations are selected during consultation to address dullness, pigmentation, fine lines, or acne scars safely."
+      }
+    ]
+  },
+  "footerSection": {
+    "brandName": "Dr. Ritesh Aesthetics",
+    "brandTagline": "Spectrum Metro Mall, Sector 75, Noida • Customized Chemical Peel & Skin Care.",
+    "addressTitle": "Address",
+    "addressLines": [
+      "Spectrum Metro Mall,",
+      "Sector 75, Noida,",
+      "Uttar Pradesh"
+    ],
+    "phoneTitle": "Phone",
+    "phoneDisplay": "+91 98765 43210",
+    "phoneHref": "tel:+919876543210",
+    "hoursNote": "Personalized Skin Assessment & Care",
+    "emailTitle": "Email",
+    "emailDisplay": "info@cosmatites.com",
+    "emailHref": "mailto:info@cosmatites.com",
+    "copyrightText": "© 2026 Dr. Ritesh Aesthetics Clinic. All rights reserved."
+  }
+}

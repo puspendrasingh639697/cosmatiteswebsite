@@ -9,6 +9,20 @@ const ALL_SERVICES = [
   
   { label: "Skin Care", href: "/skin-care" },
   { label: "Expert Consultation", href: "/expert-consultation" },
+    { label: "Acne-scar-treatment", href: "/acne-scar-treatment" },
+    { label: "Lip-enhancement-treatment", href: "/lip-enhancement-treatment" },
+    { label: "Lip-pigmentation-laser-treatment", href: "/lip-pigmentation-laser-treatment" },
+    { label: "Chin-filler-treatment", href: "/chin-filler-treatment" },
+    { label: "Hifu-treatment", href: "/hifu-treatment" },
+     { label: "Facelift-surgery", href: "/facelift-surgery" },
+     { label: "Prp-hair-treatment", href: "/prp-hair-treatment" },
+     { label: "Tox-treatment-for-face", href: "/tox-treatment-for-face" },
+     { label: "Gfc-treatment", href: "/gfc-treatment" },
+      { label: "Thread-lift-treatment", href: "/thread-lift-treatment" },
+       { label: "Chemical-peel-treatment", href: "/chemical-peel-treatment" },
+        { label: "Lip-augmentation-and-reduction", href: "/lip-augmentation-and-reduction" },
+         { label: "Facial-injury-treatment", href: "facial-injury-treatment" },
+         { label: "Hydrafacial", href: "/hydrafacial" },
  
 ];
 

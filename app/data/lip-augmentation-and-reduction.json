@@ -1,0 +1,148 @@
+{
+  "hero": {
+    "eyebrow": "Lip Aesthetics & Contouring • Dr. Ritesh Aesthetics",
+    "titlePrefix": "Lip Augmentation and",
+    "titleHighlight": "Reduction",
+    "subtitle": "Personalized lip enhancement and reduction solutions at Dr. Ritesh Aesthetics—designed to create a fuller, more youthful appearance or a balanced, natural lip profile.",
+    "primaryCtaText": "Book Appointment",
+    "primaryCtaHref": "#schedule-appointment",
+    "secondaryCtaText": "Explore Details",
+    "secondaryCtaHref": "#lip-overview",
+    "image": "/lip/threadlift3.png",
+    "imageAlt": "Lip Augmentation and Reduction treatment at Dr. Ritesh Aesthetics"
+  },
+  "overviewSection": {
+    "heading": "Lip Augmentation and Reduction",
+    "subHeading": "Achieve Your Ideal Lip Aesthetic",
+    "description": "Lip augmentation and reduction techniques are designed to enhance or reshape the lips, creating a fuller, more youthful appearance or achieving a more balanced lip profile. At Dr. Ritesh Aesthetics, we specialize in providing personalized lip enhancement solutions that cater to your unique aesthetic goals.",
+    "augmentationHeading": "Lip Augmentation",
+    "augmentationIntro": "Lip augmentation involves using fillers or implants to increase the volume and definition of the lips. Common techniques include:",
+    "augmentationTechniques": [
+      {
+        "title": "Dermal Fillers",
+        "description": "Hyaluronic acid-based fillers are injected into the lips to add volume and hydration. The results are immediate and can last for several months."
+      },
+      {
+        "title": "Fat Transfer",
+        "description": "In this method, fat is harvested from another area of your body and injected into the lips for a more long-term solution."
+      }
+    ],
+    "reductionHeading": "Lip Reduction",
+    "reductionDescription": "Lip reduction is a surgical procedure aimed at reducing the size of the lips to create a more balanced facial appearance. This may be considered for individuals with naturally large or disproportionate lips.",
+    "procedureHeading": "The Lip Enhancement Procedure:",
+    "procedureSteps": [
+      {
+        "title": "Consultation",
+        "description": "During your consultation, we'll discuss your goals, evaluate your lip structure, and recommend the most appropriate technique for enhancement or reduction."
+      },
+      {
+        "title": "Anesthesia",
+        "description": "Local anesthesia or numbing agents will be applied to ensure your comfort during the procedure."
+      },
+      {
+        "title": "Injection or Surgical Technique",
+        "description": "Depending on the chosen method, fillers will be injected, or surgical incisions will be made to reshape the lips."
+      },
+      {
+        "title": "Post-Procedure Care",
+        "description": "We provide aftercare instructions to help manage swelling or bruising and ensure optimal results."
+      }
+    ]
+  },
+  "recoverySection": {
+    "image": "/lip/threadlift4.webp",
+    "imageAlt": "Lip aesthetic procedure and recovery guidance at Dr. Ritesh Aesthetics",
+    "heading": "Recovery and Aftercare :",
+    "bullets": [
+      {
+        "title": "Fuller Lips",
+        "description": "Achieve the plump lips you desire, enhancing your overall facial aesthetic."
+      },
+      {
+        "title": "Balanced Proportions",
+        "description": "Support a harmonious facial profile with tailored volume or size refinement."
+      },
+      {
+        "title": "Guided Healing",
+        "description": "Follow post-procedure care steps to manage temporary swelling or bruising smoothly."
+      }
+    ],
+    "ctaText": "MAKE AN APPOINTMENT",
+    "ctaHref": "#schedule-appointment"
+  },
+  "appointmentSidebar": {
+    "formTitle": "Schedule an Appointment",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Your Email",
+    "phonePlaceholder": "Your Mobile Number",
+    "messagePlaceholder": "Your Message",
+    "submitLabel": "Submit",
+    "successMessage": "Thank you! Your appointment request has been recorded.",
+    "clinicLabel": "Clinic Location",
+    "clinicAddress": "Dr. Ritesh Aesthetics, Spectrum Metro Mall, Sector 75, Noida",
+    "clinicHours": "Personalized Lip Augmentation & Reduction Consultations",
+    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75 Noida Map",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+Noida,+Uttar+Pradesh&output=embed",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+Noida"
+  },
+  "faqSection": {
+    "heading": "Frequently Asked Questions",
+    "defaultOpenIndex": 0,
+    "items": [
+      {
+        "question": "1. What is lip augmentation?",
+        "answer": "Lip augmentation is a procedure that adds volume to the lips using injectable fillers or fat transfer to achieve a fuller, more youthful appearance."
+      },
+      {
+        "question": "2. How long do the results of lip augmentation last?",
+        "answer": "Hyaluronic acid-based dermal fillers provide immediate volume and hydration that typically last for several months, whereas fat transfer offers a more long-term solution."
+      },
+      {
+        "question": "3. Is the lip reduction procedure painful?",
+        "answer": "Local anesthesia or numbing agents are applied to keep you comfortable during the procedure, and post-procedure aftercare helps manage temporary swelling or bruising."
+      },
+      {
+        "question": "4. How long does a lip augmentation session take?",
+        "answer": "Session duration depends on your personalized treatment plan and chosen technique, which is evaluated and reviewed during your consultation."
+      },
+      {
+        "question": "5. Is there any downtime after lip augmentation?",
+        "answer": "Mild swelling or bruising can occur after lip procedures, and following post-procedure aftercare instructions helps ensure smooth healing and optimal results."
+      },
+      {
+        "question": "6. Who is a good candidate for lip augmentation?",
+        "answer": "Individuals looking to add volume, definition, hydration, or balance to their lips with a personalized aesthetic plan can discuss candidacy during consultation."
+      },
+      {
+        "question": "7. Can lip augmentation correct lip asymmetry?",
+        "answer": "Targeted lip enhancement techniques can be tailored to lip structure and proportion goals during an individual assessment."
+      },
+      {
+        "question": "8. What is lip reduction surgery?",
+        "answer": "Lip reduction is a surgical procedure aimed at reducing the size of the lips to create a more balanced facial appearance for naturally large or disproportionate lips."
+      },
+      {
+        "question": "9. How long do lip reduction results last?",
+        "answer": "Because lip reduction surgically reshapes the lips to refine their size and facial balance, it is designed for lasting proportional refinement once healed."
+      }
+    ]
+  },
+  "footerSection": {
+    "brandName": "Dr. Ritesh Aesthetics",
+    "brandTagline": "Spectrum Metro Mall, Sector 75, Noida • Tailored Lip Augmentation & Reduction care.",
+    "addressTitle": "Address",
+    "addressLines": [
+      "Spectrum Metro Mall,",
+      "Sector 75, Noida,",
+      "Uttar Pradesh"
+    ],
+    "phoneTitle": "Phone",
+    "phoneDisplay": "+91 98765 43210",
+    "phoneHref": "tel:+919876543210",
+    "hoursNote": "Personalized Lip Structure Evaluation",
+    "emailTitle": "Email",
+    "emailDisplay": "info@cosmatites.com",
+    "emailHref": "mailto:info@cosmatites.com",
+    "copyrightText": "© 2026 Dr. Ritesh Aesthetics Clinic. All rights reserved."
+  }
+}
