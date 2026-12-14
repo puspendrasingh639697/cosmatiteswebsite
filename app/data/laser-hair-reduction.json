@@ -1,0 +1,112 @@
+{
+  "hero": {
+    "eyebrow": "Long-Term Hair Reduction • Noida",
+    "titlePrefix": "Laser Hair Reduction in",
+    "titleHighlight": "Noida",
+    "subtitle": "Get Smooth, Hair-Free Skin with Laser Hair Reduction in Noida — targeting hair follicles with precision while keeping surrounding skin unharmed.",
+    "primaryCtaText": "Book Appointment",
+    "primaryCtaHref": "#schedule-appointment",
+    "secondaryCtaText": "Explore Details",
+    "secondaryCtaHref": "#laser-hair-overview",
+    "showImage": false
+  },
+  "overviewSection": {
+    "heading": "Get Smooth, Hair-Free Skin with Laser Hair Reduction in Noida",
+    "smoothHeading": "Smooth, Hair-Free Skin",
+    "smoothDescription": "Tired of constant waxing or shaving? Our laser hair reduction treatments offer a long-term solution for unwanted hair, providing smooth and irritation-free skin.",
+    "howItWorksHeading": "How It Works",
+    "howItWorksDescription": "Laser energy targets hair follicles, preventing regrowth while keeping the surrounding skin unharmed",
+    "areasHeading": "Treatment Areas",
+    "areas": [
+      {
+        "title": "Face",
+        "description": "Upper lip, chin"
+      },
+      {
+        "title": "Body",
+        "description": "Underarms, arms, legs, back"
+      },
+      {
+        "title": "Bikini Line and Sensitive Areas",
+        "description": ""
+      }
+    ]
+  },
+  "benefitsAndAftercareSection": {
+    "image": "/lip/Laserhier.webp",
+    "imageAlt": "Laser Hair Reduction treatment session in Noida at Dr. Ritesh Aesthetics",
+    "benefitsHeading": "Benefits of Laser Hair Reduction",
+    "benefits": [
+      {
+        "title": "Long-Term Results",
+        "description": "Significant hair reduction after a series of sessions."
+      },
+      {
+        "title": "Minimal Discomfort",
+        "description": "Advanced lasers ensure a comfortable experience."
+      },
+      {
+        "title": "Precision Targeting",
+        "description": "Treats specific areas without harming skin."
+      }
+    ],
+    "aftercareHeading": "Aftercare Guidelines",
+    "aftercareBullets": [
+      "Avoid sun exposure and use sunscreen post-treatment.",
+      "Follow session schedules for optimal results (typically 6-8 sessions)"
+    ],
+    "ctaText": "MAKE AN APPOINTMENT",
+    "ctaHref": "#schedule-appointment"
+  },
+  "appointmentSidebar": {
+    "formTitle": "Schedule an Appointment",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Your Email",
+    "phonePlaceholder": "Your Mobile Number",
+    "messagePlaceholder": "Your Message",
+    "submitLabel": "Submit",
+    "successMessage": "Thank you! Your appointment request has been recorded.",
+    "clinicLabel": "Clinic Location",
+    "clinicAddress": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75, Noida",
+    "clinicHours": "Precision Laser Hair Reduction • Sector 75, Noida",
+    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75 Noida Map",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+Noida,+Uttar+Pradesh&output=embed",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+Noida"
+  },
+  "faqSection": {
+    "heading": "Frequently Asked Questions",
+    "defaultOpenIndex": 0,
+    "items": [
+      {
+        "question": "1. Is laser hair reduction permanent?",
+        "answer": "Laser treatments significantly reduce hair growth. Maintenance sessions may be required over time."
+      },
+      {
+        "question": "2. Does laser hair removal hurt?",
+        "answer": "Advanced lasers provide minimal discomfort with precision targeting across face, body, and sensitive areas."
+      },
+      {
+        "question": "3. How many sessions are required?",
+        "answer": "Following your scheduled series—typically 6-8 sessions—delivers optimal long-term hair reduction, with occasional maintenance sessions as needed."
+      }
+    ]
+  },
+  "footerSection": {
+    "brandName": "Dr. Ritesh Aesthetics",
+    "brandTagline": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75, Noida.",
+    "addressTitle": "Address",
+    "addressLines": [
+      "Shop No C-23, C-Tower, 5th",
+      "Floor, Spectrum Metro Mall,",
+      "Sector 75, Noida"
+    ],
+    "phoneTitle": "Phone",
+    "phoneDisplay": "+91 9999236389",
+    "phoneHref": "tel:+919999236389",
+    "hoursNote": "6-8 Session Series & Aftercare Support",
+    "emailTitle": "Email",
+    "emailDisplay": "info@drriteshaesthetics.com",
+    "emailHref": "mailto:info@drriteshaesthetics.com",
+    "copyrightText": "© 2026 Dr. Ritesh Aesthetics Clinic. All rights reserved."
+  }
+}

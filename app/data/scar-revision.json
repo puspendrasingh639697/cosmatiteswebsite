@@ -1,0 +1,155 @@
+{
+  "hero": {
+    "eyebrow": "Scar Care & Skin Texture • Noida",
+    "titlePrefix": "Scar Revision in",
+    "titleHighlight": "Noida",
+    "subtitle": "Transform Scars into Smooth, Even-Toned Skin — tailored cosmetic and revision care at Dr. Ritesh Aesthetics to minimize scar visibility and enhance skin texture and tone.",
+    "primaryCtaText": "Book Appointment",
+    "primaryCtaHref": "#schedule-appointment",
+    "secondaryCtaText": "Explore Details",
+    "secondaryCtaHref": "#scar-revision-overview",
+    "showImage": false
+  },
+  "overviewSection": {
+    "heading": "Transform Scars into Smooth, Even-Toned Skin",
+    "subHeading": "Transforming Scars into Smooth Skin",
+    "description": "At Dr. Ritesh Aesthetics, we understand that scars can be a source of concern for many individuals, impacting not only physical appearance but also confidence and emotional well-being. Our scar revision experts are dedicated to helping you achieve smoother, more aesthetically pleasing skin through various advanced procedures tailored to your unique needs.",
+    "whatIsHeading": "What Is Scar Revision?",
+    "whatIsDescription": "Scar revision is a cosmetic procedure designed to improve the appearance of scars resulting from injuries, surgeries, acne, or other skin conditions. While scars cannot be completely eliminated, our goal is to minimize their visibility and enhance the overall texture and tone of your skin.",
+    "typesHeading": "Types of Scars We Treat:",
+    "scarTypes": [
+      {
+        "title": "Hypertrophic Scars",
+        "description": "Raised scars that remain within the boundaries of the original injury. They often appear red or dark and may be itchy or painful."
+      },
+      {
+        "title": "Keloid Scars",
+        "description": "Thick, raised scars that extend beyond the original wound area. Keloids can be larger than the original injury and may cause discomfort."
+      },
+      {
+        "title": "Atrophic Scars",
+        "description": "Depressed scars that occur when the skin loses collagen during the healing process. Common examples include acne scars and scars from chickenpox."
+      },
+      {
+        "title": "Contracture Scars",
+        "description": "Scars resulting from the healing of burns or deeper wounds, leading to tight skin that may restrict movement."
+      }
+    ],
+    "approachHeading": "Our Approach to Scar Revision:",
+    "approachSteps": [
+      {
+        "number": "1.",
+        "title": "Comprehensive Consultation",
+        "description": "We begin with a detailed consultation to assess your scars, discuss your concerns, and review your medical history. This helps us determine the most appropriate treatment options for you."
+      },
+      {
+        "number": "2.",
+        "title": "Personalized Treatment Plans",
+        "description": "Our scar revision experts will create a customized treatment plan based on the type and severity of your scars, as well as your individual goals. Options may include:",
+        "subOptions": [
+          {
+            "title": "Laser Therapy",
+            "description": "Advanced laser treatments can help rejuvenate the skin, reduce redness, and stimulate collagen production, leading to smoother skin texture."
+          },
+          {
+            "title": "Surgical Revision",
+            "description": "In some cases, surgical techniques may be used to remove scar tissue and close the wound with minimal scarring."
+          },
+          {
+            "title": "Dermal Fillers",
+            "description": "For atrophic scars, dermal fillers can be used to plump and lift the skin, making scars less noticeable."
+          },
+          {
+            "title": "Microneedling",
+            "description": "This technique involves creating tiny punctures in the skin to promote collagen production and improve skin texture."
+          },
+          {
+            "title": "Chemical Peels",
+            "description": "Chemical solutions can be applied to the skin to remove the outer layer, improving the appearance of scars and promoting new skin growth"
+          }
+        ]
+      },
+      {
+        "number": "3.",
+        "title": "Realistic Expectations",
+        "description": "We will provide you with a clear understanding of what to expect from your chosen treatment, including anticipated results and recovery time"
+      }
+    ]
+  },
+  "recoveryAndBenefitsSection": {
+    "image": "/lip/ppp.webp",
+    "imageAlt": "Scar Revision assessment and post-treatment recovery care at Dr. Ritesh Aesthetics",
+    "recoveryHeading": "Recovery and Aftercare :",
+    "recoveryDescription": "Post-treatment care is crucial for optimal results. We will guide you through the aftercare process, which may include:",
+    "recoveryBullets": [
+      "Keeping the treated area clean and moisturized",
+      "Avoiding sun exposure and using sunscreen",
+      "Attending follow-up appointments to monitor healing and assess results"
+    ],
+    "ctaText": "MAKE AN APPOINTMENT",
+    "ctaHref": "#schedule-appointment",
+    "benefitsHeading": "Benefits of Scar Revision:",
+    "benefits": [
+      {
+        "title": "Enhanced Appearance",
+        "description": "Scar revision can significantly improve the aesthetic quality of scars, making them less noticeable and more in harmony with the surrounding skin."
+      },
+      {
+        "title": "Boosted Confidence",
+        "description": "Many patients report an increase in self-esteem and confidence after successful scar revision treatments."
+      },
+      {
+        "title": "Customized Solutions",
+        "description": "Our team is dedicated to finding the right approach for your unique scar type and personal preferences."
+      }
+    ],
+    "closingStatement": "At Dr. Ritesh Aesthetics, we believe that everyone deserves to feel comfortable in their skin. Our scar revision specialists are here to help you regain your confidence and achieve the smooth, beautiful skin you desire. Contact us today to schedule a consultation and learn about your options for scar revision."
+  },
+  "appointmentSidebar": {
+    "formTitle": "Schedule an Appointment",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Your Email",
+    "phonePlaceholder": "Your Mobile Number",
+    "messagePlaceholder": "Your Message",
+    "submitLabel": "Submit",
+    "successMessage": "Thank you! Your appointment request has been recorded.",
+    "clinicLabel": "Clinic Location",
+    "clinicAddress": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75, Noida",
+    "clinicHours": "Scar Revision & Skin Texture Consultations • Noida",
+    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75 Noida Map",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+Noida,+Uttar+Pradesh&output=embed",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+Noida"
+  },
+  "faqSection": {
+    "heading": "FAQs about Scar Revision",
+    "defaultOpenIndex": 0,
+    "items": [
+      {
+        "question": "1. What is scar revision?",
+        "answer": "Scar revision is a cosmetic procedure aimed at improving the appearance of scars. It can reduce visibility and enhance the texture of scars, though they may not be completely eliminated."
+      },
+      {
+        "question": "2. How long will it take to see results from scar revision?",
+        "answer": "Results and timelines vary depending on your scar type and chosen approach—such as laser therapy, microneedling, chemical peels, dermal fillers, or surgical revision—and are reviewed during your consultation and follow-up visits."
+      }
+    ]
+  },
+  "footerSection": {
+    "brandName": "Dr. Ritesh Aesthetics",
+    "brandTagline": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75, Noida.",
+    "addressTitle": "Address",
+    "addressLines": [
+      "Shop No C-23, C-Tower, 5th",
+      "Floor, Spectrum Metro Mall,",
+      "Sector 75, Noida"
+    ],
+    "phoneTitle": "Phone",
+    "phoneDisplay": "+91 9999236389",
+    "phoneHref": "tel:+919999236389",
+    "hoursNote": "Personalized Scar Consultations & Follow-Ups",
+    "emailTitle": "Email",
+    "emailDisplay": "info@drriteshaesthetics.com",
+    "emailHref": "mailto:info@drriteshaesthetics.com",
+    "copyrightText": "© 2026 Dr. Ritesh Aesthetics Clinic. All rights reserved."
+  }
+}

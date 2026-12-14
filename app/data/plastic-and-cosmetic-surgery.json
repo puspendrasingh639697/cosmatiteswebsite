@@ -1,0 +1,199 @@
+{
+  "hero": {
+    "eyebrow": "Cosmetic & Reconstructive Care • Noida",
+    "titlePrefix": "Plastic and Cosmetic",
+    "titleHighlight": "Surgery",
+    "subtitle": "Trusted Plastic and Cosmetic Surgery in Noida for Natural-Looking Results — safe, tailored aesthetic and reconstructive care at Dr. Ritesh Aesthetics.",
+    "primaryCtaText": "Book Appointment",
+    "primaryCtaHref": "#schedule-appointment",
+    "secondaryCtaText": "Explore Services",
+    "secondaryCtaHref": "#plastic-surgery-overview",
+    "showImage": false
+  },
+  "overviewSection": {
+    "heading": "Trusted Plastic and Cosmetic Surgery in Noida for Natural-Looking Results",
+    "subHeading": "Transform Your Appearance and Enhance Your Confidence",
+    "description": "At Dr. Ritesh Aesthetics, we specialize in a wide range of cosmetic and reconstructive procedures designed to enhance your natural beauty, boost your confidence, and help you feel more comfortable in your own skin. Whether you’re considering treatments for aesthetic enhancement or reconstructive purposes, our experienced team is committed to delivering outstanding results with safety and precision.",
+    "servicesHeading": "Our Services Include:",
+    "serviceCategories": [
+      {
+        "title": "1. Breast Surgery (Non Surgical)",
+        "items": [
+          {
+            "name": "Breast Augmentation",
+            "description": "Enhance the size and shape of your breasts using implants or fat transfer, customized to your individual desires."
+          },
+          {
+            "name": "Breast Lift (Mastopexy)",
+            "description": "Lift sagging breasts for a more youthful appearance, restoring firmness and shape."
+          },
+          {
+            "name": "Breast Reduction",
+            "description": "Reduce excessively large breasts to alleviate physical discomfort and achieve a more balanced figure."
+          }
+        ]
+      },
+      {
+        "title": "2. Facial Procedures (Non surgical )",
+        "items": [
+          {
+            "name": "Rhinoplasty",
+            "description": "Reshape the nose to improve facial balance or correct functional issues like breathing difficulties."
+          },
+          {
+            "name": "Facelift",
+            "description": "Reduce the signs of aging by lifting and tightening sagging skin, giving a more youthful, rejuvenated look."
+          },
+          {
+            "name": "Eyelid Surgery (Blepharoplasty)",
+            "description": "Remove excess skin and fat from the eyelids to enhance the eyes’ appearance and improve vision."
+          },
+          {
+            "name": "Chin and Cheek Implants",
+            "description": "Enhance facial contours and create harmony with implants tailored to your features."
+          }
+        ]
+      },
+      {
+        "title": "3. Body Contouring (Non Surgical)",
+        "items": [
+          {
+            "name": "Liposuction",
+            "description": "Remove stubborn fat deposits from various areas of the body, helping to achieve a slimmer, more sculpted outline."
+          },
+          {
+            "name": "Tummy Tuck (Abdominoplasty)",
+            "description": "Tighten and flatten the abdomen by removing excess skin and fat, ideal for individuals post-pregnancy or significant weight loss."
+          },
+          {
+            "name": "Body Lift",
+            "description": "Improve overall body shape by addressing sagging skin and excess fat in multiple areas after substantial weight loss."
+          },
+          {
+            "name": "Hair Transplant",
+            "description": "Restore natural hair growth and achieve a fuller, thicker look with advanced hair transplant techniques and personalized treatment plans."
+          },
+          {
+            "name": "Dimple Plasty",
+            "description": "Enhance your smile with natural-looking dimples through a minimally invasive cosmetic procedure tailored to your facial features."
+          },
+          {
+            "name": "Face Slimming (Buccal Fat Reduction)",
+            "description": "Achieve a more defined facial contour by reducing excess cheek fat through a personalized cosmetic procedure."
+          }
+        ]
+      },
+      {
+        "title": "4. Skin Treatments (Non Surgical)",
+        "items": [
+          {
+            "name": "Chemical Peels",
+            "description": "Improve skin texture and tone by exfoliating the outer layer, reducing fine lines, sun damage, and acne scars."
+          },
+          {
+            "name": "Laser Skin Resurfacing",
+            "description": "Use advanced laser technology to treat skin imperfections, promoting collagen production and achieving smoother skin."
+          }
+        ]
+      },
+      {
+        "title": "5. Non-Surgical Treatments",
+        "items": [
+          {
+            "name": "Anti-Aging Treatments and Dermal Fillers",
+            "description": "Smooth wrinkles and restore volume to the face with minimally invasive injectables, providing immediate rejuvenation without surgery."
+          },
+          {
+            "name": "Skin Rejuvenation Treatments",
+            "description": "Explore various options, such as microneedling and HydraFacials, to enhance skin texture and appearance."
+          }
+        ]
+      }
+    ],
+    "approachHeading": "Our Approach to Care:",
+    "approachItems": [
+      {
+        "title": "Personalized Consultations",
+        "description": "Your journey begins with an in-depth consultation where we discuss your aesthetic goals, medical history, and treatment options. Our specialists will address any concerns and provide realistic expectations for your procedure."
+      },
+      {
+        "title": "State-of-the-Art Facilities",
+        "description": "Our modern surgical facilities are equipped with the latest technology to ensure safe, efficient procedures. Patient safety and comfort are our top priorities throughout your surgical experience."
+      },
+      {
+        "title": "Comprehensive Support",
+        "description": "From the initial consultation to post-operative recovery, our dedicated team is here to support you. We provide thorough pre-surgical evaluations and clear post-operative care instructions to ensure your recovery goes smoothly."
+      }
+    ]
+  },
+  "recoverySection": {
+    "image": "/lip/plastic.webp",
+    "imageAlt": "Facial aesthetic planning and recovery care at Dr. Ritesh Aesthetics in Noida",
+    "heading": "Recovery and Aftercare :",
+    "description": "Recovery times vary depending on the procedure, and our team will provide you with specific instructions to ensure optimal healing. This may include:",
+    "bullets": [
+      "Post-operative follow-ups to monitor your progress",
+      "Guidelines for managing discomfort and promoting healing",
+      "Recommendations for activity restrictions during recovery"
+    ],
+    "ctaText": "MAKE AN APPOINTMENT",
+    "ctaHref": "#schedule-appointment",
+    "closingHeading": "Achieve Your Aesthetic Goals with Confidence",
+    "closingDescription": "At Dr. Ritesh Aesthetics, we believe everyone deserves to feel confident in their skin. Whether you're considering plastic surgery for reconstructive reasons or cosmetic enhancement, our skilled surgeons are here to help you achieve your desired results safely and effectively. Contact us today to schedule a consultation and take the first step toward a more confident you."
+  },
+  "appointmentSidebar": {
+    "formTitle": "Schedule an Appointment",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Your Email",
+    "phonePlaceholder": "Your Mobile Number",
+    "messagePlaceholder": "Your Message",
+    "submitLabel": "Submit",
+    "successMessage": "Thank you! Your appointment request has been recorded.",
+    "clinicLabel": "Clinic Location",
+    "clinicAddress": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75, Noida",
+    "clinicHours": "Cosmetic & Reconstructive Consultations • Noida",
+    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75 Noida Map",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+Noida,+Uttar+Pradesh&output=embed",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+Noida"
+  },
+  "faqSection": {
+    "heading": "Frequently Asked Questions",
+    "defaultOpenIndex": 0,
+    "items": [
+      {
+        "question": "1. What is the recovery time for plastic and cosmetic surgeries?",
+        "answer": "Recovery time varies depending on the type of procedure. Generally, minimally invasive procedures like Botox or dermal fillers have little to no downtime, while surgeries like breast augmentation or tummy tucks may require several weeks for full recovery. Our team will provide you with specific aftercare instructions and follow-up appointments to ensure your healing process goes smoothly."
+      },
+      {
+        "question": "2. Are the results from plastic surgery permanent?",
+        "answer": "Longevity depends on the specific treatment or procedure, your individual anatomy, and lifestyle factors, which our specialists review during your personalized consultation."
+      },
+      {
+        "question": "3. How do I know which procedure is right for me?",
+        "answer": "During your in-depth consultation, we discuss your aesthetic goals, medical history, and treatment options to recommend a safe, tailored plan with realistic expectations."
+      },
+      {
+        "question": "4. Will the results look natural?",
+        "answer": "Our team focuses on enhancing natural beauty, facial balance, and harmony with personalized planning and precise technique for natural-looking results."
+      }
+    ]
+  },
+  "footerSection": {
+    "brandName": "Dr. Ritesh Aesthetics",
+    "brandTagline": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75, Noida.",
+    "addressTitle": "Address",
+    "addressLines": [
+      "Shop No C-23, C-Tower, 5th",
+      "Floor, Spectrum Metro Mall,",
+      "Sector 75, Noida"
+    ],
+    "phoneTitle": "Phone",
+    "phoneDisplay": "+91 9999236389",
+    "phoneHref": "tel:+919999236389",
+    "hoursNote": "Personalized Consultations & Follow-Ups",
+    "emailTitle": "Email",
+    "emailDisplay": "info@drriteshaesthetics.com",
+    "emailHref": "mailto:info@drriteshaesthetics.com",
+    "copyrightText": "© 2026 Dr. Ritesh Aesthetics Clinic. All rights reserved."
+  }
+}

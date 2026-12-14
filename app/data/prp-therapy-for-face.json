@@ -1,0 +1,110 @@
+{
+  "hero": {
+    "eyebrow": "Platelet-Rich Plasma & Skin Repair • Noida",
+    "titlePrefix": "PRP Therapy for Face in",
+    "titleHighlight": "Noida",
+    "subtitle": "Natural Skin Rejuvenation with PRP (Skin Repair) Therapy — stimulating collagen production with your own platelet-rich plasma for smoother, firmer, and more youthful-looking skin.",
+    "primaryCtaText": "Book Appointment",
+    "primaryCtaHref": "#schedule-appointment",
+    "secondaryCtaText": "Explore Details",
+    "secondaryCtaHref": "#prp-therapy-overview",
+    "showImage": false
+  },
+  "overviewSection": {
+    "heading": "Natural Skin Rejuvenation with PRP (Skin Repair) Therapy",
+    "subHeading": "Rejuvenate and Restore Your Skin Naturally with Skin Repair Therapy",
+    "description": "Skin Repair Treatment (Natural Rejuvenation): This advanced treatment uses your own blood to stimulate collagen production, enhancing the texture, tone, and elasticity of your skin. Ideal for those seeking a non-invasive solution to combat signs of aging and achieve a radiant complexion.",
+    "processHeading": "The Treatment Process:",
+    "processSteps": [
+      {
+        "title": "1. Blood Draw",
+        "description": "A small amount of blood is taken from your arm."
+      },
+      {
+        "title": "2. Separation",
+        "description": "The blood is processed to extract platelet-rich plasma."
+      },
+      {
+        "title": "3. Injection",
+        "description": "The plasma is injected into specific facial areas to promote collagen production and skin regeneration."
+      }
+    ],
+    "candidateHeading": "Who is an Ideal Candidate for Skin Repair Therapy?",
+    "candidateIntro": "Skin Repair Therapy is suitable for individuals looking to enhance skin texture, reduce aging signs, and restore skin elasticity. It is particularly effective for those dealing with:",
+    "candidateBullets": [
+      "Fine lines and wrinkles",
+      "Dull or uneven skin tone"
+    ]
+  },
+  "resultsAndCareSection": {
+    "image": "/lip/ppt.webp",
+    "imageAlt": "PRP Therapy for Face facial rejuvenation treatment in Noida at Dr. Ritesh Aesthetics",
+    "resultsHeading": "Results :",
+    "resultsDescription": "Skin Repair Treatment results gradually appear as your skin responds to the therapy. Most patients see firmer, smoother, and more youthful skin within a few weeks. The full effects typically last 12 to 18 months, and follow-up sessions can be scheduled to maintain and enhance results.",
+    "recoveryHeading": "Recovery and Aftercare",
+    "recoveryDescription": "There is minimal to no downtime with Skin Repair Therapy. Some individuals may notice slight redness or swelling in treated areas, which usually subsides within a few hours to a day. For best results, it's important to follow aftercare instructions from your specialist—this includes avoiding direct sun exposure and using gentle skincare products.",
+    "ctaText": "MAKE AN APPOINTMENT",
+    "ctaHref": "#schedule-appointment",
+    "scheduleHeading": "Schedule Your Consultation",
+    "scheduleDescription": "If you're looking for a natural and effective way to rejuvenate your skin and reduce visible signs of aging, skin repair therapy could be the ideal solution. Contact us at Dr. Ritesh Aesthetics today to schedule your consultation and discover how this innovative treatment can help you achieve smoother, firmer, and more youthful-looking skin."
+  },
+  "appointmentSidebar": {
+    "formTitle": "Schedule an Appointment",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Your Email",
+    "phonePlaceholder": "Your Mobile Number",
+    "messagePlaceholder": "Your Message",
+    "submitLabel": "Submit",
+    "successMessage": "Thank you! Your appointment request has been recorded.",
+    "clinicLabel": "Clinic Location",
+    "clinicAddress": "Dr. Ritesh Aesthetics, Spectrum Metro Mall, Sector 75, Noida",
+    "clinicHours": "PRP Skin Repair & Rejuvenation • Noida",
+    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75 Noida Map",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+Noida,+Uttar+Pradesh&output=embed",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+Noida"
+  },
+  "faqSection": {
+    "heading": "Frequently Asked Questions",
+    "defaultOpenIndex": 0,
+    "items": [
+      {
+        "question": "1. Is Skin Repair therapy painful?",
+        "answer": "The procedure is relatively comfortable. A numbing cream is applied to the treated areas before the injections to minimize discomfort."
+      },
+      {
+        "question": "2. How long does it take to see results?",
+        "answer": "Results gradually appear as your skin responds to the therapy, with most patients seeing firmer, smoother, and more youthful skin within a few weeks."
+      },
+      {
+        "question": "3. How long do the results last?",
+        "answer": "Full effects typically last 12 to 18 months, and follow-up sessions can be scheduled to maintain and enhance results."
+      },
+      {
+        "question": "4. Are there any side effects?",
+        "answer": "Downtime is minimal to none; slight redness or swelling in treated areas may occur and usually subsides within a few hours to a day when aftercare instructions are followed."
+      },
+      {
+        "question": "5. How many treatments are needed?",
+        "answer": "Your specialist can recommend a tailored plan and follow-up sessions during your consultation to maintain and enhance collagen and skin rejuvenation results."
+      }
+    ]
+  },
+  "footerSection": {
+    "brandName": "Dr. Ritesh Aesthetics",
+    "brandTagline": "Spectrum Metro Mall, Sector 75, Noida • Natural PRP Skin Repair & Facial Rejuvenation.",
+    "addressTitle": "Address",
+    "addressLines": [
+      "Spectrum Metro Mall,",
+      "Sector 75, Noida,",
+      "Uttar Pradesh"
+    ],
+    "phoneTitle": "Phone",
+    "phoneDisplay": "+91 98765 43210",
+    "phoneHref": "tel:+919876543210",
+    "hoursNote": "Personalized Consultations & Follow-Ups",
+    "emailTitle": "Email",
+    "emailDisplay": "info@cosmatites.com",
+    "emailHref": "mailto:info@cosmatites.com",
+    "copyrightText": "© 2026 Dr. Ritesh Aesthetics Clinic. All rights reserved."
+  }
+}

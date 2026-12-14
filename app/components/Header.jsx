@@ -23,6 +23,11 @@ const ALL_SERVICES = [
         { label: "Lip-augmentation-and-reduction", href: "/lip-augmentation-and-reduction" },
          { label: "Facial-injury-treatment", href: "facial-injury-treatment" },
          { label: "Hydrafacial", href: "/hydrafacial" },
+         { label: "Laser-hair-reduction", href: "/laser-hair-reduction" },
+          { label: "Plastic-and-cosmetic-surgery", href: "/plastic-and-cosmetic-surgery" },
+           { label: "Prp-therapy-for-face", href: "/prp-therapy-for-face" },
+           { label: "Rhinoplasty", href: "/rhinoplasty" },
+            { label: "Scar-revision", href: "/scar-revision" },
  
 ];
 
@@ -47,31 +52,16 @@ export default function Header() {
       data-section-name="Header Navigation"
       className="sticky top-0 z-50 relative border-b border-[#EBC37A]/20 bg-[#143628] text-white shadow-md"
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
-        {/* Brand Logo */}
-        <Link href="/" className="group flex shrink-0 items-center gap-3">
-          <svg
-            className="h-9 w-9 text-[#EBC37A] transition-transform duration-300 group-hover:scale-105"
-            viewBox="0 0 48 48"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth={1.8}
-            aria-hidden="true"
-          >
-            <path d="M24 8C20 15 19 22 24 30C29 22 28 15 24 8Z" />
-            <path d="M24 30C17 26 12 20 12 13C18 15 22 20 24 30Z" />
-            <path d="M24 30C31 26 36 20 36 13C30 15 26 20 24 30Z" />
-            <path d="M24 32C15 31 8 27 6 21C13 21 19 24 24 32Z" />
-            <path d="M24 32C33 31 40 27 42 21C35 21 29 24 24 32Z" />
-            <path d="M10 36C18 39 30 39 38 36" strokeLinecap="round" />
-          </svg>
-          <div className="leading-tight">
-            <span className="block font-serif text-base font-semibold tracking-wider text-white sm:text-lg">
-              
-            </span>
-           
-          </div>
-        </Link>
+      <div className="mx-auto flex max-w-8xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
+       {/* Brand Logo */}
+<Link href="/" className="group flex shrink-0 items-center gap-3">
+  <img
+    src="/image/logo.jpg"
+    alt="Dr. Ritesh Aesthetics Logo"
+    className="h-10 w-auto max-w-[160px]  object-contain transition-transform duration-300 group-hover:scale-105 sm:h-11"
+  />
+ 
+</Link>
 
         {/* Desktop Navigation Links */}
         <nav

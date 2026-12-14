@@ -1,0 +1,139 @@
+{
+  "hero": {
+    "eyebrow": "Nasal Aesthetics & Functional Care • Noida",
+    "titlePrefix": "Rhinoplasty in",
+    "titleHighlight": "Noida",
+    "subtitle": "Transform Your Profile with Expert Rhinoplasty — surgical reshaping designed to enhance both appearance and nasal function with natural-looking results at Dr. Ritesh Aesthetics.",
+    "primaryCtaText": "Book Appointment",
+    "primaryCtaHref": "#schedule-appointment",
+    "secondaryCtaText": "Explore Details",
+    "secondaryCtaHref": "#rhinoplasty-overview",
+    "showImage": false
+  },
+  "overviewSection": {
+    "heading": "Rhinoplasty",
+    "subHeading": "Transform Your Profile with Expert Rhinoplasty",
+    "description": "Rhinoplasty, commonly known as a nose job, is a surgical procedure designed to enhance the appearance and functionality of the nose. At Dr. Ritesh Aesthetics, our skilled surgeons specialize in creating natural-looking results that harmonize with your facial features.",
+    "whyHeading": "Why Consider Rhinoplasty?",
+    "whyIntro": "People may choose rhinoplasty for a variety of reasons, including:",
+    "whyReasons": [
+      {
+        "title": "Aesthetic Enhancements",
+        "description": "To address features such as a prominent bump, wide nostrils, or an asymmetrical tip."
+      },
+      {
+        "title": "Functional Improvements",
+        "description": "To address breathing difficulties caused by structural irregularities, such as a deviated septum."
+      },
+      {
+        "title": "Trauma Reconstruction",
+        "description": "To repair nasal deformities resulting from accidents or injuries."
+      }
+    ],
+    "procedureHeading": "The Rhinoplasty Procedure:",
+    "procedureSteps": [
+      {
+        "number": "1.",
+        "title": "Consultation and Planning",
+        "description": "During your consultation, our surgeon will assess your nose, discuss your aesthetic goals, and create a personalized treatment plan."
+      },
+      {
+        "number": "1.",
+        "title": "Anesthesia",
+        "description": "Rhinoplasty is typically performed under general anesthesia or sedation, ensuring your comfort throughout the procedure."
+      },
+      {
+        "number": "2.",
+        "title": "Surgical Techniques",
+        "description": "Depending on your needs, we may use an open or closed technique to reshape the nasal structures. This involves making incisions inside the nostrils or across the columella."
+      },
+      {
+        "number": "3.",
+        "title": "Nose Reshaping",
+        "description": "The surgeon will modify the underlying bone and cartilage to achieve the desired shape, followed by suturing the incisions."
+      },
+      {
+        "number": "4.",
+        "title": "Post-Operative Care",
+        "description": "After the surgery, you’ll receive detailed aftercare instructions to promote healing and ensure the best possible results."
+      }
+    ]
+  },
+  "recoveryAndBenefitsSection": {
+    "image": "/lip/ppr.webp",
+    "imageAlt": "Rhinoplasty assessment and recovery care at Dr. Ritesh Aesthetics in Noida",
+    "recoveryHeading": "Recovery and Aftercare",
+    "recoveryDescription": "Recovery from rhinoplasty typically takes a few weeks. Initial swelling and bruising may occur, and our team will provide specific instructions for managing discomfort, avoiding certain activities, and attending follow-up appointments to monitor healing.",
+    "ctaText": "MAKE AN APPOINTMENT",
+    "ctaHref": "#schedule-appointment",
+    "benefitsHeading": "Benefits of Rhinoplasty:",
+    "benefits": [
+      {
+        "title": "Enhanced Appearance",
+        "description": "Achieve a nose that complements your facial features, boosting your confidence and self-esteem."
+      },
+      {
+        "title": "Improved Breathing",
+        "description": "Functional rhinoplasty can alleviate breathing issues, improving your overall quality of life."
+      },
+      {
+        "title": "Long-Lasting Results",
+        "description": "With proper care, the results of rhinoplasty can be permanent, providing long-term satisfaction."
+      }
+    ],
+    "closingStatement": "At Dr. Ritesh Aesthetics, we are dedicated to helping you achieve the nose you've always desired with our expert rhinoplasty services.",
+    "scheduleHeading": "Schedule Your Consultation",
+    "scheduleDescription": "If you're considering rhinoplasty to enhance your appearance or improve your breathing, contact Dr. Ritesh Aesthetics today to schedule a consultation. Our experienced team will help you achieve the nose you've always wanted."
+  },
+  "appointmentSidebar": {
+    "formTitle": "Schedule an Appointment",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Your Email",
+    "phonePlaceholder": "Your Mobile Number",
+    "messagePlaceholder": "Your Message",
+    "submitLabel": "Submit",
+    "successMessage": "Thank you! Your appointment request has been recorded.",
+    "clinicLabel": "Clinic Location",
+    "clinicAddress": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75, Noida",
+    "clinicHours": "Rhinoplasty & Nasal Consultations • Noida",
+    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75 Noida Map",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+Noida,+Uttar+Pradesh&output=embed",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+Noida"
+  },
+  "faqSection": {
+    "heading": "FAQs about Rhinoplasty",
+    "defaultOpenIndex": 0,
+    "items": [
+      {
+        "question": "1. What is rhinoplasty?",
+        "answer": "Rhinoplasty is a surgical procedure that reshapes the nose for either aesthetic or functional purposes, such as improving appearance or addressing breathing difficulties."
+      },
+      {
+        "question": "2. How long does recovery take after rhinoplasty?",
+        "answer": "Recovery typically takes a few weeks, with initial swelling and bruising gradually improving as you follow aftercare guidance and attend scheduled follow-up appointments."
+      },
+      {
+        "question": "3. Can rhinoplasty help with breathing problems?",
+        "answer": "Yes, functional rhinoplasty can address breathing difficulties caused by structural irregularities such as a deviated septum while harmonizing with facial features."
+      }
+    ]
+  },
+  "footerSection": {
+    "brandName": "Dr. Ritesh Aesthetics",
+    "brandTagline": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75, Noida.",
+    "addressTitle": "Address",
+    "addressLines": [
+      "Shop No C-23, C-Tower, 5th",
+      "Floor, Spectrum Metro Mall,",
+      "Sector 75, Noida"
+    ],
+    "phoneTitle": "Phone",
+    "phoneDisplay": "+91 9999236389",
+    "phoneHref": "tel:+919999236389",
+    "hoursNote": "Personalized Rhinoplasty Consultations & Follow-Ups",
+    "emailTitle": "Email",
+    "emailDisplay": "info@drriteshaesthetics.com",
+    "emailHref": "mailto:info@drriteshaesthetics.com",
+    "copyrightText": "© 2026 Dr. Ritesh Aesthetics Clinic. All rights reserved."
+  }
+}
