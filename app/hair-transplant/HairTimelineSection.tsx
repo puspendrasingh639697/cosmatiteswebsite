@@ -40,19 +40,19 @@ export default function HairTimelineSection() {
     <section
       id="sec-timeline"
       aria-labelledby="process-heading"
-      className="relative w-full max-w-none scroll-mt-24 border-t border-b border-[#E8DCD0] bg-[#F8F5EF] px-0 py-8 font-[family-name:var(--font-jakarta),sans-serif] sm:py-10 lg:py-12"
+      className="relative w-full max-w-none scroll-mt-24 border-t border-b border-[#E8DCD0] bg-white px-0 py-8 sm:py-10 lg:py-12"
     >
       <div className="w-full px-6 sm:px-8">
-        {/* Section Heading */}
+        {/* Creative Heading */}
         <div className="mx-auto mb-6 max-w-2xl text-center sm:mb-7">
           <div className="mb-1.5 flex items-center justify-center gap-3 sm:gap-4">
             <span className="h-[1.5px] w-8 bg-[#D6B65C] sm:w-20" />
             <h2
               id="process-heading"
-              className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold tracking-tight text-[#00583F] sm:text-3xl lg:text-[36px]"
+              className="text-2xl font-bold tracking-tight text-[#00583F] sm:text-3xl lg:text-[36px]"
             >
-              4-Step Hair Transplant{" "}
-              <span className="text-[#D6B65C]">Process</span>
+              From First Graft to{" "}
+              <span className="text-[#D6B65C]">Full Crown Density</span>
             </h2>
             <span className="h-[1.5px] w-8 bg-[#D6B65C] sm:w-20" />
           </div>
@@ -62,36 +62,33 @@ export default function HairTimelineSection() {
             planning to lush regrowth.
           </p>
         </div>
+      </div>
 
-        {/* 4 Image + Step Cards */}
-        <div className="grid w-full grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
+      {/* Full-Width Patti (#00583F BG + Gold Tinted Images) */}
+      <div className="w-full border-y border-[#D6B65C] bg-[#00583F] px-6 py-10 text-white sm:px-10 sm:py-12">
+        <div className="mx-auto grid max-w-8xl grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
           {PROCESS_STEPS.map((item) => (
-            <article
+            <div
               key={item.step}
-              className="flex flex-col overflow-hidden rounded-xl border border-[#E8DCD0] bg-white shadow-2xs transition-all duration-200 hover:border-[#D6B65C] hover:shadow-md"
+              className="flex flex-col items-center text-center"
             >
-              {/* Top Illustration Box */}
-              <div className="relative flex h-40 w-full items-center justify-center overflow-hidden border-b border-[#E8DCD0] bg-[#F8F5EF] p-3 sm:h-44">
+              <div className="relative flex h-20 w-20 items-center justify-center overflow-hidden rounded-full  bg-white shadow-sm sm:h-24 sm:w-24">
                 <img
                   src={item.image}
                   alt={item.alt}
-                  className="block h-full w-full select-none object-contain object-center"
+                  className="block h-full w-full select-none object-contain p-2 brightness-110 contrast-110 sepia hue-rotate-[-8deg] saturate-150"
                 />
-                <span className="absolute top-2.5 left-2.5 inline-flex h-7 w-8 items-center justify-center rounded-md border border-[#D6B65C] bg-[#00583F] text-xs font-bold text-white shadow-2xs">
-                  0{item.step}
-                </span>
+                <span className="pointer-events-none absolute inset-0 rounded-full bg-[#D6B65C]/25 mix-blend-color" />
               </div>
 
-              {/* Card Content */}
-              <div className="flex flex-1 flex-col justify-start p-4 text-center">
-                <h3 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold leading-snug text-[#00583F] sm:text-xl">
-                  {item.title}
-                </h3>
-                <p className="mt-1.5 text-xs leading-relaxed text-[#263C32]/90 sm:text-[13px]">
-                  {item.description}
-                </p>
-              </div>
-            </article>
+              <h3 className="mt-4 text-base font-bold text-white sm:text-lg">
+                {item.title}
+              </h3>
+
+              <p className="mt-1.5 max-w-[240px] text-xs leading-relaxed text-white/85 sm:text-[13px]">
+                {item.description}
+              </p>
+            </div>
           ))}
         </div>
       </div>

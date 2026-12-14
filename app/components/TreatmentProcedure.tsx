@@ -1,32 +1,30 @@
-
-
 const procedureSteps = [
   {
     step: "01",
-    title: "Consultation",
+    title: "Consultation & Skin Analysis",
     image: "/image/treatment5.jpg",
-    alt: "Consultation",
+    alt: "Consultation and Skin Analysis at La Medix",
     objectClass: "object-[50%_20%]",
     description:
-      "Dr Neha will talk with you to understand your goals and make a personalized plan.",
+      "Visit La Medix for a detailed skin and aesthetic evaluation where our specialists understand your concerns and craft a customized care plan.",
   },
   {
     step: "02",
-    title: "Treatment",
+    title: "Precision Aesthetic Care",
     image: "/image/treatment4.jpg",
-    alt: "Treatment",
+    alt: "Precision Aesthetic Treatment at La Medix",
     objectClass: "object-[50%_35%]",
     description:
-      "Using advanced techniques, we perform the procedure with care.",
+      "Every session at La Medix is carried out using US-FDA approved technology and gentle clinical protocols for safe, comfortable results.",
   },
   {
     step: "03",
-    title: "Aftercare",
+    title: "Guided Recovery & Follow-Up",
     image: "/image/treatment3.jpg",
-    alt: "Aftercare",
+    alt: "Guided Recovery and Aftercare at La Medix",
     objectClass: "object-[50%_20%]",
     description:
-      "We guide you on how to recover quickly and get the best results.",
+      "Our clinic team provides clear post-treatment skincare guidance and follow-up support to help you maintain healthy, long-lasting radiance.",
   },
 ];
 
@@ -35,24 +33,24 @@ export default function TreatmentProcedure() {
     <section
       id="treatment-procedure"
       aria-labelledby="treatment-procedure-heading"
-      className="w-full scroll-mt-24  bg-[#F8F5EF] px-5 pt-12 pb-12 sm:px-8 sm:pt-14 sm:pb-14 lg:px-12 lg:pt-16 lg:pb-16 font-[family-name:var(--font-jakarta),sans-serif]"
+      className="w-full scroll-mt-24 bg-white px-5 pt-12 pb-12 sm:px-8 sm:pt-14 sm:pb-14 lg:px-12 lg:pt-16 lg:pb-16"
     >
-      <div className="mx-auto max-w-6xl">
+      <div className="mx-auto max-w-8xl">
         {/* Section Header */}
         <div className="mx-auto mb-8 max-w-3xl text-center sm:mb-10">
          
           <h2
             id="treatment-procedure-heading"
-            className="mt-1.5 font-[family-name:var(--font-cormorant),serif] text-[30px] font-semibold leading-[1.15] text-[#00583F] sm:text-[36px] lg:text-[40px]"
+            className="mt-1.5 text-[30px] font-semibold leading-[1.15] text-[#00583F] sm:text-[36px] lg:text-[40px]"
           >
-            Our Aesthetic Treatment{" "}
-            <span className="text-[#D6B65C]">Procedure</span>
+            How Care Works at{" "}
+            <span className="text-[#D6B65C]">La Medix</span>
           </h2>
           <div className="mx-auto mt-2.5 h-[2px] w-16 rounded-full bg-[#D6B65C]" />
           <p className="mt-3 text-[13px] leading-[1.65] text-[#263C32] sm:text-[14px]">
-            Dr. Neha&apos;s Clinic is one of the leading aesthetic treatment
-            centers in Delhi. We make the process easy for you with just three
-            simple steps:
+            Meera Bagh, Paschim Vihar, Delhi-87  La Medix delivers
+            personalized skin, hair, and aesthetic care through a transparent
+            three-step clinical process:
           </p>
         </div>
 
@@ -61,7 +59,7 @@ export default function TreatmentProcedure() {
           {procedureSteps.map((item) => (
             <div
               key={item.title}
-              className="flex flex-col items-center rounded-lg border border-[#E8DCD0] bg-white p-3.5 sm:p-4 shadow-xs transition-all duration-200 hover:border-[#D6B65C] hover:shadow-md"
+              className="flex flex-col items-center rounded-lg border border-[#E8DCD0] bg-white p-3.5 shadow-xs transition-all duration-200 hover:border-[#D6B65C] hover:shadow-md sm:p-4"
             >
               <div className="h-[185px] w-full overflow-hidden rounded-md border border-[#E8DCD0] bg-[#F8F5EF] sm:h-[200px] lg:h-[210px]">
                 <img
@@ -71,9 +69,7 @@ export default function TreatmentProcedure() {
                 />
               </div>
 
-              
-
-              <h3 className="mt-0.5 mb-1.5 text-center font-[family-name:var(--font-cormorant),serif] text-[20px] font-semibold leading-snug text-[#00583F] sm:text-[22px]">
+              <h3 className="mt-3 mb-1.5 text-center text-[20px] font-semibold leading-snug text-[#00583F] sm:text-[22px]">
                 {item.title}
               </h3>
 

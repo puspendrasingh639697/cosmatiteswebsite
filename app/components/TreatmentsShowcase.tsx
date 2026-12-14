@@ -5,37 +5,38 @@ export default function TreatmentsShowcase() {
     <section
       id="treatments-showcase"
       aria-labelledby="treatments-showcase-heading"
-      className="w-full scroll-mt-24 border-t border-[#E8DCD0] bg-[#F8F5EF] pt-14 sm:pt-16 lg:pt-20"
+      className="w-full scroll-mt-24 border-t border-[#E8DCD0] bg-[#F8F5EF]"
     >
-      {/* Top Centered Heading & Intro */}
-      <div className="mx-auto mb-10 max-w-7xl px-6 text-center sm:mb-12 sm:px-10 lg:px-14">
-        <div className="mx-auto max-w-4xl">
-          <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#00583F]">
-            Aesthetic &amp; Dermatology Suite
-          </p>
-          <h2
-            id="treatments-showcase-heading"
-            className="mt-1.5 font-[family-name:var(--font-cormorant),serif] text-[32px] font-semibold leading-[1.15] text-[#00583F] sm:text-[38px] lg:text-[44px]"
-          >
-            Comprehensive Range of Aesthetic Treatments in{" "}
-            <span className="text-[#D6B65C]">Delhi</span>
-          </h2>
-          <div className="mx-auto mt-3 h-[2px] w-16 rounded-full bg-[#D6B65C]" />
-          <p className="mt-4 font-[family-name:var(--font-jakarta),sans-serif] text-[13px] leading-[1.78] text-[#263C32] sm:text-[14px] md:text-[15px]">
-            Dr. Neha Batra&apos;s Delhi clinic provides a variety of modern
-            Aesthetic treatments such as Botox, dermal fillers, lip fillers, and
-            laser hair removal. These treatments address anti-aging, body
-            contouring, and a variety of skincare concerns. Whether you wish to
-            look younger or address a specific issue, we provide safe and
-            exceptional care tailored to your needs. Each therapy is tailored to
-            your specific requirements and provides the finest possible outcomes.
-          </p>
+      {/* Top Centered Heading & Intro (#00583F + White Text) */}
+      <div className="w-full bg-[#00583F] py-14 text-white sm:py-16 lg:py-20">
+        <div className="mx-auto max-w-7xl px-6 text-center sm:px-10 lg:px-14">
+          <div className="mx-auto max-w-4xl">
+            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#D6B65C]">
+              La Medix • Aesthetic &amp; Dermatology Suite
+            </p>
+            <h2
+              id="treatments-showcase-heading"
+              className="mt-1.5 font-[family-name:var(--font-cormorant),serif] text-[32px] font-semibold leading-[1.15] text-white sm:text-[38px] lg:text-[44px]"
+            >
+              Comprehensive Range of Aesthetic Treatments at{" "}
+              <span className="text-[#D6B65C]">La Medix</span>
+            </h2>
+            <div className="mx-auto mt-3 h-[2px] w-16 rounded-full bg-[#D6B65C]" />
+            <p className="mt-4 font-[family-name:var(--font-jakarta),sans-serif] text-[13px] leading-[1.78] text-white sm:text-[14px] md:text-[15px]">
+              La Medix in Noida provides a variety of modern aesthetic treatments
+              such as Botox, dermal fillers, lip fillers, and laser hair
+              reduction. These treatments address anti-aging, body contouring, and
+              a variety of skincare concerns. Whether you wish to look refreshed or
+              address a specific skin goal, we provide safe and personalized care
+              tailored to your needs for natural-looking outcomes.
+            </p>
+          </div>
         </div>
       </div>
 
       {/* Full-Width Responsive Banner Strip */}
-      <div className="relative w-full overflow-hidden border-y border-[#E8DCD0] bg-[#E8DCD0]/45">
-        <div className="relative mx-auto flex max-w-7xl flex-col sm:block">
+      <div className="relative w-full overflow-hidden  bg-[#E8DCD0]/45">
+        <div className="relative mx-auto flex max-w-8xl flex-col sm:block">
           {/* Banner Image */}
           <div className="h-60 w-full overflow-hidden sm:h-[440px] lg:h-[480px]">
             <img
@@ -60,10 +61,11 @@ export default function TreatmentsShowcase() {
               </h3>
 
               <p className="font-[family-name:var(--font-jakarta),sans-serif] text-[13px] leading-[1.72] text-[#263C32] sm:text-[14px]">
-                For people who do not want to look older, our anti-ageing
-                treatments are there. It helps reduce wrinkles while tightening
-                your skin. Some options include Botox and dermal fillers, which
-                help you look fresh and young again naturally.
+                For individuals looking to maintain a fresh, youthful
+                appearance, our anti-aging treatments at La Medix help soften
+                fine lines and support firmer-looking skin. Options such as Botox
+                and dermal fillers are tailored to help you look naturally
+                rejuvenated.
               </p>
 
               <div className="pt-1">

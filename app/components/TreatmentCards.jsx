@@ -29,13 +29,13 @@ const treatments = [
 
 export default function TreatmentCards() {
   return (
-    <section className="w-full bg-[#F8F5EF] py-14 px-5 border-t border-[#E8DCD0] font-[family-name:var(--font-jakarta),sans-serif]">
-      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-7">
+    <section className="w-full bg-[#F8F5EF] py-14 px-5 font-[family-name:var(--font-jakarta),sans-serif]">
+      <div className="max-w-8xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
         {treatments.map((item) => (
           <Link
             key={item.title}
             href={item.href}
-            className="group flex flex-col bg-white p-4 border border-[#E8DCD0] hover:border-[#D6B65C] shadow-sm hover:shadow-md transition no-underline"
+            className="group flex flex-col bg-[#00583F] p-4 border border-[#E8DCD0] hover:border-[#D6B65C] shadow-sm hover:shadow-md transition no-underline"
           >
             <div className="w-full h-60 overflow-hidden bg-[#F8F5EF] border border-[#E8DCD0]">
               <img
@@ -45,11 +45,11 @@ export default function TreatmentCards() {
               />
             </div>
 
-            <h3 className="mt-5 mb-2.5 text-center  text-[22px] font-semibold text-[#00583F] group-hover:text-[#D6B65C] transition-colors">
+            <h3 className="mt-5 mb-2.5 text-center  text-[22px] font-semibold text-white group-hover:text-[#D6B65C] transition-colors">
               {item.title}
             </h3>
 
-            <p className="m-0 text-center text-sm leading-relaxed text-[#263C32]">
+            <p className="m-0 text-center text-sm leading-relaxed text-white">
               {item.description}
             </p>
           </Link>

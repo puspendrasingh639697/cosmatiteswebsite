@@ -29,7 +29,7 @@ export default function OurSpecialitiesSection() {
     <section
       id="sec-specialities"
       aria-labelledby="specialities-heading"
-      className="w-full bg-[#F8F3EA] py-12 sm:py-16"
+      className="w-full  py-12 sm:py-16"
     >
       <div className="mx-auto max-w-8xl px-4 sm:px-6 lg:px-8">
         {/* Centered Decorative Divider Heading */}

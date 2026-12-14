@@ -54,13 +54,13 @@ export default function Header() {
     >
       <div className="mx-auto flex max-w-8xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
        {/* Brand Logo */}
-<Link href="/" className="group flex shrink-0 items-center gap-3">
+{/* Brand Logo */}
+<Link href="/" className="flex shrink-0 items-center">
   <img
     src="/image/logo.jpg"
     alt="Dr. Ritesh Aesthetics Logo"
-    className="h-10 w-auto max-w-[160px]  object-contain transition-transform duration-300 group-hover:scale-105 sm:h-11"
+    className="h-11 w-auto max-w-[190px]  object-contain sm:h-12"
   />
- 
 </Link>
 
         {/* Desktop Navigation Links */}

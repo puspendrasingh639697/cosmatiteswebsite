@@ -1,132 +1,3 @@
-// "use client";
-
-// import { useState } from "react";
-
-// const faqs = [
-//   {
-//     question: "How much does Botox cost in Delhi?",
-//     answer:
-//       "Varies depending upon the area of treatment but our clinic gives it very economically.",
-//   },
-//   {
-//     question: "Are treatments safe?",
-//     answer:
-//       "Yes, all aesthetic procedures are performed using approved protocols, sterile equipment, and personalized skin assessments.",
-//   },
-//   {
-//     question: "How long does a HydraFacial take?",
-//     answer:
-//       "A standard HydraFacial session typically takes around 30 to 45 minutes with zero downtime.",
-//   },
-//   {
-//     question: "Is laser hair removal permanent?",
-//     answer:
-//       "Laser hair removal offers long-term hair reduction over a recommended series of sessions, leaving skin noticeably smoother.",
-//   },
-//   {
-//     question: "How soon can I see the results from dermal fillers?",
-//     answer:
-//       "Results are often visible immediately after the session, with final refinement settling over a few days.",
-//   },
-//   {
-//     question: "Are these procedures painful?",
-//     answer:
-//       "Most treatments are comfortable and well-tolerated, with numbing options available whenever needed.",
-//   },
-//   {
-//     question: "Can I get multiple treatments done in one session?",
-//     answer:
-//       "Depending on your skin goals and sensitivity, complementary treatments may be planned together after consultation.",
-//   },
-//   {
-//     question: "Why should I choose Dr Neha Batra for Aesthetic treatments in Delhi?",
-//     answer:
-//       "Personalized care plans, modern aesthetic technology, and a focus on natural, balanced results.",
-//   },
-//   {
-//     question: "Do you offer consultation?",
-//     answer:
-//       "Yes, we begin every plan with a detailed consultation to understand your skin goals and recommend suitable options.",
-//   },
-// ];
-
-// export default function FaqSection() {
-//   const [openIndex, setOpenIndex] = useState(0);
-
-//   const handleToggle = (index) => {
-//     setOpenIndex((prev) => (prev === index ? null : index));
-//   };
-
-//   return (
-//     <section
-//       id="faq-section"
-//       aria-labelledby="faq-section-heading"
-//       className="w-full scroll-mt-0  bg-[#F8F5EF] px-5 py-12 font-[family-name:var(--font-jakarta),sans-serif] sm:px-8 sm:py-16 lg:px-12"
-//     >
-//       <div className="mx-auto max-w-5xl">
-//         <div className="mb-8 text-center sm:mb-10">
-          
-//           <h2
-//             id="faq-section-heading"
-//             className="mt-1.5 font-[family-name:var(--font-cormorant),serif] text-3xl font-semibold leading-[1.15] text-[#00583F] sm:text-4xl lg:text-[42px]"
-//           >
-//             Frequently Asked <span className="text-[#D6B65C]">Questions</span>
-//           </h2>
-//           <div className="mx-auto mt-2.5 h-[2px] w-16 rounded-full bg-[#D6B65C]" />
-//         </div>
-
-//         <div className="divide-y divide-[#E8DCD0] overflow-hidden rounded-lg border border-[#E8DCD0] bg-white shadow-xs">
-//           {faqs.map((faq, index) => {
-//             const isOpen = openIndex === index;
-
-//             return (
-//               <div
-//                 key={faq.question}
-//                 className={`w-full transition-colors ${
-//                   isOpen ? "bg-[#F8F5EF]/60" : "bg-white"
-//                 }`}
-//               >
-//                 <button
-//                   type="button"
-//                   onClick={() => handleToggle(index)}
-//                   aria-expanded={isOpen}
-//                   className="flex w-full cursor-pointer items-center gap-3 px-4 py-4 text-left transition-colors hover:bg-[#F8F5EF] sm:px-5"
-//                 >
-//                   <span
-//                     aria-hidden="true"
-//                     className={`text-base font-semibold leading-none select-none sm:text-lg ${
-//                       isOpen ? "text-[#D6B65C]" : "text-[#00583F]"
-//                     }`}
-//                   >
-//                     {isOpen ? "−" : "+"}
-//                   </span>
-
-//                   <span
-//                     className={`text-sm font-semibold leading-snug sm:text-[15px] ${
-//                       isOpen ? "text-[#00583F]" : "text-[#263C32]"
-//                     }`}
-//                   >
-//                     {faq.question}
-//                   </span>
-//                 </button>
-
-//                 {isOpen && (
-//                   <div className="border-t border-[#E8DCD0] bg-white px-4 pt-2.5 pb-5 sm:px-5">
-//                     <p className="m-0 text-xs leading-[1.7] text-[#263C32] sm:text-sm">
-//                       {faq.answer}
-//                     </p>
-//                   </div>
-//                 )}
-//               </div>
-//             );
-//           })}
-//         </div>
-//       </div>
-//     </section>
-//   );
-// }
-
-
 "use client";
 
 import { useState } from "react";
@@ -138,49 +9,49 @@ interface FaqItem {
 
 const faqs: FaqItem[] = [
   {
-    question: "How much does Botox cost in Delhi?",
+    question: "What skin and aesthetic treatments does La Medix Clinic offer?",
     answer:
-      "Varies depending upon the area of treatment but our clinic gives it very economically.",
+      "La Medix Clinic offers a comprehensive range of skin, hair, and aesthetic care including HydraFacial, laser hair reduction, anti-aging treatments, Botox, dermal fillers, chemical peels, and personalized skin rejuvenation.",
   },
   {
-    question: "Are treatments safe?",
+    question: "How much do aesthetic treatments cost at La Medix Clinic?",
     answer:
-      "Yes, all aesthetic procedures are performed using approved protocols, sterile equipment, and personalized skin assessments.",
+      "Treatment charges depend on the procedure type, target area, and number of sessions required. At La Medix Clinic, we provide clear, transparent pricing after your initial skin evaluation.",
   },
   {
-    question: "How long does a HydraFacial take?",
+    question: "Are the treatments at La Medix Clinic safe for all skin types?",
     answer:
-      "A standard HydraFacial session typically takes around 30 to 45 minutes with zero downtime.",
+      "Yes, all procedures at La Medix Clinic are performed using US-FDA approved technology, sterile clinical protocols, and customized settings tailored to Indian skin types.",
   },
   {
-    question: "Is laser hair removal permanent?",
+    question: "How long does a HydraFacial session take at La Medix Clinic?",
     answer:
-      "Laser hair removal offers long-term hair reduction over a recommended series of sessions, leaving skin noticeably smoother.",
+      "A standard HydraFacial session at La Medix Clinic takes around 30 to 45 minutes with zero downtime, allowing you to return to your daily routine immediately with refreshed, glowing skin.",
   },
   {
-    question: "How soon can I see the results from dermal fillers?",
+    question: "Is laser hair reduction permanent?",
     answer:
-      "Results are often visible immediately after the session, with final refinement settling over a few days.",
+      "Laser hair reduction at La Medix Clinic provides long-term hair reduction across a recommended series of sessions, leaving skin noticeably smoother and even-toned.",
   },
   {
-    question: "Are these procedures painful?",
+    question: "How soon can I see results from Botox or dermal fillers?",
     answer:
-      "Most treatments are comfortable and well-tolerated, with numbing options available whenever needed.",
+      "Dermal filler results are visible right after the session, while Botox gradually softens fine lines over 5 to 10 days for a natural, well-rested appearance.",
   },
   {
-    question: "Can I get multiple treatments done in one session?",
+    question: "Are these aesthetic procedures painful?",
     answer:
-      "Depending on your skin goals and sensitivity, complementary treatments may be planned together after consultation.",
+      "Most treatments at La Medix Clinic are gentle and comfortable. Whenever needed, topical numbing cream and cooling techniques are used to ensure a smooth experience.",
   },
   {
-    question: "Why should I choose Dr Neha Batra for Aesthetic treatments in Delhi?",
+    question: "Why should I choose La Medix Clinic for my skin and hair care?",
     answer:
-      "Personalized care plans, modern aesthetic technology, and a focus on natural, balanced results.",
+      "La Medix Clinic combines experienced aesthetic specialists, modern equipment, strict hygiene standards, and personalized care plans focused on safe, natural-looking results.",
   },
   {
-    question: "Do you offer consultation?",
+    question: "How can I book a consultation at La Medix Clinic?",
     answer:
-      "Yes, we begin every plan with a detailed consultation to understand your skin goals and recommend suitable options.",
+      "You can book an appointment directly through our website or message La Medix Clinic on WhatsApp to schedule your personalized skin and aesthetic consultation.",
   },
 ];
 
@@ -195,57 +66,68 @@ export default function FaqSection() {
     <section
       id="faq-section"
       aria-labelledby="faq-section-heading"
-      className="w-full scroll-mt-0 bg-[#F8F5EF] px-5 py-12 font-[family-name:var(--font-jakarta),sans-serif] sm:px-8 sm:py-16 lg:px-12"
+      className="w-full scroll-mt-20 bg-white px-4 pt-6 pb-12 sm:px-8 sm:pt-8 sm:pb-16 lg:px-12"
     >
-      <div className="mx-auto max-w-5xl">
-        <div className="mb-8 text-center sm:mb-10">
+      <div className="mx-auto max-w-4xl">
+        {/* Top Heading */}
+        <div className="mb-6 text-center sm:mb-8">
+         
           <h2
             id="faq-section-heading"
-            className="mt-1.5 font-[family-name:var(--font-cormorant),serif] text-3xl font-semibold leading-[1.15] text-[#00583F] sm:text-4xl lg:text-[42px]"
+            className="mt-1 text-3xl font-semibold leading-[1.15] text-[#00583F] sm:text-4xl lg:text-[42px]"
           >
             Frequently Asked <span className="text-[#D6B65C]">Questions</span>
           </h2>
-          <div className="mx-auto mt-2.5 h-[2px] w-16 rounded-full bg-[#D6B65C]" />
+          <div className="mx-auto mt-2 h-[2.5px] w-16 rounded-full bg-[#D6B65C]" />
         </div>
 
-        <div className="divide-y divide-[#E8DCD0] overflow-hidden rounded-lg border border-[#E8DCD0] bg-white shadow-xs">
+        {/* Active Accordion List */}
+        <div className="space-y-3">
           {faqs.map((faq, index) => {
             const isOpen = openIndex === index;
 
             return (
               <div
                 key={faq.question}
-                className={`w-full transition-colors ${
-                  isOpen ? "bg-[#F8F5EF]/60" : "bg-white"
+                className={`overflow-hidden rounded-sm border transition-all duration-200 ${
+                  isOpen
+                    ? "border-[#00583F] bg-[#F8F5EF] shadow-sm"
+                    : "border-[#E8DCD0] bg-white hover:border-[#D6B65C]"
                 }`}
               >
                 <button
                   type="button"
                   onClick={() => handleToggle(index)}
                   aria-expanded={isOpen}
-                  className="flex w-full cursor-pointer items-center gap-3 px-4 py-4 text-left transition-colors hover:bg-[#F8F5EF] sm:px-5"
+                  className="flex w-full cursor-pointer items-center justify-between gap-4 px-4 py-3.5 text-left transition-colors sm:px-5 sm:py-4"
                 >
+                  <div className="flex items-start gap-3 sm:items-center">
+                   
+
+                    <span
+                      className={`text-sm font-semibold leading-snug sm:text-[15px] ${
+                        isOpen ? "text-[#00583F]" : "text-[#263C32]"
+                      }`}
+                    >
+                      {faq.question}
+                    </span>
+                  </div>
+
                   <span
                     aria-hidden="true"
-                    className={`text-base font-semibold leading-none select-none sm:text-lg ${
-                      isOpen ? "text-[#D6B65C]" : "text-[#00583F]"
+                    className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-base font-bold transition-colors ${
+                      isOpen
+                        ? "bg-[#D6B65C] text-[#263C32]"
+                        : "bg-[#00583F] text-white "
                     }`}
                   >
                     {isOpen ? "−" : "+"}
                   </span>
-
-                  <span
-                    className={`text-sm font-semibold leading-snug sm:text-[15px] ${
-                      isOpen ? "text-[#00583F]" : "text-[#263C32]"
-                    }`}
-                  >
-                    {faq.question}
-                  </span>
                 </button>
 
                 {isOpen && (
-                  <div className="border-t border-[#E8DCD0] bg-white px-4 pt-2.5 pb-5 sm:px-5">
-                    <p className="m-0 text-xs leading-[1.7] text-[#263C32] sm:text-sm">
+                  <div className="border-t border-[#E8DCD0] bg-white px-4 pt-3 pb-4 sm:px-5 sm:pb-5">
+                    <p className="m-0 pl-0 text-xs leading-[1.75] text-[#263C32] sm:pl-9 sm:text-sm">
                       {faq.answer}
                     </p>
                   </div>

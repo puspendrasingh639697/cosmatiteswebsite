@@ -28,47 +28,44 @@ export default function WhyChooseUsSection() {
     <section
       id="sec-why-us"
       aria-labelledby="why-choose-us-heading"
-      className="relative w-full scroll-mt-24  bg-[#F8F5EF] py-7 font-[family-name:var(--font-jakarta),sans-serif] sm:py-8 lg:py-9"
+      className="relative w-full scroll-mt-24 bg-white pt-8 pb-0"
     >
-      <div className="mx-auto max-w-8xl px-4 sm:px-6 lg:px-10">
-        {/* Centered Decorative Divider Heading */}
-        <div className="mb-6 flex items-center justify-center gap-3 sm:mb-7 sm:gap-4">
-         
-          <h2
-            id="why-choose-us-heading"
-            className="text-center font-[family-name:var(--font-cormorant),serif] text-2xl font-bold tracking-tight text-[#00583F] sm:text-3xl lg:text-[32px]"
-          >
-            Why Choose <span className="text-[#D6B65C]">Us</span>
-          </h2>
-          
-        </div>
+      <div className="mb-6 px-4 text-center sm:mb-8">
+        <h2
+          id="why-choose-us-heading"
+          className="text-2xl font-bold tracking-tight text-[#00583F] sm:text-3xl lg:text-[34px]"
+        >
+          Why Choose <span className="text-[#D6B65C]">Us</span>
+        </h2>
+      </div>
 
-        {/* 4 Horizontal Feature Cards (~20% Left Image Strip + Centered Title) */}
-        <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4 lg:gap-5">
-          {featureItems.map((item) => (
-            <div
-              key={item.titleLines.join(" ")}
-              className="flex h-[76px] w-full items-stretch overflow-hidden rounded-sm border border-[#D6B65C] bg-[#00583F] shadow-2xs transition-all duration-200 hover:border-[#D6B65C] hover:shadow-xs sm:h-[86px]"
-            >
-              {/* Left ~20% Image Strip */}
-              <div className="flex w-[22%] min-w-[56px] max-w-[72px] shrink-0 items-center justify-center border-r border-[#E8DCD0] bg-[#00583F]  p-1.5">
-                <img
-                  src={item.image}
-                  alt={item.alt}
-                  className="block h-full w-full select-none object-contain"
-                />
-              </div>
+      {/* Full-Width Gold Strip (#D6B65C) with Larger Green Circle Badges (#00583F) */}
+      <div className="w-full bg-[#D6B65C] py-8 sm:py-10">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+          <div className="grid grid-cols-2 gap-6 sm:grid-cols-4 lg:gap-8">
+            {featureItems.map((item) => (
+              <div
+                key={item.titleLines.join(" ")}
+                className="flex flex-col items-center text-center"
+              >
+                {/* Larger Green Circle Badge with Larger Image */}
+                <div className="flex h-20 w-20 items-center justify-center rounded-full border-2 border-white/85 bg-[#00583F] p-2.5 shadow-sm sm:h-24 sm:w-24 sm:p-3">
+                  <img
+                    src={item.image}
+                    alt={item.alt}
+                    className="block h-full w-full select-none object-contain brightness-0 invert"
+                  />
+                </div>
 
-              {/* Right Text Area */}
-              <div className="flex flex-1 items-center justify-center px-3 text-center">
-                <h3 className="font-[family-name:var(--font-jakarta),sans-serif] text-xs font-semibold leading-snug text-white sm:text-sm">
+                {/* Label Below Circle */}
+                <h3 className="mt-3 text-xs font-semibold leading-snug text-[#182921] sm:text-sm">
                   {item.titleLines[0]}
                   <br />
                   {item.titleLines[1]}
                 </h3>
               </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
       </div>
     </section>

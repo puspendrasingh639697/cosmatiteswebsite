@@ -20,33 +20,28 @@ export default function ScientificTrichologySection() {
     <section
       id="sec-overview"
       aria-labelledby="trichology-heading"
-      className="w-full max-w-none scroll-mt-24 border-t border-b border-[#E8DCD0] bg-[#F8F5EF] px-0 py-10 font-[family-name:var(--font-jakarta),sans-serif] sm:py-12 lg:py-14"
+      className="w-full max-w-none scroll-mt-24  px-0 py-10 sm:py-12 lg:py-14"
     >
       <div className="w-full px-6 sm:px-8">
         <div className="grid w-full grid-cols-1 items-center gap-6 lg:grid-cols-12 lg:gap-8">
-          {/* Left Column: Clean Sized Image Card */}
+          {/* Left Column: Full Image Visible Without Crop */}
           <div className="lg:col-span-5">
-            <div className="relative h-[270px] w-full overflow-hidden rounded-xl border border-[#E8DCD0] bg-white shadow-xs transition-colors duration-200 hover:border-[#D6B65C] sm:h-[320px] lg:h-[340px]">
+            <div className="flex min-h-[280px] w-full items-center justify-center overflow-hidden  p-2 shadow-xs transition-colors duration-200 hover:border-[#D6B65C] sm:min-h-[330px] lg:min-h-[360px]">
               <img
-                src="/aboutimageall/aboutimage6.png"
-                alt="Scientific trichology and digital scalp diagnostics at Cosmatites"
-                className="block h-full w-full select-none object-cover object-center"
+                src="/icons/haircut.jpg"
+                alt="Scientific trichology and hair restoration at La Medix Clinic"
+                className="block max-h-[340px] w-full select-none object-contain object-center"
               />
             </div>
           </div>
 
           {/* Right Column: Eyebrow, Heading, Copy & 2x2 Feature Cards */}
           <div className="space-y-4 lg:col-span-7">
-            <div className="flex items-center gap-3">
-              <span className="inline-block h-[2px] w-8 bg-[#D6B65C]" />
-              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#00583F] sm:text-xs">
-                SCIENTIFIC TRICHOLOGY
-              </p>
-            </div>
+           
 
             <h2
               id="trichology-heading"
-              className="font-[family-name:var(--font-cormorant),serif] text-3xl font-bold leading-[1.15] tracking-tight text-[#00583F] sm:text-4xl lg:text-[42px]"
+              className="text-3xl font-bold leading-[1.15] tracking-tight text-[#00583F] sm:text-4xl lg:text-[42px]"
             >
               Artistic Hairline Design Backed by{" "}
               <span className="text-[#D6B65C]">200x Scalp Diagnostics</span>
@@ -64,7 +59,7 @@ export default function ScientificTrichologySection() {
               {HIGHLIGHTS.map((item) => (
                 <div
                   key={item.title}
-                  className="flex items-center gap-3 rounded-xl border border-[#E8DCD0] bg-white px-4 py-3 shadow-2xs transition-colors duration-200 hover:border-[#D6B65C]"
+                  className="flex items-center gap-3 rounded-sm border border-[#E8DCD0] bg-white px-4 py-3 shadow-2xs transition-colors duration-200 hover:border-[#D6B65C]"
                 >
                   <span
                     aria-hidden="true"
