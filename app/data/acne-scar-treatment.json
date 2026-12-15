@@ -1,196 +1,246 @@
 {
   "hero": {
-    "eyebrow": "Dermatology & Scar Revision • Sector 75 Noida",
-    "titlePrefix": "Best Acne Scar Treatment in",
-    "titleHighlight": "Sector 75 Noida",
-    "subtitle": "Get personalized acne scar treatment at Dr. Ritesh Aesthetics using advanced laser, RF microneedling, and combination therapies tailored to your scar type for smoother, more even-looking skin.",
+    "eyebrow": "Dermatology & Scar Revision",
+    "titlePrefix": "Acne Scar Treatment &",
+    "titleHighlight": "Skin Restoration",
+    "subtitle": "Personalized acne scar treatment using advanced laser, microneedling, and targeted therapies tailored to your scar type for smoother, more even-looking skin.",
     "primaryCtaText": "Book Appointment",
     "primaryCtaHref": "#schedule-appointment",
     "secondaryCtaText": "Explore Treatments",
     "secondaryCtaHref": "#advanced-treatments",
-    "image": "/gallery/gallery7.png",
-    "imageAlt": "Best Acne Scar Treatment in Sector 75 Noida at Dr. Ritesh Aesthetics Clinic"
+    "image": "/gallery/Beige1.png",
+    "imageAlt": "Acne Scar Treatment and Skin Restoration Banner"
   },
-  "introSection": {
-    "heading": "Acne Scar Treatment in Noida for Smooth, Even-Toned Skin",
-    "paragraphs": [
-      "Acne eventually fades. The scars often don’t.",
-      "If you’ve been trying to hide pitted skin with makeup, filters, or careful lighting, you already know how frustrating acne scars can be. They linger long after breakouts stop. They affect how your skin reflects light. And sometimes, they quietly affect how you see yourself.",
-      "The good news? Modern dermatology offers highly effective solutions. If you’re searching for Acne Scar Treatment in Noida or specifically Acne Scar Treatment in Sector 75 Noida, you’re in the right place.",
-      "At Dr. Ritesh Aesthetics, the focus is simple: evidence-based treatments, personalized planning, and natural-looking results. No exaggerated promises. Just medically sound solutions tailored to your skin.",
-      "Let’s break it down."
+
+  "part1": {
+    "heading": "Understanding Acne Scars (Introduction & Pathology)",
+    "points": [
+      "Acne scars are permanent or semi-permanent texture alterations left behind on the skin after inflammatory acne lesions heal.",
+      "Acne develops when hair follicles (pores) become clogged with excess sebum, dead skin cells, and Cutibacterium acnes bacteria.",
+      "Severe or deeply rooted inflammation damages the surrounding dermis (deep skin layer) and its structural collagen network.",
+      "When the body attempts to repair this deep inflammatory damage, it triggers a wound-healing cascade.",
+      "Inadequate or failed collagen production during healing leads to depressed or sunken indentations, known as atrophic scars.",
+      "Excessive, abnormal collagen deposition results in raised, firm bumps, known as hypertrophic or keloidal scars.",
+      "Acne scars are not just a cosmetic issue; they frequently cause psychological distress, anxiety, and low self-esteem.",
+      "Every individual's skin heals differently; therefore, scar morphology and treatment response vary widely.",
+      "Acne scars are structurally distinct from post-inflammatory hyperpigmentation (PIH) and post-inflammatory erythema (PIE).",
+      "Picking, popping, or squeezing at cystic blemishes increases the risk of permanent scarring by up to 80%."
     ]
   },
-  "scarTypesSection": {
-    "heading": "Understanding the Different Types of Acne Scars",
-    "intro": "Before deciding the right treatment, we need to know the type of scar. Not all acne scars are the same, and treating them correctly starts with accurate diagnosis.",
-    "items": [
-      {
-        "number": "01",
-        "title": "Ice Pick Scars",
-        "description": "These are narrow, deep scars that look like tiny punctures in the skin. They extend into the deeper layers and can’t be treated effectively with creams alone."
-      },
-      {
-        "number": "02",
-        "title": "Boxcar Scars",
-        "description": "Boxcar scars are wider with sharp, defined edges. They often create a shadowed appearance on the cheeks or temples."
-      },
-      {
-        "number": "03",
-        "title": "Rolling Scars",
-        "description": "These create uneven, wave-like texture across the skin. They are caused by fibrous bands pulling the skin downward."
-      }
-    ],
-    "closingNote": "Many patients have a combination of these scar types. That’s why a single treatment rarely works for everyone. What this really means is that acne scar treatment needs to be customized."
-  },
-  "treatmentsSection": {
-    "heading": "Advanced Acne Scar Treatments at Dr. Ritesh Aesthetics",
-    "introParagraphs": [
-      "When people search for acne scar treatment near me, they’re generally looking for something effective, safe, and backed by medical information. That’s exactly what we provide.",
-      "Dr. Ritesh Aesthetics provides advanced treatments—clinically proven procedures designed to improve skin texture, stimulate collagen, and reduce scar depth."
-    ],
-    "items": [
-      {
-        "title": "Fractional CO2 Laser",
-        "paragraphs": [
-          "Fractional CO2 laser is one of the most effective options for deeper scars. It works by creating controlled micro-injuries in the skin, stimulating collagen remodeling from within.",
-          "Over time, the skin turns smoother, firmer, and more even. This is especially helpful for boxcar and ice pick scars."
-        ]
-      },
-      {
-        "title": "Laser Resurfacing",
-        "paragraphs": [
-          "Laser resurfacing helps enhance overall skin texture and tone while targeting superficial and moderate scars. It removes damaged outer layers and encourages new skin regeneration.",
-          "Patients often see visible improvement in skin smoothness after a few sessions.",
-          "If you’ve been researching acne scar laser treatment price or laser treatment for acne scars cost, it’s important to know that pricing depends on the technology used and the number of sessions required."
-        ]
-      },
-      {
-        "title": "Microneedling RF (Radiofrequency)",
-        "paragraphs": [
-          "Microneedling RF combines controlled micro-injury with radiofrequency energy to stimulate deeper collagen production.",
-          "It’s particularly effective for rolling scars and for patients who want minimal downtime. Skin gradually becomes tighter and smoother as collagen rebuilds."
-        ]
-      },
-      {
-        "title": "Subcision",
-        "paragraphs": [
-          "Subcision is a minor in-clinic procedure used primarily for rolling scars. A specialized instrument is inserted beneath the skin to release fibrous bands pulling the scar downward.",
-          "Once released, the skin lifts naturally and heals more evenly."
-        ]
-      },
-      {
-        "title": "Chemical Peels",
-        "paragraphs": [
-          "Chemical peels enhance superficial scarring, pigmentation, and overall texture. They are often combined with other treatments for enhanced results."
-        ]
-      },
-      {
-        "title": "PRP Therapy (Platelet-Rich Plasma)",
-        "paragraphs": [
-          "PRP uses your body’s own growth factors to accelerate healing and improve skin regeneration. It’s frequently combined with microneedling or laser treatments for better collagen stimulation."
-        ]
-      }
+
+  "part2": {
+    "heading": "Part 2: Classification of Acne Scars",
+    "points": [
+      "Atrophic Scars: Depressed indentations caused by a deficit of dermal tissue and collagen loss; account for ~85% of cases.",
+      "Ice Pick Scars: Deep, very narrow (less than 2 mm), sharp pits that appear as though punctured by an ice pick.",
+      "Ice pick scars typically extend vertically deep into the reticular dermis or subcutaneous layer.",
+      "They are notoriously resistant to surface treatments like peels and require targeted, localized interventions.",
+      "Boxcar Scars: Round, oval, or polygonal depressions with sharply defined, vertical, punch-like borders.",
+      "Shallow boxcar scars (0.1–0.5 mm deep) respond well to surface resurfacing and peeling techniques.",
+      "Deep boxcar scars (greater than 0.5 mm) penetrate deep into the dermis and require subcision, lasers, or punch excision.",
+      "Rolling Scars: Wide, undulating depressions (4–5 mm or wider) that create a wave-like or rolling texture on the skin.",
+      "Rolling scars are caused by abnormal fibrous bands tethering the dermis downwards to the subcutaneous fascia.",
+      "They change in appearance or smooth out significantly when the skin is gently stretched horizontally.",
+      "Hypertrophic Scars: Raised, firm, fibrous bumps that remain confined strictly within the boundaries of the original acne lesion.",
+      "These commonly occur on the jawline, chest, upper back, and shoulders, where skin tension is naturally high.",
+      "Keloid Scars: Thick, overgrown fibrous lesions that expand aggressively beyond the borders of the original inflammatory site.",
+      "Keloids can cause itching, tenderness, and pain, and are more common in individuals with darker skin phototypes.",
+      "Post-Inflammatory Hyperpigmentation (PIH): Temporary brown or dark melanin marks left behind on skin after acne clears.",
+      "Post-Inflammatory Erythema (PIE): Pink, red, or purple vascular discolorations caused by damaged microcapillaries."
     ]
   },
-  "customizedPlanSection": {
-    "heading": "Customized Treatment Plans",
-    "lead": "Here’s the important part: no two scar patterns are identical.",
-    "subLead": "At Dr. Ritesh Aesthetics, every acne scar treatment plan is customized based on:",
-    "factors": [
-      "Scar type",
-      "Skin thickness",
-      "Skin tone",
-      "Lifestyle",
-      "Downtime preference"
-    ],
-    "closingParagraphs": [
-      "Often, combination therapy gives the best outcome. For example, subcision may be followed by laser resurfacing or microneedling RF.",
-      "The goal isn’t just temporary improvement. It’s long-term collagen remodeling and visible skin refinement."
-    ]
-  },
-  "costSection": {
-    "heading": "Acne Scar Treatment Cost in Noida",
-    "lead": "Let’s address what most people want to know.",
-    "subLead": "The acne scar treatment cost depends on several factors:",
-    "factors": [
-      "Type and depth of scars",
-      "Number of sessions required",
-      "Technology used",
-      "Combination treatments"
-    ],
-    "paragraphs": [
-      "For laser procedures, the laser treatment for acne scars cost in India generally starts in the mid-range and varies depending on clinic expertise and equipment quality.",
-      "Similarly, the acne scar laser treatment price or overall laser treatment for acne scars cost can differ depending on whether fractional CO2, RF microneedling, or advanced resurfacing is used.",
-      "Instead of quoting fixed numbers online, we prefer a detailed consultation. That way, you get a realistic treatment plan and transparent cost estimate based on your skin’s actual condition.",
-      "Affordable doesn’t mean compromising on safety or technology. It means fair pricing for high-quality care."
-    ]
-  },
-  "whyChooseSection": {
-    "heading": "Why Choose Dr. Ritesh Aesthetics in Sector 75 Noida",
-    "intro": "When choosing Acne Scar Treatment in Sector 75 Noida, experience and technology matter. Here’s what sets us apart.",
-    "items": [
+
+  "part3": {
+    "heading": "Part 3: Clinical Dermatological Treatments",
+    "groups": [
       {
-        "title": "US FDA Approved Technology",
-        "description": "We use advanced equipment that meets international safety standards. This ensures effective results with controlled downtime and predictable outcomes."
+        "title": "A. Laser Skin Resurfacing",
+        "points": [
+          "Fractional CO2 Laser: Considered the gold standard for severe atrophic, rolling, and deep boxcar scars.",
+          "It creates thousands of microscopic thermal treatment zones, leaving surrounding tissue intact to speed healing.",
+          "It vaporizes damaged tissue while heating the deep dermis to induce massive neocollagenesis.",
+          "Requires 3 to 7 days of downtime marked by redness, micro-crusting, swelling, and peeling.",
+          "Erbium:YAG (Er:YAG) Laser: A milder resurfacing option that causes less thermal collateral damage than CO2.",
+          "Well-suited for moderate scars, superficial boxcar scars, and patients with sensitive skin or lower downtime tolerance.",
+          "Picosecond Lasers (with diffractive lens arrays): Deliver high energy in ultra-short bursts to stimulate collagen.",
+          "Operates via photoacoustic rather than photothermal energy, drastically lowering risk of hyperpigmentation.",
+          "Excellent option for patients with darker skin tones (Fitzpatrick Types IV–VI) who are prone to PIH.",
+          "Pulsed Dye Laser (PDL): Targets oxyhemoglobin to reduce vascular redness in PIE and flatten hypertrophic scars.",
+          "Non-Ablative Fractional Lasers (e.g., 1550 nm / 1540 nm Erbium Glass): Stimulate deep collagen without peeling the surface.",
+          "Very low downtime (mild redness for 24–48 hours), making it popular for busy individuals with mild-to-moderate scars."
+        ]
       },
       {
-        "title": "Experienced Professionals",
-        "description": "Treatments are performed by trained professionals with strong clinical understanding of skin structure, scar behavior, and collagen response. This reduces risks and improves results."
+        "title": "B. RF Microneedling (Radiofrequency Microneedling)",
+        "points": [
+          "Combines physical microneedling with targeted delivery of radiofrequency thermal energy into the deep dermis.",
+          "Insulated or non-insulated gold-plated micro-needles penetrate the skin at precise, adjustable depths (0.5 mm to 3.5 mm).",
+          "Energy is delivered straight to the collagen-producing layer while bypassing and protecting the superficial epidermis.",
+          "Ideal for rolling and boxcar scars, skin tightening, pore reduction, and active acne scar remodeling.",
+          "Has low downtime (1–3 days of mild redness) and a very favorable safety profile across all skin phototypes."
+        ]
       },
       {
-        "title": "Advanced Infrastructure",
-        "description": "The clinic is equipped with modern procedural rooms and updated aesthetic systems. Hygiene protocols are strictly followed."
+        "title": "C. Subcision",
+        "points": [
+          "A minor surgical technique designed specifically for tethered rolling scars and deep bound-down indentations.",
+          "A specialized Nokor needle, cannula, or micro-blade is inserted horizontally beneath the skin after local anesthesia.",
+          "The clinician sweeps the needle to sever the tight, fibrous bands that are pulling the scar down toward underlying tissue.",
+          "Releasing the tether allows the depressed skin to bounce upward, evening out the skin surface.",
+          "The intentional controlled trauma underneath triggers a healing response that fills the void with new collagen.",
+          "Commonly combined with platelet-rich plasma (PRP), hyaluronic acid fillers, or microneedling for synergistic results."
+        ]
       },
       {
-        "title": "Open 7 Days",
-        "description": "Skin concerns don’t follow a weekday schedule. That’s why consultations and procedures are available throughout the week for convenience."
+        "title": "D. TCA CROSS (Chemical Reconstruction of Skin Scars)",
+        "points": [
+          "A specialized, localized technique reserved almost exclusively for narrow, deep ice pick and small boxcar scars.",
+          "High-concentration Trichloroacetic Acid (70% to 100% TCA) is meticulously applied directly into the scar base using a fine tip.",
+          "The acid causes controlled chemical coagulative necrosis inside the deep pit, resulting in a frosting effect.",
+          "This intense localized stimulation initiates rapid tissue remodeling and collagen synthesis within the pit walls.",
+          "Over several sessions, the deep, narrow scar floor gradually lifts and fills in, closing the crater.",
+          "Temporary dark scabbing at each pinpoint site typically lasts 5 to 7 days before shedding naturally."
+        ]
       },
       {
-        "title": "Affordable Pricing",
-        "description": "We believe quality aesthetic care should be accessible. Treatment plans are designed to balance effectiveness and budget."
+        "title": "E. Professional Chemical Peels",
+        "points": [
+          "Medium to Deep Chemical Peels: Exfoliate upper epidermal layers and stimulate dermal remodeling over the entire face.",
+          "Glycolic Acid Peels (AHA): Improve superficial texture, mild surface irregularities, and uneven pigment.",
+          "Salicylic Acid Peels (BHA): Ideal for acne-prone skin, managing residual breakouts, and smoothing mild scarring.",
+          "Jessner’s Solution: Combines salicylic acid, lactic acid, and resorcinol to treat surface scarring and discoloration.",
+          "Phenol Peels: Extremely deep peel reserved for very severe scarring; requires medical monitoring and extended downtime."
+        ]
+      },
+      {
+        "title": "F. Platelet-Rich Plasma (PRP) Therapy",
+        "points": [
+          "Autologous blood is drawn from the patient, centrifuged to isolate platelets, and applied or injected into the scarred areas.",
+          "Platelets release high concentrations of growth factors (PDGF, TGF-β, VEGF) that supercharge cellular repair.",
+          "Usually performed in tandem with microneedling, RF microneedling, subcision, or fractional lasers.",
+          "Accelerates downtime, reduces post-procedural erythema, and substantially boosts overall collagen deposition."
+        ]
+      },
+      {
+        "title": "G. Dermal Fillers",
+        "points": [
+          "Temporary or semi-permanent injectable materials (Hyaluronic Acid, Poly-L-Lactic Acid, Calcium Hydroxylapatite).",
+          "Directly injected beneath atrophic boxcar and rolling scars to instantly restore lost volume and smooth the surface.",
+          "Results are immediate, boosting patient confidence while long-term collagen synthesis occurs naturally beneath.",
+          "Biostimulatory fillers (like Sculptra) promote prolonged natural collagen growth over several months.",
+          "Requires repeat treatments every 9 to 24 months depending on the specific filler composition used."
+        ]
+      },
+      {
+        "title": "H. Punch Surgical Techniques",
+        "points": [
+          "Punch Excision: A small circular biopsy punch tool removes an ice pick scar completely; the skin is closed with a fine suture.",
+          "Converts a deep, jagged, irregularly shaped acne pit into a tiny, flat, virtually invisible linear surgical line.",
+          "Punch Grafting: The scar is punched out and replaced with a tiny graft of healthy skin harvested from behind the ear.",
+          "Punch Elevation: The floor of a deep boxcar scar is cut and lifted up to the level of surrounding skin, then sutured in place."
+        ]
       }
     ]
   },
-  "moreServicesSection": {
-    "heading": "More Than Just Acne Scar Treatment",
-    "intro": "Dr. Ritesh Aesthetics is known for comprehensive aesthetic and clinical services including:",
-    "services": [
-      "Hair transplant procedures",
-      "Skin rejuvenation treatments",
-      "Anti-aging solutions",
-      "Dermal fillers",
-      "Dental services"
-    ],
-    "closingParagraphs": [
-      "The clinic focuses on personalized care using modern technology and patient-centric planning.",
-      "Conveniently located in Sector 75 Noida, it is easily accessible for patients searching for reliable acne scar treatment nearby."
+
+  "part4": {
+    "heading": "Part 4: Clinical Approaches to Hypertrophic and Keloidal Scars",
+    "points": [
+      "Intralesional Corticosteroid Injections: Triamcinolone acetonide is injected directly into raised hypertrophic scars or keloids.",
+      "Inhibits excessive fibroblast proliferation, breaks down abnormal collagen bonds, and reduces itching, pain, and redness.",
+      "Requires multiple treatments spaced 4 to 6 weeks apart until the scar lies completely flush with the surrounding skin.",
+      "Intralesional 5-Fluorouracil (5-FU): A chemotherapeutic agent often combined with steroids to inhibit scar growth.",
+      "Cryotherapy: Liquid nitrogen applied to freeze and shrink firm keloid tissue, often used prior to steroid injection.",
+      "Silicone Gel Sheeting: Applied daily to hydrate hypertrophic scars and regulate growth-factor activity to flatten them.",
+      "Vascular Lasers (PDL/Nd:YAG): Shut down micro-vessels feeding raised scars, reducing both volume and erythema."
     ]
   },
-  "appointmentSidebar": {
-    "formTitle": "Schedule an Appointment",
-    "namePlaceholder": "Your Name",
-    "emailPlaceholder": "Your Email",
-    "phonePlaceholder": "Your Mobile Number",
-    "messagePlaceholder": "Your Message",
-    "submitLabel": "Submit",
-    "successMessage": "Thank you! Your appointment request has been recorded.",
-    "clinicLabel": "Clinic Location",
-    "clinicAddress": "Dr. Ritesh Aesthetics, Sector 75, Noida, Uttar Pradesh",
-    "clinicHours": "Open 7 Days • Personalized Dermatology & Aesthetic Care",
-    "mapTitle": "Dr. Ritesh Aesthetics Sector 75 Noida Map",
-    "mapEmbedUrl": "https://www.google.com/maps?q=Sector+75,+Noida,+Uttar+Pradesh&output=embed",
-    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Dr.+Ritesh+Aesthetics+Sector+75+Noida"
+
+  "part5": {
+    "heading": "Part 5: Advanced Skincare Actives (Topical Management)",
+    "points": [
+      "Retinoids (Tretinoin, Tazarotene, Adapalene): Induce epidermal turnover, stimulate dermal collagen, and smooth texture.",
+      "Vitamin C (L-Ascorbic Acid): Essential cofactor for collagen biosynthesis; neutralizes free radicals and brightens PIH.",
+      "Azelaic Acid: Combats active acne, diminishes PIH, and reduces post-inflammatory redness (PIE).",
+      "Glycolic Acid (AHA): Enhances cellular desquamation, smoothing surface micro-relief and fading pigmented spots.",
+      "Salicylic Acid (BHA): Penetrates sebum-filled pores to keep skin clear while gently smoothing superficial scarring.",
+      "Niacinamide (Vitamin B3): Strengthens skin barrier, suppresses inflammation, and prevents melanin transfer.",
+      "Tranexamic Acid: Targets capillary redness and stubbornly persistent vascular pigmentation (PIE).",
+      "Centella Asiatica (Cica / Madecassoside): Promotes micro-wound healing and soothes sensitive skin undergoing treatment.",
+      "Peptides (Copper Peptides, Matrixyl): Support tissue regeneration, elastin production, and dermal matrix recovery.",
+      "Silicone Gels: Prevents raised hypertrophic scar formation during active acne healing stages."
+    ]
   },
-  "faqSection": {
+
+  "part6": {
+    "heading": "Part 6: Pre- and Post-Treatment Care Protocols",
+    "points": [
+      "Pre-Treatment: Avoid active direct sun exposure and tanning for at least 2 to 4 weeks before any laser or procedure.",
+      "Discontinue topical retinoids, strong AHAs, BHAs, and physical exfoliants 3 to 5 days prior to treatment.",
+      "Inform your dermatologist of any history of cold sores (Herpes simplex); prophylactic antivirals may be prescribed.",
+      "Arrive with clean, bare skin; topical anesthetic cream will be applied 30 to 60 minutes before the procedure.",
+      "Post-Treatment: Expect immediate redness, mild swelling, warmth, and pinpoint bleeding or micro-crusts.",
+      "Apply only bland, dermatologist-approved barrier creams, petrolatum, or healing ointments for the first 48 hours.",
+      "Cleanse skin gently using lukewarm water and a mild, fragrance-free, non-foaming cleanser.",
+      "Do not pick, scrub, or exfoliate scabs or flaking skin; premature peeling can cause scarring or PIH.",
+      "Avoid direct sunlight, vigorous exercise, swimming pools, saunas, and hot tubs for 7 to 10 days.",
+      "Apply broad-spectrum mineral sunscreen (SPF 50+, Zinc Oxide/Titanium Dioxide) every 2 hours without fail.",
+      "Avoid makeup, perfumes, alcohol-based toners, and active skincare acids until the epidermis is completely healed."
+    ]
+  },
+
+  "part7": {
+    "heading": "Part 7: Lifestyle, Nutrition, and Prevention",
+    "points": [
+      "Never pick or squeeze acne: Rupturing inflammatory cysts forces infection deeper into the dermis, assuring scarring.",
+      "Early Intervention: Treat active acne promptly to prevent the formation of severe inflammatory lesions.",
+      "Sun Protection: UV rays break down collagen and darken scars, locking them into the skin; daily sunscreen is non-negotiable.",
+      "Vitamin C & Protein Diet: Consume amino acids and citrus fruits, berries, and leafy greens to support collagen synthesis.",
+      "Zinc Intake: Zinc regulates wound healing, cell division, and reduces cutaneous inflammatory responses.",
+      "Avoid Smoking: Nicotine constricts micro-blood vessels, depriving healing skin of oxygen and impeding collagen remodeling.",
+      "Hydration: Drink 2 to 3 liters of water daily to maintain skin cellular turgor and metabolic function.",
+      "Sleep & Recovery: Growth hormones peak during deep sleep, driving essential tissue and matrix repair.",
+      "Gentle Skincare: Avoid harsh scrubs or mechanical facial brushes that can aggravate inflammation.",
+      "Manage Stress: High cortisol levels delay wound healing and can trigger hormonal acne flare-ups."
+    ]
+  },
+
+  "part8": {
+    "heading": "Part 8: Key Takeaways & Expectations",
+    "points": [
+      "Combination is Key: Most patients achieve best results by combining therapies (e.g., Subcision + RF Microneedling + Laser).",
+      "Time and Patience: Scars require multiple sessions spaced 4 to 8 weeks apart; collagen takes 3 to 6 months to mature.",
+      "Realistic Goals: Aim for significant texture improvement and smooth blending rather than completely \"erased\" skin.",
+      "Always consult a board-certified dermatologist to safely navigate your personalized acne scar treatment plan."
+    ]
+  },
+
+  "contactStrip": {
+    "heading": "Website Contact",
+    "subtext": "Connect with us for consultation scheduling, treatment guidance, and support.",
+    "phoneLabel": "Call",
+    "phoneDisplay": "+91 98765 43210",
+    "phoneHref": "tel:+919876543210",
+    "whatsappLabel": "WhatsApp",
+    "whatsappDisplay": "+91 98765 43210",
+    "whatsappHref": "https://wa.me/919876543210",
+    "emailLabel": "Email",
+    "emailDisplay": "info@cosmatites.com",
+    "emailHref": "mailto:info@cosmatites.com",
+    "visitLabel": "Contact",
+    "visitText": "Contact Us →",
+    "visitHref": "/contact-us"
+  },
+
+   "faqSection": {
     "heading": "Frequently Asked Questions",
     "image": "/skincare/leser.webp",
     "imageAlt": "Acne scar skin assessment and laser care",
-    "defaultOpenIndex": 2,
+    "defaultOpenIndex": 0,
     "items": [
       {
         "question": "1. How many sessions are required for acne scar treatment?",
-        "answer": "Most patients require 3 to 6 sessions spaced a few weeks apart, depending on scar depth, skin type, and whether combination therapies like MNRF or fractional laser are used."
+        "answer": "Most patients need multiple sessions, typically spaced a few weeks apart. The exact number depends on scar severity and treatment type."
       },
       {
         "question": "2. Is laser treatment painful?",
@@ -210,33 +260,30 @@
       }
     ]
   },
-  "consultationCtaSection": {
+
+    "consultationCtaSection": {
     "heading": "Book Your Consultation Today",
     "paragraphs": [
       "If acne scars have been holding you back, you don’t have to settle for uneven skin.",
-      "Whether you’re actively searching for Acne Scar Treatment in Noida or specifically looking for expert care in Sector 75, Dr. Ritesh Aesthetics offers personalized, medically guided solutions designed for real results."
+      "Whether you’re actively searching for Acne Scar Treatment in Noida or specifically looking for expert care in Sector 75, La Medix Clinic offers personalized, medically guided solutions designed for real results."
     ],
-    "ctaText": "MAKE AN APPOINTMENT",
-    "ctaHref": "#schedule-appointment",
     "image": "/skincare/leser1.webp",
-    "imageAlt": "Smooth skin consultation for acne scar care in Sector 75 Noida"
-  },
-  "footerSection": {
-    "brandName": "Dr. Ritesh Aesthetics",
-    "brandTagline": "Evidence-based dermatology, acne scar revision, hair restoration, and personalized aesthetic care in Sector 75, Noida.",
-    "addressTitle": "Address",
-    "addressLines": [
-      "Sector 75, Noida,",
-      "Gautam Buddha Nagar,",
-      "Uttar Pradesh 201301"
-    ],
-    "phoneTitle": "Phone",
-    "phoneDisplay": "+91 98765 43210",
-    "phoneHref": "tel:+919876543210",
-    "hoursNote": "Open 7 Days • 10:00 AM – 8:00 PM",
-    "emailTitle": "Email",
-    "emailDisplay": "info@cosmatites.com",
-    "emailHref": "mailto:info@cosmatites.com",
-    "copyrightText": "© 2026 Dr. Ritesh Aesthetics • Cosmatites Clinic. All rights reserved."
+    "imageAlt": "Smooth skin consultation for acne scar care in Sector 75 Noida",
+    "contactHeading": "La Medix Clinic — Contact Details",
+    "contactLines": [
+      "Clinic Name: La Medix Clinic",
+      "Phone: +91 88629 03624",
+      "WhatsApp: +91 88629 03624",
+      "Email: lamedixclinic@gmail.com",
+      "Website: www.lamedix.com",
+      "Address: Meera Bagh, Paschim Vihar, Delhi-87",
+      "Timings: Open 7 Days • 10:00 AM – 8:00 PM",
+      "Services: Skin • Hair • Aesthetic • Dental Care",
+      "Consultation: Book Your Consultation Today",
+      "Location: Meera Bagh, Paschim Vihar, Delhi-87"
+    ]
   }
+ 
+
+ 
 }

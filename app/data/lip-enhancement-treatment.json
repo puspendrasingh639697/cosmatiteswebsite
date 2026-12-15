@@ -8,242 +8,471 @@
     "primaryCtaHref": "#schedule-appointment",
     "secondaryCtaText": "Explore Details",
     "secondaryCtaHref": "#lip-overview",
-    "image": "/lip/lipbaner.png",
+    "image": "/icons/red.jpg",
     "imageAlt": "Lip enhancement and lip filler treatment in Noida at aesthetic clinic"
   },
-  "introSection": {
-    "heading": "Best Lip Treatment in Noida | Lip Filler Clinic",
-    "paragraphs": [
-      "Lip Enhancement Treatment in Noida refers to cosmetic procedures designed to improve the shape, volume, symmetry, and definition of the lips. Most commonly, this involves a lip filler treatment using hyaluronic acid-based fillers.",
-      "Hyaluronic acid is naturally present in the body. It attracts water and creates softness and hydration. When placed carefully into the lips, it enhances volume while maintaining flexibility and movement.",
-      "In simple terms, lip enhancement is not about making lips bigger. It’s about improving proportion and balance. A well-done lip enhancement treatment in Noida should look natural and complement your facial features, not overpower them.",
-      "Here’s the thing. Lips frame your smile. They influence how youthful and balanced your face appears. When done right, enhancement is subtle. People won’t ask what you had done. They’ll simply say you look refreshed.",
-      "If you’re considering Lip Enhancement Treatment in Noida, this guide will walk you through everything you need to know from someone who works with faces every day."
-    ]
-  },
-  "optionsSection": {
-    "heading": "Types of Lip Enhancement Options",
-    "intro": "Not every patient wants the same result. Let’s break down the main options available.",
-    "items": [
-      {
-        "number": "01",
-        "title": "Lip Filler Treatment",
-        "description": "A lip filler treatment is the most popular and non-surgical option. It involves injecting hyaluronic acid-based fillers into specific areas of the lips to:",
-        "bullets": [
-          "Add volume",
-          "Improve shape",
-          "Define the cupid’s bow",
-          "Correct asymmetry"
-        ],
-        "outro": "If you’ve searched for lip filler treatment near me, you’ve probably seen dozens of options. The difference lies in technique. The artistry of placement determines whether the result looks soft and natural or overdone."
-      },
-      {
-        "number": "02",
-        "title": "Dermal Filler Treatment for Lips",
-        "description": "A dermal filler treatment for lips is essentially a broader term for lip fillers. It focuses not only on volume but also on contouring and support around the lip borders.",
-        "bullets": [],
-        "outro": "Sometimes, I enhance the vermilion border (the edge of the lips) rather than the center. This creates definition without excessive fullness. For patients who want a subtle change, this approach works beautifully."
-      },
-      {
-        "number": "03",
-        "title": "Natural Lip Filler Treatment",
-        "description": "A natural lip filler treatment is all about restraint. It’s ideal for first-time patients or those who want enhancement without obvious volume. In these cases, I use smaller quantities and focus on:",
-        "bullets": [
-          "Hydration",
-          "Mild plumping",
-          "Structural balance"
-        ],
-        "outro": "The goal is simple. You should look like yourself, just fresher. Many patients specifically request a natural approach when coming in for Lip Enhancement Treatment in Noida, and it’s often the most satisfying result."
-      },
-      {
-        "number": "04",
-        "title": "Lip Enhancement Surgery",
-        "description": "Lip enhancement surgery is a permanent option. This may involve implants or surgical lip lift procedures. It’s less common compared to fillers and usually considered when someone wants long-term structural change.",
-        "bullets": [],
-        "outro": "Surgery requires more downtime and careful consideration. For most people exploring lip enhancement treatment in Noida, non-surgical fillers provide excellent results without committing to permanence."
-      }
-    ]
-  },
-  "candidateSection": {
-    "heading": "Who is the Right Candidate?",
-    "intro": "You may be a good candidate for Lip Enhancement Treatment in Noida if you:",
-    "bullets": [
-      "Have naturally thin lips",
-      "Have lost lip volume with age",
-      "Notice asymmetry",
-      "Want more definition",
-      "Feel your lips disappear when you smile"
-    ],
-    "closing": "Healthy adults with realistic expectations respond best. If you’re looking for dramatic transformation beyond what suits your face, that’s a conversation we need to have honestly."
-  },
-  "benefitsSection": {
-    "heading": "Benefits of Choosing Lip Enhancement Treatment in Noida",
-    "intro": "There’s a reason so many people are choosing Lip Enhancement Treatment in Noida.",
-    "bullets": [
-      "Non-surgical and minimally invasive",
-      "Quick procedure, often under 30 minutes",
-      "Immediate visible results",
-      "Customizable outcomes",
-      "Minimal downtime"
-    ],
-    "closing": "Noida has become a hub for aesthetic treatments. You’ll find experienced professionals and advanced products here. The key is selecting wisely, not simply searching for lip filler treatment near me and booking the first option."
-  },
-  "processSection": {
-    "heading": "What Happens During Lip Enhancement Treatment in Noida?",
-    "steps": [
-      {
-        "step": "Step 1: Consultation",
-        "description": "We discuss your goals, examine lip structure, and evaluate facial proportions."
-      },
-      {
-        "step": "Step 2: Preparation",
-        "description": "A numbing cream is applied to keep you comfortable."
-      },
-      {
-        "step": "Step 3: Injection",
-        "description": "Using fine needles or cannulas, the dermal filler treatment for lips is placed precisely. I work slowly, assessing symmetry and balance throughout."
-      },
-      {
-        "step": "Step 4: Shaping",
-        "description": "Gentle molding ensures even distribution."
-      }
-    ],
-    "closing": "The entire Lip Enhancement Treatment in Noida typically takes 20 to 40 minutes."
-  },
-  "aftercareSection": {
-    "heading": "Recovery and Aftercare",
-    "intro": "Most patients return to normal activities the same day. You may experience:",
-    "symptoms": [
-      "Mild swelling",
-      "Slight bruising",
-      "Tenderness"
-    ],
-    "symptomsNote": "These usually settle within a few days.",
-    "avoidIntro": "After your lip filler treatment, avoid:",
-    "avoidItems": [
-      "Excessive heat",
-      "Alcohol for 24 hours",
-      "Heavy lip pressure"
-    ],
-    "closing": "A well-done natural lip filler treatment settles beautifully within a week."
-  },
-  "chooseClinicSection": {
-    "heading": "How to Choose the Best Clinic For Lip Enhancement in Noida",
-    "intro": "Choosing the Best Clinic For Lip Enhancement in Noida matters more than the brand of filler. Look for:",
-    "bullets": [
-      "An experienced aesthetic practitioner",
-      "Before-and-after results",
-      "Proper consultation time",
-      "Transparent discussion of risks",
-      "Clean clinical environment"
-    ],
-    "closing": "Do not choose a clinic solely because it appears first when you search for lip filler treatment near me. Skill and judgement are what truly define quality."
-  },
-  "costSection": {
-    "heading": "Cost Factors and What Influences Pricing",
-    "intro": "The cost of Lip Enhancement Treatment in Noida depends on:",
-    "bullets": [
-      "Type of filler used",
-      "Amount of product required",
-      "Expertise of the practitioner",
-      "Clinic location"
-    ],
-    "paragraphs": [
-      "A natural lip filler treatment may require less product than dramatic volume correction. Lip enhancement surgery will naturally cost more due to operating room and surgical fees.",
-      "Lower prices often reflect lower-quality products or limited expertise. Your face deserves better than bargain decisions."
-    ]
-  },
-  "risksSection": {
-    "heading": "Risks and Safety Considerations",
-    "intro": "When performed correctly, Lip Enhancement Treatment in Noida is safe. However, like any procedure, it carries potential risks:",
-    "bullets": [
-      "Swelling",
-      "Bruising",
-      "Lumps",
-      "Rare vascular complications"
-    ],
-    "closing": "This is why proper training is critical. A skilled injector understands anatomy and manages complications confidently."
-  },
-  "appointmentSidebar": {
-    "formTitle": "Schedule an Appointment",
-    "namePlaceholder": "Your Name",
-    "emailPlaceholder": "Your Email",
-    "phonePlaceholder": "Your Mobile Number",
-    "messagePlaceholder": "Your Message",
-    "submitLabel": "Submit",
-    "successMessage": "Thank you! Your appointment request has been recorded.",
-    "clinicLabel": "Clinic Location",
-    "clinicAddress": "Noida, Uttar Pradesh",
-    "clinicHours": "Open 7 Days • Personalized Dermatology & Aesthetic Care",
-    "mapTitle": "Lip Enhancement Clinic Noida Map",
-    "mapEmbedUrl": "https://www.google.com/maps?q=Sector+62,+Noida,+Uttar+Pradesh&output=embed",
-    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Noida+Uttar+Pradesh"
-  },
-  "finalThoughtsSection": {
-    "heading": "Final Thoughts:",
-    "paragraphs": [
-      "Enhancing your lips is a personal choice. Done well, it elevates your entire appearance without making you look different.",
-      "If you’re considering Lip Enhancement Treatment in Noida, take your time. Ask questions. Choose experience over convenience. The right practitioner will guide you honestly and create results that feel like you, just more confident."
-    ],
-    "ctaText": "MAKE AN APPOINTMENT",
-    "ctaHref": "#schedule-appointment",
-    "image": "/lip/lipbaner1.webp",
-    "imageAlt": "Lip enhancement precision and natural results"
-  },
-  "faqSection": {
+  "sections": [
+    {
+      "id": 1,
+      "heading": "Introduction to Lip Treatments",
+      "lines": [
+        "Healthy, soft, and hydrated lips are a key part of overall facial health and beauty.",
+        "Despite being one of the most delicate areas of the body, lips are often ignored in daily skincare routines.",
+        "Most people apply cleanser, serum, moisturizer, and sunscreen to their face every single day.",
+        "However, the lips are usually left unprotected against harsh sunlight, dry winds, and pollution.",
+        "Over time, this neglect leads to chronic dryness, painful cracking, peeling skin, and dark pigmentation.",
+        "A basic waxy lip balm only offers temporary relief on the surface of the skin.",
+        "In contrast, a true lip treatment is formulated to deeply hydrate, repair, and protect lip tissue.",
+        "Modern lip treatments use clinical skincare ingredients like peptides, ceramides, and hyaluronic acid.",
+        "They work beneath the surface to rebuild a damaged skin barrier and restore natural softness.",
+        "Whether you struggle with winter chapping, sun-induced darkening, or fine lines, the right treatment helps.",
+        "Understanding how lip skin behaves is the first step toward choosing the best lip treatment.",
+        "Not every viral lip product is suitable for every lip concern or skin sensitivity.",
+        "Some popular lip balms actually contain hidden irritants that make dryness worse over time.",
+        "Knowing which ingredients heal and which ingredients harm saves both money and discomfort.",
+        "A good lip care routine does not need ten expensive products to deliver visible results.",
+        "Consistency with just two or three targeted treatments can transform your lips in weeks.",
+        "Daytime treatments focus on shielding lips from ultraviolet rays and environmental stress.",
+        "Nighttime treatments focus on intensive cellular repair and deep moisture locking while you sleep.",
+        "Lifestyle habits like water intake, diet, and avoiding lip licking also play a major role.",
+        "This complete guide covers everything you need to know about the best lip treatments available today.",
+        "You will learn the science of lip anatomy and why lips lose moisture faster than facial skin.",
+        "You will discover the exact difference between lip balms, lip masks, lip serums, and lip oils.",
+        "You will get a detailed breakdown of active ingredients that repair cracks and brighten dark lips.",
+        "You will learn which toxic or irritating ingredients to avoid on product labels.",
+        "You will find step-by-step morning, daytime, and overnight routines for year-round lip health.",
+        "You will also learn safe home remedies, seasonal adjustments, and dermatologist-approved answers.",
+        "Every line in this guide is designed to give you practical, clear, and actionable lip care knowledge.",
+        "Healthy lips are not just about aesthetics; cracked lips can lead to painful infections.",
+        "Taking care of your lips prevents premature aging and keeps lipstick application smooth and even.",
+        "Let us begin by exploring what makes the skin on your lips completely different from the rest of your body."
+      ]
+    },
+    {
+      "id": 2,
+      "heading": "Biology & Anatomy of Human Lips",
+      "lines": [
+        "The skin covering your lips is anatomically unique compared to the skin on your cheeks or forehead.",
+        "Facial skin typically has up to sixteen cellular layers in its outermost protective barrier.",
+        "In contrast, the skin on your lips has only three to five very thin cellular layers.",
+        "Because the outer layer is so thin, underlying blood vessels are visible, giving lips their pinkish-red color.",
+        "This thin structure also means lip skin loses moisture up to three times faster than facial skin.",
+        "Unlike the rest of your body, lips completely lack sebaceous glands, which produce natural skin oil.",
+        "Without sebum, your lips cannot lubricate themselves or create a natural waterproof lipid film.",
+        "Lips also have zero sweat glands, meaning they receive no natural moisture from perspiration.",
+        "Furthermore, lip skin contains very little melanin, the pigment that protects skin from UV radiation.",
+        "Low melanin levels leave your lips highly vulnerable to sunburn, collagen breakdown, and sun darkening.",
+        "Lips do not have hair follicles, which normally help anchor and protect surrounding skin tissue.",
+        "The border where lip skin meets normal facial skin is known as the vermilion border.",
+        "This border is especially prone to dehydration, clogged pores, and early fine lines.",
+        "Because lips move constantly when you speak, eat, smile, and drink, the skin faces continuous mechanical stress.",
+        "Dry lip skin lacks elasticity, so constant movement easily causes micro-tears and vertical splits.",
+        "The outer layer of the lips, called the stratum corneum, sheds dead cells faster than normal skin.",
+        "When lips are dehydrated, these dead cells clump together instead of shedding smoothly, causing visible flakes.",
+        "Nerve endings are densely packed in the lips, making even tiny cracks feel sharp and painful.",
+        "Saliva is slightly acidic and contains digestive enzymes designed to break down food starches and fats.",
+        "When saliva touches the lips, those enzymes digest the fragile outer proteins of the lip barrier.",
+        "As saliva evaporates into the air, it pulls existing internal water out of the lip tissue.",
+        "This biological mechanism explains why licking dry lips always results in severe chapping.",
+        "Lips also absorb topical ingredients faster than thick skin due to their thin barrier.",
+        "While high absorption helps healing peptides work quickly, it also increases sensitivity to harsh chemicals.",
+        "Aging reduces natural collagen and hyaluronic acid levels inside the lip structure.",
+        "Over the years, this causes lips to lose volume, definition, and natural plumpness.",
+        "Smoking and repeated straw use accelerate vertical lip lines around the mouth.",
+        "Because lips have no internal oil factory, external moisturizers must act as their artificial barrier.",
+        "A successful lip treatment must mimic the natural lipids that lips cannot produce on their own.",
+        "Respecting this delicate biology is the foundation of effective daily lip care."
+      ]
+    },
+    {
+      "id": 3,
+      "heading": "Common Lip Problems & Root Causes",
+      "lines": [
+        "Identifying the exact cause of your lip issue helps you select the most effective treatment.",
+        "Simple dryness occurs when the outer lip layer lacks water due to dry air or low fluid intake.",
+        "Chapped lips happen when dryness progresses to rough texture, tightness, and visible skin flaking.",
+        "Cracked or fissured lips involve deep splits in the skin that may bleed and sting when you smile.",
+        "Angular cheilitis causes painful red cracks at the two outer corners of the mouth.",
+        "Angular cheilitis is often triggered by trapped saliva, fungal growth, or vitamin B and iron deficiencies.",
+        "Lip hyperpigmentation refers to uneven dark patches, brown borders, or overall darkening of the lips.",
+        "Unprotected sun exposure is the single biggest cause of acquired lip darkening and tanning.",
+        "Smoking and tobacco use darken lips through heat damage, nicotine constriction, and tar staining.",
+        "Excessive caffeine intake from tea and coffee can dehydrate lips and contribute to dullness over time.",
+        "Allergic contact cheilitis happens when lips react to ingredients in toothpaste, lipstick, or flavored balms.",
+        "Sodium lauryl sulfate (SLS) in foaming toothpastes frequently strips moisture and irritates lip borders.",
+        "Cinnamon, peppermint, and artificial red dyes in cosmetics are common triggers for lip allergies.",
+        "Chronic lip biting or picking removes healthy living skin along with dead flakes, delaying healing.",
+        "Mouth breathing during sleep exposes the lips to constant airflow, drying them out by morning.",
+        "Nasal congestion, allergies, or sleeping in air-conditioned rooms often worsen nighttime mouth breathing.",
+        "Certain acne medications, especially oral isotretinoin, cause extreme, persistent lip dryness.",
+        "Antihistamines, blood pressure drugs, and diuretics can also reduce overall body hydration and dry the lips.",
+        "Nutritional deficiencies in Vitamin B2 (riboflavin), B6, B12, folate, iron, and zinc weaken lip skin repair.",
+        "Cold winter air holds very little humidity, rapidly pulling moisture from exposed lip surfaces.",
+        "Indoor heaters in winter further strip ambient moisture from bedroom and office air.",
+        "Hot summer sun burns unprotected lip collagen and triggers excess melanin production.",
+        "Hard water and overly hot showers wash away any protective balm applied earlier in the day.",
+        "Spicy, salty, and acidic foods can sting already compromised lips and worsen inflammation.",
+        "Expired lipsticks and lip glosses harbor bacteria that cause irritation and uneven pigmentation.",
+        "Harsh physical sugar scrubs used too frequently create micro-tears on delicate lip skin.",
+        "Dehydration from not drinking enough water shows up on the lips before almost anywhere else.",
+        "Hormonal fluctuations can occasionally make lip skin more sensitive and prone to peeling.",
+        "Stress often increases subconscious habits like lip chewing, rubbing, and licking.",
+        "Addressing both the internal trigger and the external symptom ensures long-lasting lip recovery."
+      ]
+    },
+    {
+      "id": 4,
+      "heading": "Lip Balm vs. Lip Mask vs. Lip Serum vs. Lip Oil",
+      "lines": [
+        "Modern lip treatments come in several distinct textures and formats, each serving a unique role.",
+        "Choosing the right format depends on your lifestyle, severity of dryness, and time of application.",
+        "Classic stick lip balms are solid tubes made primarily of waxes, oils, and butters.",
+        "Stick balms are convenient, mess-free, and ideal for quick daytime reapplication on the go.",
+        "However, hard wax sticks mostly sit on top of the skin rather than penetrating deeply.",
+        "Squeeze-tube lip treatments have a softer, creamier, or gel-like consistency than stick balms.",
+        "Tube formulas usually contain higher concentrations of humectants and barrier-repairing actives.",
+        "They glide effortlessly over painful, cracked lips without tugging or pulling fragile skin.",
+        "Overnight lip sleeping masks are thick, cushiony, rich treatments designed for bedtime use.",
+        "Lip masks create an occlusive cocoon that prevents transepidermal water loss for six to eight hours.",
+        "They are packed with fruit antioxidants, plant butters, ceramides, and soothing vitamins.",
+        "Applying a sleeping mask before bed allows active ingredients to work uninterrupted overnight.",
+        "Hydrogel lip patches are single-use sheet masks shaped like lips that deliver a burst of hydration.",
+        "Lip patches are soaked in hyaluronic acid, glycerin, and collagen for a quick ten-minute prep.",
+        "They are great before special events or matte lipstick wear, though their effects are temporary.",
+        "Lip serums are lightweight, fast-absorbing fluid treatments loaded with concentrated active ingredients.",
+        "Serums target specific issues like vertical lip lines, loss of volume, or stubborn pigmentation.",
+        "Because serums are thin and water-rich, they work best when layered underneath a thicker balm or mask.",
+        "Tinted lip oils combine nourishing botanical oils with a sheer, glossy wash of natural color.",
+        "High-quality lip oils use jojoba, squalane, rosehip, and maracuja oils rather than sticky mineral oil.",
+        "Lip oils give the shine of a lip gloss while actively softening dry texture throughout the day.",
+        "Medicated repair ointments are thick, fragrance-free formulas built for severely cracked or bleeding lips.",
+        "Ointments rely on pure petrolatum, lanolin, or panthenol to seal open fissures and speed up healing.",
+        "SPF lip treatments are daytime balms or glosses formulated with chemical or mineral UV filters.",
+        "An SPF lip treatment is non-negotiable for preventing sunburn, tanning, and collagen loss outdoors.",
+        "Plumping lip treatments fall into two categories: mild irritants and hydrating peptide plumpers.",
+        "Irritant plumpers use chili extract, cinnamon, or menthol to swell lips temporarily via inflammation.",
+        "Peptide and hyaluronic acid plumpers hydrate and boost collagen safely without burning or dryness.",
+        "Always prefer hydrating peptide plumpers over stinging irritant glosses for long-term lip health.",
+        "Combining a lightweight hydrating serum with a rich occlusive mask offers the deepest possible repair."
+      ]
+    },
+    {
+      "id": 5,
+      "heading": "Essential Hydrating & Repairing Ingredients",
+      "lines": [
+        "Reading the ingredient list is the smartest way to identify a high-performing lip treatment.",
+        "Effective lip formulas balance three core ingredient types: humectants, emollients, and occlusives.",
+        "Humectants attract water molecules from the deeper skin layers and the environment into the lips.",
+        "Hyaluronic acid is a star humectant capable of holding up to one thousand times its weight in water.",
+        "Low-molecular-weight hyaluronic acid penetrates slightly deeper to plump fine vertical lip lines.",
+        "Glycerin is a reliable, gentle, and deeply effective humectant suitable for even ultra-sensitive lips.",
+        "Panthenol, also known as Pro-Vitamin B5, attracts moisture while calming redness and irritation.",
+        "Aloe vera gel provides lightweight soothing hydration and helps cool sun-exposed or inflamed lips.",
+        "Sodium PCA and betaine are skin-identical humectants that maintain optimal water balance.",
+        "Honey and propolis act as natural humectants with mild antibacterial and wound-healing benefits.",
+        "However, humectants alone can dry out lips in arid climates unless sealed with an occlusive.",
+        "Emollients fill in the microscopic gaps between flaking skin cells to make lips feel smooth.",
+        "Squalane is a lightweight, plant-derived emollient that mimics natural skin lipids without heaviness.",
+        "Jojoba oil closely resembles human sebum, allowing it to absorb easily and soften rough patches.",
+        "Sweet almond oil is rich in fatty acids and Vitamin E, nourishing dry and dull lip tissue.",
+        "Avocado oil delivers oleic acid and phytosterols that strengthen weak, thinning lip skin.",
+        "Rosehip seed oil contains natural antioxidants and essential fatty acids that support skin renewal.",
+        "Coconut oil softens surface flakes quickly, though it works best when paired with stronger sealants.",
+        "Maracuja (passionfruit) oil is lightweight, non-greasy, and rich in soothing linoleic acid.",
+        "Castor seed oil provides a thick, glossy cushion that clings well to the lips.",
+        "Barrier builders actively repair the structural glue holding lip skin cells together.",
+        "Ceramides (such as Ceramide NP, AP, and EOP) replenish depleted lipids and stop chronic peeling.",
+        "Peptides, like palmitoyl tripeptide-1, signal the skin to boost collagen and improve lip firmness.",
+        "Cholesterol and free fatty acids work alongside ceramides to restore a damaged lip barrier.",
+        "Centella asiatica (cica) and madecassoside calm severe inflammation and accelerate crack recovery.",
+        "Bisabolol, derived from chamomile, soothes stinging and redness on irritated lips.",
+        "Allantoin promotes gentle cell turnover, helping rough skin shed smoothly without harsh scrubbing.",
+        "Occlusives form a physical, protective shield over the lips to lock moisture inside.",
+        "White petrolatum (petroleum jelly) is the gold-standard occlusive, blocking over 98% of water loss.",
+        "Medical-grade petrolatum is non-comedogenic, hypoallergenic, and safe for cracked, bleeding skin.",
+        "Shea butter is a creamy plant fat rich in stearic and oleic acids that deeply conditions lips.",
+        "Cocoa butter melts at body temperature and creates a rich, protective moisture barrier.",
+        "Mango seed butter and murumuru butter provide silky, non-sticky overnight nourishment.",
+        "Beeswax locks in hydration while giving stick and pot treatments a sturdy, long-wearing texture.",
+        "Candelilla wax and carnauba wax are excellent vegan plant-based alternatives to beeswax.",
+        "Lanolin, derived from sheep's wool, mimics human skin lipids remarkably well for severe chapping.",
+        "However, people with wool allergies should choose plant-based balms instead of lanolin.",
+        "Vitamin E (tocopherol) protects delicate lip oils from oxidation and fights free-radical damage.",
+        "Vitamin C (L-ascorbic acid or ascorbyl tetraisopalmitate) brightens dullness and supports collagen.",
+        "Niacinamide (Vitamin B3) strengthens the barrier, reduces inflammation, and evens out lip tone.",
+        "Kojic acid and alpha arbutin help fade sun-induced dark spots and uneven lip pigmentation.",
+        "Zinc oxide and titanium dioxide are gentle mineral UV filters ideal for sensitive daytime protection.",
+        "Modern organic UV filters provide invisible, non-chalky SPF 30 to SPF 50 protection on darker skin tones.",
+        "The best lip treatments combine at least one humectant, two emollients, and a strong occlusive."
+      ]
+    },
+    {
+      "id": 6,
+      "heading": "Harmful Ingredients to Strictly Avoid",
+      "lines": [
+        "Many commercial lip balms are designed to feel refreshing rather than actually heal your lips.",
+        "Checking the back label helps you avoid ingredients that trigger a cycle of constant reapplication.",
+        "Menthol creates an instant cooling sensation, but it irritates thin lip skin and increases dryness.",
+        "Camphor is frequently added to medicated balms, yet it causes micro-irritation and peeling on sensitive lips.",
+        "Phenol is an antiseptic ingredient that strips away protective outer cells and worsens chapping.",
+        "Eucalyptus oil and strong peppermint oil can cause allergic reactions and tingling inflammation.",
+        "Cinnamon oil and capsicum (chili) extract deliberately inflame blood vessels, leaving lips dry afterward.",
+        "Denatured alcohol (alcohol denat or SD alcohol) evaporates rapidly and pulls moisture out of lip tissue.",
+        "Salicylic acid in high concentrations can over-exfoliate delicate lips and make them raw.",
+        "Artificial fragrances (listed simply as \"fragrance\" or \"parfum\") are top causes of lip contact dermatitis.",
+        "Synthetic flavorings like cinnamaldehyde and limonene often trigger redness around the mouth border.",
+        "Heavy synthetic dyes (such as certain Red Lake pigments) can stain and dry out sensitive lips.",
+        "Oxybenzone and octinoxate are older chemical sunscreens that sometimes sting or irritate chapped lips.",
+        "Propyl gallate, a preservative found in some lipsticks, is a known trigger for allergic lip swelling.",
+        "Cheap, unrefined mineral oils without humectants coat the surface without adding real hydration.",
+        "Essential oils like citrus, lemon, and bergamot are phototoxic and increase sunburn risk outdoors.",
+        "If a lip balm tingles, burns, or stings upon application, it is irritating your skin, not healing it.",
+        "A truly restorative lip treatment should feel completely calm, soothing, and comfortable on contact.",
+        "Choosing fragrance-free and essential-oil-free formulas is the safest rule for damaged lips.",
+        "Once your lip barrier is fully healed, you can carefully reintroduce lightly tinted or scented products."
+      ]
+    },
+    {
+      "id": 7,
+      "heading": "Complete Guide to Treating Dark & Pigmented Lips",
+      "lines": [
+        "Lip pigmentation is a very common concern, especially in sunny climates and on melanin-rich skin tones.",
+        "First, it is important to distinguish between natural genetic lip color and acquired pigmentation.",
+        "Many people naturally have two-toned lips, where the upper lip is darker than the lower lip.",
+        "Natural genetic lip color is healthy and normal, and skincare will not permanently alter your genetics.",
+        "Acquired hyperpigmentation, however, appears as new dark spots, uneven brown patches, or overall darkening.",
+        "UV radiation from daily sunlight is the number one cause of acquired lip darkening.",
+        "Even ten minutes of unprotected sun exposure daily stimulates melanocytes to produce excess pigment.",
+        "Using a broad-spectrum SPF 30 or SPF 50 lip balm every morning is the most critical step.",
+        "Without daily SPF, any brightening serum or home remedy will fail because sun damage continues.",
+        "Reapply your SPF lip balm every two hours when outdoors, driving, or sitting near sunny windows.",
+        "Smoking and vaping cause severe lip darkening through heat injury and reduced blood oxygenation.",
+        "Quitting smoking is essential if you want dark, bluish, or brownish smoker's lips to recover.",
+        "Chronic lip dryness and inflammation also trigger post-inflammatory hyperpigmentation (PIH).",
+        "Every time you pick dry skin or suffer from chapped lips, healing skin produces extra melanin.",
+        "Keeping lips continuously hydrated prevents the inflammation cycle that leads to dark patches.",
+        "Allergic reactions to old lipsticks, matte liquid lipsticks, or harsh toothpastes also leave dark marks.",
+        "Switch to an SLS-free toothpaste and check expiration dates on all lip cosmetics.",
+        "Look for targeted brightening lip treatments containing gentle, proven melanin inhibitors.",
+        "Vitamin C (such as 5% to 8% L-ascorbic acid or gentle derivatives) brightens dark spots and boosts glow.",
+        "Kojic acid slows down tyrosinase, the enzyme responsible for excess melanin production in lip skin.",
+        "Alpha arbutin gently fades uneven dark patches without irritating the delicate lip barrier.",
+        "Niacinamide reduces pigment transfer and strengthens the skin barrier simultaneously.",
+        "Licorice root extract (glabridin) calms inflammation and naturally evens out dark lip borders.",
+        "Azelaic acid derivatives help fade stubborn post-inflammatory marks safely.",
+        "Avoid using strong facial bleaching creams, hydroquinone, or harsh glycolic peels on your lips.",
+        "Lip skin is too thin for strong facial acids and can suffer chemical burns, worsening pigmentation.",
+        "Never rub raw lemon juice directly onto your lips; citrus acid plus sunlight causes severe phytophotodermatitis.",
+        "Gentle weekly exfoliation helps shed pigmented dead surface cells faster.",
+        "Follow any brightening lip treatment with a thick, nourishing barrier balm to lock in actives.",
+        "Visible brightening of acquired lip pigmentation typically takes six to twelve weeks of consistent care.",
+        "Patience, daily SPF protection, and gentle hydration are the true keys to restoring natural lip tone."
+      ]
+    },
+    {
+      "id": 8,
+      "heading": "Healing Severely Chapped & Cracked Lips",
+      "lines": [
+        "When lips are severely chapped, peeling, or bleeding, aggressive products will only delay healing.",
+        "Treat severely cracked lips like an open minor wound that needs protection and moisture.",
+        "Stop using all matte lipsticks, lip stains, plumping glosses, and flavored balms immediately.",
+        "Do not use any physical lip scrubs, toothbrushes, or washcloths on cracked or bleeding skin.",
+        "Scrubbing damaged lips rips away newly forming skin cells and deepens painful fissures.",
+        "Never pull loose flakes of skin with your fingers or teeth, even if they feel annoying.",
+        "If a piece of dead skin is hanging loose, carefully trim only the dead tip with clean nail scissors.",
+        "Wash your face with lukewarm water instead of hot water, as heat strips remaining lipids.",
+        "Gently pat your lips dry with a soft towel; never rub them back and forth.",
+        "Immediately while lips are still slightly damp, apply a hydrating humectant layer like glycerin or hyaluronic acid.",
+        "Follow immediately with a thick, fragrance-free barrier ointment containing panthenol, ceramides, or petrolatum.",
+        "This technique, known as \"lip basting\" or moisture sandwiching, traps water directly inside dry cells.",
+        "Reapply your barrier ointment after every meal, after drinking water, and after brushing your teeth.",
+        "Before brushing your teeth, coat your lips with a thick layer of balm to shield them from toothpaste foam.",
+        "Avoid eating salty chips, citrus fruits, vinegar dressings, and spicy foods until cracks close.",
+        "Run a cool-mist humidifier in your bedroom at night, especially during winter or in air-conditioned rooms.",
+        "If cracks are located specifically at the corners of your mouth and refuse to heal, suspect angular cheilitis.",
+        "Apply a thin layer of plain barrier ointment to mouth corners before sleeping to stop saliva pooling.",
+        "If corner cracks remain red, crusty, or painful after seven days, consult a dermatologist or doctor.",
+        "A doctor may prescribe a mild antifungal or antibacterial cream if yeast or bacteria are present.",
+        "Check your diet for adequate iron, zinc, and B-complex vitamins, which fuel rapid skin repair.",
+        "Avoid licking your lips consciously; keep a plain balm in your pocket so you apply it whenever tempted.",
+        "Most severely chapped lips show dramatic improvement within three to five days of strict barrier care.",
+        "Continue using your gentle repair routine for at least a week after cracks heal to rebuild full strength.",
+        "Consistency is far more effective than applying expensive treatments once a day and forgetting afterward."
+      ]
+    },
+    {
+      "id": 9,
+      "heading": "Morning & Daytime Lip Care Routine",
+      "lines": [
+        "A structured morning and daytime routine protects your lips from sun, wind, and dehydration all day.",
+        "Step 1: Upon waking, rinse your mouth and gently splash your lips with cool or lukewarm water.",
+        "If you wore a thick sleeping mask overnight, gently wipe away any residue with a damp cotton pad.",
+        "Step 2: Brush your teeth carefully, rinsing away any toothpaste foam around the lip borders right away.",
+        "Step 3: While your lips are still slightly damp from rinsing, apply a drop of lightweight hydrating serum.",
+        "A serum with hyaluronic acid, panthenol, or peptides gives an immediate moisture boost without grease.",
+        "Let the hydrating layer absorb for thirty seconds before moving to the next step.",
+        "Step 4: Apply a generous coat of broad-spectrum SPF 30 or SPF 50 lip balm across both lips.",
+        "Make sure to cover the outer vermilion border and the corners of your mouth thoroughly.",
+        "Wait two to three minutes for the SPF balm to set before applying any lip makeup.",
+        "Step 5: If you wear lipstick, blot excess balm lightly with a tissue so lipstick adheres smoothly.",
+        "Choose creamy, hydrating lipsticks or tinted lip oils over drying liquid matte formulas for daily wear.",
+        "If you must wear a matte lipstick, layer a nourishing peptide balm underneath as a protective primer.",
+        "Step 6: Carry your SPF lip treatment in your bag or pocket throughout the day.",
+        "Reapply your SPF balm every two hours if you are spending time outdoors, walking, or driving.",
+        "Always reapply a fresh layer of balm after eating lunch, drinking coffee, or wiping your mouth.",
+        "Drink a glass of water every couple of hours to maintain internal hydration from morning till evening.",
+        "Avoid resting your chin or lips on unwashed hands, which transfers dirt and bacteria to delicate skin.",
+        "In dry office air conditioning, keep a hydrating mist or non-sticky balm on your desk for midday top-ups.",
+        "Following this simple six-step daytime habit keeps lips soft, shielded, and comfortable until night."
+      ]
+    },
+    {
+      "id": 10,
+      "heading": "Nighttime & Overnight Lip Repair Routine",
+      "lines": [
+        "Nighttime is the most important period for lip treatment because your body enters repair mode during sleep.",
+        "At night, you are not eating, drinking, talking, or facing UV rays, so treatments stay undisturbed.",
+        "Step 1: Remove every trace of lipstick, lip liner, and SPF balm before going to bed.",
+        "Leaving long-wear lipstick on overnight dries out lip tissue and can cause pigment staining.",
+        "Use a gentle micellar water or cleansing oil on a soft cotton pad, pressing lightly without harsh rubbing.",
+        "Rinse your lips with lukewarm water afterward to remove any cleanser residue.",
+        "Step 2: Once or twice a week, perform a very gentle exfoliation to lift away dead skin buildup.",
+        "Use a damp, warm washcloth in small circular motions for ten seconds, or a mild enzyme lip polish.",
+        "Never exfoliate on nights when your lips feel raw, sensitive, or cracked.",
+        "Step 3: On clean, slightly damp lips, apply your targeted treatment serum or brightening balm.",
+        "If you are treating dark lips, apply your Vitamin C, kojic acid, or niacinamide lip treatment now.",
+        "If you are targeting fine lines, apply a peptide and hyaluronic acid lip serum.",
+        "Step 4: Seal everything in with a thick, generous layer of an overnight lip sleeping mask.",
+        "Look for masks enriched with ceramides, shea butter, squalane, murumuru butter, or petrolatum.",
+        "Apply slightly past your natural lip line to nourish the dry vermilion border as well.",
+        "Step 5: If you sleep in a dry room, turn on a humidifier near your bed to keep air moisture balanced.",
+        "Try sleeping on your back when possible so your pillowcase does not rub off your overnight mask.",
+        "Use clean, soft cotton or silk pillowcases to minimize friction against your face and lips.",
+        "Keep a glass of water by your bedside in case you wake up feeling thirsty during the night.",
+        "By morning, this overnight recovery routine leaves your lips noticeably plumper, smoother, and flake-free."
+      ]
+    },
+    {
+      "id": 11,
+      "heading": "Seasonal Lip Care (Winter, Summer, Monsoon)",
+      "lines": [
+        "Changing weather conditions directly affect how fast your lips lose water and how much protection they need.",
+        "Adjusting your lip treatment routine by season keeps your lips healthy all year long.",
+        "During winter, cold outdoor air and low humidity strip moisture from lips within minutes.",
+        "Winter winds can cause windburn, leaving lips red, swollen, and deeply cracked.",
+        "Switch to heavier occlusive balms and rich butter masks during winter months.",
+        "Ingredients like lanolin, shea butter, beeswax, and petrolatum are essential winter defenders.",
+        "Even in winter, UV rays reflect off surfaces and damage lips, so keep using SPF 30 daily.",
+        "Cover your mouth loosely with a soft scarf when walking in freezing or windy weather.",
+        "During summer, intense sunlight, high heat, and sweat create completely different lip challenges.",
+        "Summer UV rays are at their peak, making broad-spectrum SPF 50 lip protection mandatory.",
+        "Heavy, thick winter waxes can feel greasy or melt in hot summer temperatures.",
+        "Opt for lightweight, non-sticky gel balms, hyaluronic acid serums, and hydrating SPF lip oils in summer.",
+        "Keep your lip balms out of hot cars and direct sunlight so active ingredients do not degrade.",
+        "Increase your daily water and electrolyte intake in summer to prevent heat-induced lip dehydration.",
+        "Swimming in chlorinated pools or salty ocean water dries out lip skin rapidly.",
+        "Apply a waterproof petrolatum or beeswax barrier balm before swimming, and rinse lips afterward.",
+        "During the monsoon and humid seasons, high moisture in the air reduces severe chapping.",
+        "However, damp weather increases the risk of fungal irritation and angular cheilitis at mouth corners.",
+        "Keep the corners of your mouth clean and dry after meals during humid weather.",
+        "Use lightweight ceramide balms and breathable hydrating oils rather than heavy, pore-clogging waxes.",
+        "Transitioning smoothly between rich winter barriers and light summer SPF treatments prevents seasonal flare-ups."
+      ]
+    },
+    {
+      "id": 12,
+      "heading": "Safe Natural & Home Remedies That Work",
+      "lines": [
+        "Simple kitchen and natural ingredients can support your lip care routine when used safely.",
+        "However, not every DIY internet hack is safe for fragile lip skin.",
+        "Pure, organic cold-pressed coconut oil is a safe, soothing natural emollient for mild dryness.",
+        "Apply a drop of coconut oil over damp lips to soften minor roughness.",
+        "Pure desi ghee (clarified butter) is a traditional, deeply nourishing lipid rich in fatty acids.",
+        "Applying a tiny amount of clean ghee before bed acts as a gentle, fragrance-free overnight softener.",
+        "Raw, medical-grade honey is a natural humectant that draws moisture and calms minor irritation.",
+        "Apply a thin layer of raw honey for ten minutes, then gently rinse and seal with a plain balm.",
+        "Fresh, pure aloe vera gel straight from the leaf (washed of yellow latex) cools sunburned lips.",
+        "Rosewater mixed with a drop of pure vegetable glycerin makes a quick, hydrating lip compress.",
+        "Soak a cotton pad in glycerin and rosewater, press onto lips for five minutes, then apply a balm.",
+        "Cold cucumber slices pressed gently against the lips provide refreshing hydration and mild soothing.",
+        "Sweet almond oil is rich in Vitamin E and works well as a gentle nighttime lip massage oil.",
+        "For a safe homemade lip scrub, mix half a teaspoon of fine brown sugar with a few drops of honey and olive oil.",
+        "Massage this mixture very gently for ten seconds once a week, then rinse with lukewarm water.",
+        "Always apply a rich moisturizing balm immediately after rinsing off any homemade scrub.",
+        "Now, let us review popular DIY remedies you should strictly avoid.",
+        "Never apply raw lemon juice, lime juice, or apple cider vinegar directly to your lips.",
+        "High acidity burns thin lip skin and causes severe dark pigmentation when exposed to sunlight.",
+        "Never use baking soda pastes on your lips; baking soda has a high alkaline pH that destroys the skin barrier.",
+        "Avoid rubbing raw garlic, ginger, or cinnamon powder onto your lips for artificial plumping.",
+        "Do not apply toothpaste onto chapped lips or cold sores, as mint and detergents worsen irritation.",
+        "Natural remedies work best for mild maintenance and should complement, not replace, daily SPF protection."
+      ]
+    },
+    {
+      "id": 13,
+      "heading": "Lip Care Habits, Diet & Lifestyle Tips",
+      "lines": [
+        "True lip health starts from within your body and depends heavily on your daily habits.",
+        "Drink at least two to three liters of water every day, adjusting for heat and physical exercise.",
+        "Include hydrating water-rich foods like cucumber, watermelon, oranges, and leafy greens in your meals.",
+        "Eat foods rich in Vitamin B-complex, such as whole grains, eggs, lentils, dairy, and nuts.",
+        "Vitamin B2 (riboflavin) deficiency is directly linked to cracked lips and sore mouth corners.",
+        "Include iron-rich foods like spinach, beans, pumpkin seeds, and lean meats to support healthy blood flow.",
+        "Adequate iron gives lips a naturally healthy, rosy undertone and speeds up tissue repair.",
+        "Omega-3 fatty acids from walnuts, flaxseeds, chia seeds, and fatty fish strengthen all skin barriers.",
+        "Zinc from chickpeas, cashews, and seeds accelerates wound healing on cracked lips.",
+        "Limit excessive intake of heavily caffeinated drinks, alcohol, and ultra-salty snacks that dehydrate you.",
+        "Break the habit of biting, peeling, or chewing your lips when stressed or bored.",
+        "Keep a fidget object or apply a smooth balm whenever you notice your fingers reaching for your lips.",
+        "Train yourself to breathe through your nose rather than your mouth, especially while sleeping.",
+        "Treat nasal allergies or sinus congestion promptly so you do not rely on mouth breathing at night.",
+        "Sanitize your lip balm applicators and wipe lipstick bullets with a clean tissue regularly.",
+        "Never share lip balms, lip glosses, or lipsticks with others to avoid spreading viruses like cold sores.",
+        "Replace lip products every six to twelve months, or immediately if they smell rancid or change texture.",
+        "Wash your hands before dipping fingers into pot-style lip masks to prevent bacterial contamination.",
+        "Prefer squeeze tubes or stick applicators when outdoors so you do not apply balm with unwashed hands.",
+        "Check your toothpaste label and switch to an SLS-free, mild-mint formula if your lip borders stay dry.",
+        "Small daily adjustments in nutrition and hygiene prevent 80% of recurring lip problems."
+      ]
+    }
+  ],
+
+    "faqSection": {
     "heading": "Frequently Asked Questions",
     "defaultOpenIndex": 0,
     "items": [
       {
-        "question": "1. What are lip fillers made of?",
-        "answer": "Lip fillers used for lip enhancement are made from hyaluronic acid, a substance naturally found in the body that adds volume and hydration to the lips."
+        "question": "1. How long do lip enhancement results last?",
+        "answer": "Hyaluronic acid lip fillers typically last 6 to 12 months, depending on the product used, your metabolism, and aftercare."
       },
       {
-        "question": "2. How long do lip fillers last?",
-        "answer": "Most hyaluronic acid lip fillers last around 6 to 12 months depending on metabolism, lifestyle, and placement technique."
+        "question": "2. Is lip enhancement painful?",
+        "answer": "A topical numbing cream is applied before the procedure, so discomfort is minimal—most patients feel only mild pressure."
       },
       {
-        "question": "3. Is the lip filler procedure painful?",
-        "answer": "A topical numbing cream is applied before treatment, and many fillers also contain lidocaine for comfort during injection."
+        "question": "3. Will my lips look natural?",
+        "answer": "Yes. Treatment is customized to your facial proportions and goals. The aim is balance and subtle enhancement, not overfilling."
       },
       {
-        "question": "4. How soon will I see results after lip fillers?",
-        "answer": "Initial shape and volume are visible right after the session, with final refinement settling once mild swelling subsides."
+        "question": "4. How much downtime is needed?",
+        "answer": "Most people return to normal activities the same day. Mild swelling or bruising usually settles within 24 to 72 hours."
       },
       {
-        "question": "5. Are there any side effects from lip fillers?",
-        "answer": "Temporary swelling, mild bruising, tenderness, or small lumps can occur and usually resolve within a few days with proper aftercare."
+        "question": "5. Can lip fillers be reversed?",
+        "answer": "Yes. Hyaluronic acid fillers can be dissolved with hyaluronidase if needed."
       },
       {
-        "question": "6. How much downtime is needed after the procedure?",
-        "answer": "Downtime is minimal; most patients return to routine daily activities the same day while avoiding heat and heavy pressure."
+        "question": "6. Who is not a suitable candidate?",
+        "answer": "Pregnant or breastfeeding women, people with active infections or filler allergies, and those with certain bleeding disorders should avoid treatment."
       },
       {
-        "question": "7. Can lip fillers fix lip asymmetry?",
-        "answer": "Yes, carefully measured placement helps balance mild asymmetry and improve overall lip proportion."
+        "question": "7. How soon will I see results?",
+        "answer": "You will see immediate volume, though final results settle over 1 to 2 weeks as swelling subsides."
       },
       {
-        "question": "8. How long does a lip filler session take?",
-        "answer": "A standard lip enhancement session typically takes around 20 to 40 minutes, including consultation and preparation."
+        "question": "8. How do I book a consultation?",
+        "answer": "Call or WhatsApp La Medix Clinic at +91 88629 03624 or email lamedixclinic@gmail.com to schedule your appointment."
       }
     ]
-  },
-  "footerSection": {
-    "brandName": "Cosmatites Clinic",
-    "brandTagline": "Evidence-based dermatology, lip & facial aesthetics, hair restoration, and personalized care in Noida.",
-    "addressTitle": "Address",
-    "addressLines": [
-      "Noida,",
-      "Gautam Buddha Nagar,",
-      "Uttar Pradesh"
-    ],
-    "phoneTitle": "Phone",
-    "phoneDisplay": "+91 98765 43210",
-    "phoneHref": "tel:+919876543210",
-    "hoursNote": "Open 7 Days • 10:00 AM – 8:00 PM",
-    "emailTitle": "Email",
-    "emailDisplay": "info@cosmatites.com",
-    "emailHref": "mailto:info@cosmatites.com",
-    "copyrightText": "© 2026 Cosmatites Clinic. All rights reserved."
   }
 }
