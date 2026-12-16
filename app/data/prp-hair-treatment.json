@@ -1,15 +1,14 @@
-{
-  "hero": {
-    "eyebrow": "Non-Surgical Hair Restoration • Sector 75, Noida",
-    "titlePrefix": "Best PRP Treatment in Sector 75, Noida at",
-    "titleHighlight": "Dr. Ritesh Aesthetics Clinic",
-    "subtitle": "Restore hair naturally with PRP treatment in Noida at Dr. Ritesh Aesthetics Clinic, Sector 75. Safe, medically supervised hair regrowth with transparent PRP treatment cost.",
+{  "hero": {
+    "eyebrow": "Non-Surgical Hair Restoration • La Medix Clinic",
+    "titlePrefix": "Best PRP Treatment at",
+    "titleHighlight": "La Medix Clinic",
+    "subtitle": "Restore hair naturally with PRP treatment at La Medix Clinic, Meera Bagh, Paschim Vihar, Delhi-87. Safe, medically supervised hair regrowth with transparent PRP treatment cost.",
     "primaryCtaText": "Book Appointment",
     "primaryCtaHref": "#schedule-appointment",
     "secondaryCtaText": "Explore Details",
     "secondaryCtaHref": "#prp-overview",
-    "image": "/image/ganja.jpg",
-    "imageAlt": "Best PRP Treatment in Sector 75, Noida at Dr. Ritesh Aesthetics Clinic"
+    "image": "/image/pagal3.png",
+    "imageAlt": "Best PRP Treatment at La Medix Clinic, Paschim Vihar, Delhi"
   },
   "introSection": {
     "heading": "Best Hair PRP Treatment in Noida",

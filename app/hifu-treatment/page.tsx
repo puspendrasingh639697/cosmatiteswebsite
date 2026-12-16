@@ -2,6 +2,8 @@
 
 import React, { useState, type ChangeEvent, type FormEvent } from "react";
 import hifuData from "@/app/data/hifu-treatment.json";
+import GetInTouchSection from "../about/GetInTouchSection";
+import Footer from "../components/Footer";
 
 interface BenefitItem {
   number: string;
@@ -158,66 +160,6 @@ interface HifuPageData {
 
 const data = hifuData as HifuPageData;
 
-function Footer() {
-  return (
-    <footer className="w-full border-t border-[#E8DCD0] bg-[#00583F] text-white">
-      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-6 py-10 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:py-12">
-        <div>
-          <h3 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold text-[#D6B65C]">
-            {data.footerSection.brandName}
-          </h3>
-          <p className="mt-2.5 text-xs leading-relaxed text-white/85">
-            {data.footerSection.brandTagline}
-          </p>
-        </div>
-
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.addressTitle}
-          </h4>
-          <address className="mt-2.5 not-italic text-xs leading-relaxed text-white/85">
-            {data.footerSection.addressLines.map((line, idx) => (
-              <span key={idx} className="block">
-                {line}
-              </span>
-            ))}
-          </address>
-        </div>
-
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.phoneTitle}
-          </h4>
-          <a
-            href={data.footerSection.phoneHref}
-            className="mt-2.5 inline-block text-xs font-semibold text-white transition hover:text-[#D6B65C]"
-          >
-            {data.footerSection.phoneDisplay}
-          </a>
-          <p className="mt-1.5 text-[11px] text-white/75">
-            {data.footerSection.hoursNote}
-          </p>
-        </div>
-
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.emailTitle}
-          </h4>
-          <a
-            href={data.footerSection.emailHref}
-            className="mt-2.5 inline-block text-xs font-semibold text-white transition hover:text-[#D6B65C]"
-          >
-            {data.footerSection.emailDisplay}
-          </a>
-        </div>
-      </div>
-
-      <div className="border-t border-white/15 px-6 py-4 text-center text-[11px] text-white/75">
-        {data.footerSection.copyrightText}
-      </div>
-    </footer>
-  );
-}
 
 export default function HifuTreatmentPage() {
   const [name, setName] = useState("");
@@ -241,8 +183,7 @@ export default function HifuTreatmentPage() {
 
   return (
     <main className="w-full bg-[#F8F5EF] text-[#263C32] font-[family-name:var(--font-jakarta),sans-serif]">
-      {/* Full-Bleed Overlay Banner (/hifu/hifu1.jpg) */}
-      <section className="relative flex min-h-[380px] w-full items-center overflow-hidden border-b border-[#E8DCD0] bg-[#263C32] sm:min-h-[430px] lg:min-h-[470px]">
+           <section className="relative flex min-h-[380px] w-full items-center overflow-hidden border-b border-[#E8DCD0] bg-[#263C32] sm:min-h-[430px] lg:min-h-[550px]">
         <img
           src={data.hero.image}
           alt={data.hero.imageAlt}
@@ -256,12 +197,7 @@ export default function HifuTreatmentPage() {
 
         <div className="relative z-10 w-full px-6 py-10 sm:px-10 lg:px-16">
           <div className="max-w-2xl">
-            <div className="flex items-center gap-2.5">
-              <span className="inline-block h-[2px] w-8 bg-[#D6B65C]" />
-              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#D6B65C]">
-                {data.hero.eyebrow}
-              </p>
-            </div>
+           
 
             <h1 className="mt-2.5 font-[family-name:var(--font-cormorant),serif] text-3xl font-bold leading-[1.15] tracking-tight text-white sm:text-4xl lg:text-[44px]">
               {data.hero.titlePrefix}{" "}
@@ -291,404 +227,304 @@ export default function HifuTreatmentPage() {
         </div>
       </section>
 
-      {/* Main Content + Appointment Form & Map Sidebar */}
-      <section
+
+            <section
         id="hifu-overview"
         className="w-full scroll-mt-24 bg-white py-10 sm:py-14"
       >
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-start gap-8 px-6 sm:px-8 lg:grid-cols-12 lg:gap-10">
+        <div className="mx-auto grid max-w-8xl grid-cols-1 items-start gap-8 px-6 sm:px-8 lg:grid-cols-12 lg:gap-10">
           {/* Left Comprehensive Content Column */}
           <div className="space-y-10 lg:col-span-7">
-            {/* 1. Intro Heading & Copy */}
-            <article className="space-y-3.5">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl lg:text-[34px]">
-                {data.introSection.heading}
+            {/* 0. HIFU Complete Website Service Guide + Contact */}
+            <article className="space-y-4  p-6">
+              <h2 className="text-2xl font-bold  text-[#00583F] sm:text-3xl">
+                HIFU (High-Intensity Focused Ultrasound) Treatment
               </h2>
 
-              <div className="space-y-3.5 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.introSection.paragraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
-            </article>
+              <p className="text-sm font-semibold text-black">
+                Complete Website Service Guide: Non-Surgical Skin Lifting, Tightening &amp; Collagen Regeneration for Face, Jawline &amp; Neck
+              </p>
 
-            {/* 2. What is HIFU Treatment? */}
-            <article className="space-y-3.5 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.whatIsSection.heading}
-              </h2>
+              <p className="text-xs leading-[1.8] text-black sm:text-sm">
+                Discover firmer, lifted, and naturally youthful-looking skin without incisions, needles, general anesthesia, or recovery downtime. HIFU (High-Intensity Focused Ultrasound) treatment harnesses precision micro-focused ultrasound energy to reach deep structural layers of the skin, triggering your body's own regenerative collagen and elastin response for long-lasting facial and neck contouring.
+              </p>
 
-              <div className="space-y-3 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.whatIsSection.paragraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
+              <h3 className="text-xl font-bold text-[#00583F]">
+                What Is HIFU Skin Tightening Treatment?
+              </h3>
+              <p className="text-xs leading-[1.8] text-black sm:text-sm">
+                HIFU stands for High-Intensity Focused Ultrasound, a clinically proven, non-invasive aesthetic treatment engineered to lift, tighten, and rejuvenate mild-to-moderately sagging skin. Unlike topical anti-aging creams that only hydrate the outer epidermis, or traditional laser resurfacing that targets surface pigmentation and texture, HIFU bypasses the skin's surface completely to deliver controlled thermal energy deep beneath the dermis.
+              </p>
+              <p className="text-xs leading-[1.8] text-black sm:text-sm">
+                Historically, achieving a true structural lift required a surgical facelift, where a plastic surgeon manually tightens the SMAS (Superficial Muscular Aponeurotic System)—the foundational fibrous network connecting facial muscles to the dermis. HIFU is the first non-surgical technology capable of targeting this exact 4.5mm SMAS layer with pinpoint precision, offering an effective non-surgical alternative for patients seeking natural lifting without surgical scars or weeks of recovery.
+              </p>
+
+              <h3 className="text-xl font-bold text-[#00583F]">
+                The Science Behind HIFU: How Ultrasound Lifting Works
+              </h3>
+              <p className="text-xs leading-[1.8] text-black sm:text-sm">
+                During a HIFU session, a specialized handheld transducer focuses harmless ultrasound waves onto microscopic focal points beneath the skin—much like a magnifying glass focuses sunlight onto a single point without warming the surrounding air. At each focal point, tissue temperature briefly reaches 65°C to 70°C, creating microscopic zones known as Thermal Coagulation Points (TCPs) while leaving the outer skin completely intact and cool.
+              </p>
 
               <ul className="space-y-2">
-                {data.whatIsSection.layers.map((layer) => (
-                  <li
-                    key={layer}
-                    className="flex items-center gap-2.5 rounded-lg border border-[#E8DCD0] bg-[#F8F5EF] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
-                  >
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
-                    <span>{layer}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <p className="pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.whatIsSection.closing}
-              </p>
-            </article>
-
-            {/* 3. How Does HIFU Work? */}
-            <article className="space-y-3.5 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.howItWorksSection.heading}
-              </h2>
-
-              <div className="space-y-3 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.howItWorksSection.paragraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
-
-              <p className="pt-1 text-xs font-semibold text-[#00583F] sm:text-sm">
-                {data.howItWorksSection.timelineIntro}
-              </p>
-
-              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {data.howItWorksSection.timelineBullets.map((item) => (
+                {[
+                  "Immediate Collagen Contraction: The controlled thermal energy causes existing, stretched collagen fibers to contract instantly, creating a subtle initial tightening sensation immediately after the procedure.",
+                  "Wound-Healing Cascade & Neocollagenesis: Over the days and weeks following treatment, the body recognizes these microscopic thermal zones and activates fibroblasts to synthesize fresh, strong Type I and Type III collagen alongside new elastin fibers.",
+                  "Multi-Depth Layer Customization: Practitioners swap calibrated ultrasound cartridges during a single session to treat superficial fine lines, mid-dermal elasticity, and deep foundational muscle-sheath support simultaneously.",
+                  "Zero Surface Disruption: Because ultrasound energy passes cleanly through the epidermis without ablating or puncturing skin cells, patients experience no peeling, open wounds, or increased sun sensitivity.",
+                ].map((item) => (
                   <li
                     key={item}
-                    className="flex items-center gap-2.5 rounded-lg border border-[#E8DCD0] bg-[#F8F5EF] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
+                    className="flex items-start gap-2.5  px-3.5 py-2 text-xs font-medium text-black sm:text-sm"
                   >
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
+                   
                     <span>{item}</span>
                   </li>
                 ))}
               </ul>
 
-              <div className="space-y-3 pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.howItWorksSection.closingParagraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
-            </article>
-
-            {/* 4. Why Choose HIFU Treatment in Noida at Dr. Ritesh Aesthetic? */}
-            <article className="space-y-3.5 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.whyChooseSection.heading}
-              </h2>
-
-              <div className="space-y-3 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.whyChooseSection.paragraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
-
-              <h3 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#00583F]">
-                {data.whyChooseSection.trustedHeading}
+              {/* Precision Cartridge Depths Table */}
+              <h3 className="text-xl font-bold text-[#00583F]">
+                Precision Ultrasound Cartridge Depths Explained
               </h3>
-
-              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {data.whyChooseSection.trustedBullets.map((bullet) => (
-                  <li
-                    key={bullet}
-                    className="flex items-center gap-2.5 rounded-lg border border-[#E8DCD0] bg-[#F8F5EF] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
-                  >
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#00583F]" />
-                    <span>{bullet}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <div className="space-y-3 pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.whyChooseSection.closingParagraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
-            </article>
-
-            {/* 5. Areas That Can Be Treated with HIFU */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.areasSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.areasSection.intro}
+              <p className="text-xs leading-[1.8] text-black sm:text-sm">
+                Every area of the face and neck varies in skin thickness and anatomical structure. A comprehensive HIFU protocol uses multiple depth transducers to tailor energy delivery to each zone safely.
               </p>
 
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <div className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF]/75 p-4">
-                  <h3 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#00583F]">
-                    {data.areasSection.faceNeckHeading}
-                  </h3>
-                  <ul className="mt-2.5 space-y-1.5 text-xs text-[#263C32]">
-                    {data.areasSection.faceNeckBullets.map((area) => (
-                      <li key={area} className="flex items-center gap-2">
-                        <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
-                        <span>{area}</span>
-                      </li>
+              <div className="overflow-x-auto rounded-sm border border-[#E8DCD0]">
+                <table className="w-full border-collapse text-left text-[14px] sm:text-[12]">
+                  <thead className="bg-[#00583F] text-white">
+                    <tr>
+                      <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Cartridge Depth</th>
+                      <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Targeted Anatomical Layer</th>
+                      <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Primary Aesthetic Action</th>
+                      <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Best Treatment Zones</th>
+                    </tr>
+                  </thead>
+                  <tbody className="text-black">
+                    {[
+                      ["1.5 mm", "Superficial Dermis", "Refines skin texture, tightens enlarged pores, and smooths fine etched lines.", "Forehead, crow's feet, under-eye area, upper lip lines."],
+                      ["2.0 mm", "Mid-Superficial Dermis (Narrow Tip)", "Delivers delicate, concentrated energy around curved orbital contours and sensitive skin.", "Periorbital wrinkles, brow arch, glabellar frown lines."],
+                      ["3.0 mm", "Deep Dermis & Subcutaneous Tissue", "Stimulates dense collagen remodeling, improves skin bounce, and firms lax cheeks.", "Mid-face cheeks, nasolabial folds, marionette lines, neck."],
+                      ["4.5 mm", "SMAS Layer (Muscle Aponeurosis)", "Contracts and lifts foundational facial support structures for deep anti-gravity lifting.", "Jawline, lower cheeks, jowls, submental area, neck bands."],
+                      ["6.0 mm – 13.0 mm", "Subcutaneous Adipose Layer (Body/Chin)", "Breaks down stubborn localized fat pockets while tightening overlying skin laxity.", "Double chin (submental fat), upper arms, abdomen, flanks."],
+                    ].map(([depth, layer, action, zones], i) => (
+                      <tr key={i} className="border-b border-[#E8DCD0] last:border-b-0 odd:bg-white even:bg-[#F8F5EF]/50">
+                        <td className="px-3 py-2.5 font-semibold text-[#00583F]">{depth}</td>
+                        <td className="px-3 py-2.5">{layer}</td>
+                        <td className="px-3 py-2.5">{action}</td>
+                        <td className="px-3 py-2.5">{zones}</td>
+                      </tr>
                     ))}
-                  </ul>
-                  <p className="mt-3 text-xs leading-relaxed text-[#263C32]/90">
-                    {data.areasSection.faceNeckNote}
-                  </p>
-                </div>
-
-                <div className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF]/75 p-4">
-                  <h3 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#00583F]">
-                    {data.areasSection.bodyHeading}
-                  </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-[#263C32]">
-                    {data.areasSection.bodyIntro}
-                  </p>
-                  <ul className="mt-2 space-y-1.5 text-xs text-[#263C32]">
-                    {data.areasSection.bodyBullets.map((area) => (
-                      <li key={area} className="flex items-center gap-2">
-                        <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#00583F]" />
-                        <span>{area}</span>
-                      </li>
-                    ))}
-                  </ul>
-                  <p className="mt-3 text-xs leading-relaxed text-[#263C32]/90">
-                    {data.areasSection.bodyNote}
-                  </p>
-                </div>
-              </div>
-            </article>
-
-            {/* 6. Benefits of HIFU Therapy for Face */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.benefitsSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.benefitsSection.intro}
-              </p>
-
-              <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
-                {data.benefitsSection.items.map((item) => (
-                  <div
-                    key={item.title}
-                    className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] p-4 transition hover:border-[#D6B65C]"
-                  >
-                    <span className="text-[11px] font-bold tracking-[0.16em] text-[#D6B65C]">
-                      {item.number}
-                    </span>
-                    <h3 className="mt-1 font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#00583F]">
-                      {item.title}
-                    </h3>
-                    <p className="mt-1 text-xs leading-relaxed text-[#263C32]/90">
-                      {item.description}
-                    </p>
-                  </div>
-                ))}
+                  </tbody>
+                </table>
               </div>
 
-              <p className="pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.benefitsSection.closing}
-              </p>
-            </article>
-
-            {/* 7. Who is the Ideal Candidate for HIFU Treatment? */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.candidateSection.heading}
-              </h2>
-
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <div className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] p-4">
-                  <p className="text-xs font-bold text-[#00583F] sm:text-sm">
-                    {data.candidateSection.idealLabel}
-                  </p>
-                  <ul className="mt-2.5 space-y-2 text-xs text-[#263C32]">
-                    {data.candidateSection.idealBullets.map((item) => (
-                      <li key={item} className="flex items-start gap-2">
-                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <div className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF]/70 p-4">
-                  <p className="text-xs font-bold text-[#00583F] sm:text-sm">
-                    {data.candidateSection.notIdealLabel}
-                  </p>
-                  <ul className="mt-2.5 space-y-2 text-xs text-[#263C32]">
-                    {data.candidateSection.notIdealBullets.map((item) => (
-                      <li key={item} className="flex items-start gap-2">
-                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#00583F]" />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.candidateSection.closing}
-              </p>
-            </article>
-
-            {/* 8. What to Expect During a HIFU Face Treatment Session */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.sessionStepsSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.sessionStepsSection.intro}
-              </p>
-
-              <div className="space-y-3">
-                {data.sessionStepsSection.steps.map((st) => (
-                  <div
-                    key={st.step}
-                    className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] p-4 transition hover:border-[#D6B65C]"
-                  >
-                    <h3 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#00583F]">
-                      {st.step}
-                    </h3>
-                    <p className="mt-1 text-xs leading-relaxed text-[#263C32]/90 sm:text-[13px]">
-                      {st.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
-
-              <div className="space-y-1.5 pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.sessionStepsSection.closingParagraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
-            </article>
-
-            {/* 9. Results Timeline and Recovery */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.timelineSection.heading}
-              </h2>
-
-              <div className="space-y-3">
-                {data.timelineSection.items.map((item) => (
-                  <div
-                    key={item.step}
-                    className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] p-4 transition hover:border-[#D6B65C]"
-                  >
-                    <h3 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#00583F]">
-                      {item.step}
-                    </h3>
-                    <p className="mt-1 text-xs leading-relaxed text-[#263C32]/90 sm:text-[13px]">
-                      {item.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            </article>
-
-            {/* 10. HIFU Treatment Cost in Noida */}
-            <article className="space-y-3.5 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.costSection.heading}
-              </h2>
-
-              <div className="space-y-3 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.costSection.paragraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
-
-              <h3 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#00583F]">
-                {data.costSection.factorsHeading}
+              {/* Comprehensive Treatment Areas */}
+              <h3 className="text-xl font-bold text-[#00583F]">
+                Comprehensive Treatment Areas &amp; Targeted Benefits
               </h3>
-
-              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {data.costSection.factorsBullets.map((factor) => (
-                  <li
-                    key={factor}
-                    className="flex items-center gap-2.5 rounded-lg border border-[#E8DCD0] bg-[#F8F5EF] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
-                  >
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
-                    <span>{factor}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <div className="space-y-3 pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.costSection.closingParagraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
-            </article>
-
-            {/* 11. Aftercare Tips for Better Results */}
-            <article className="space-y-3.5 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.aftercareSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.aftercareSection.intro}
-              </p>
-
-              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {data.aftercareSection.bullets.map((tip) => (
-                  <li
-                    key={tip}
-                    className="flex items-center gap-2.5 rounded-lg border border-[#E8DCD0] bg-[#F8F5EF] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
-                  >
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#00583F]" />
-                    <span>{tip}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <p className="pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.aftercareSection.closing}
-              </p>
-            </article>
-
-            {/* 12. Why HIFU Facial Treatments Are a Smart Preventive Choice */}
-            <article className="space-y-3.5 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.preventiveSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.preventiveSection.intro}
-              </p>
-
-              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {data.preventiveSection.bullets.map((item) => (
+              <ul className="space-y-2">
+                {[
+                  "Full Face & Mid-Face Lifting: As natural collagen declines after age 25, the malar fat pads in the cheeks begin to descend, deepening nasolabial folds (smile lines) and creating a tired appearance. Full-face HIFU lifts drooping cheek tissue upward, restores mid-face support, and softens heavy folds around the nose and mouth without adding artificial volume.",
+                  "Brow Lift & Upper Eyelid Opening: Targeted ultrasound pulses along the forehead and brow bone elevate heavy, hooded eyebrows by several millimeters. This subtle elevation opens up the eye area, reduces upper eyelid heaviness, and creates a refreshed, well-rested expression without the frozen look sometimes associated with excessive neuromodulator injections.",
+                  "Jawline Sculpting & Jowl Reduction: One of the most popular applications of HIFU is redefining a blurred jawline and lifting early jowls. By tightening the 4.5mm SMAS layer along the mandibular border, HIFU pulls lax lower-face tissue taut, restoring a crisp, youthful V-line contour.",
+                  "Double Chin (Submental) Contouring: For patients bothered by fullness or loose skin beneath the chin, specialized submental HIFU cartridges target both superficial laxity and stubborn fat cells under the chin. Over 8 to 12 weeks, the submental profile becomes tighter, sleeker, and better defined.",
+                  "Neck & Décolletage Rejuvenation: The skin on the neck and chest is thin and prone to horizontal creasing (\"tech neck\") and crepey texture. Gentle multi-depth HIFU firms loose neck skin, softens horizontal neck rings, and smooths sun-damaged chest creases safely.",
+                ].map((item) => (
                   <li
                     key={item}
-                    className="flex items-center gap-2.5 rounded-lg border border-[#E8DCD0] bg-[#F8F5EF] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
+                    className="flex items-start gap-2.5 rounded-sm border border-[#E8DCD0] bg-[#D6B65C] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
                   >
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
+                    <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
                     <span>{item}</span>
                   </li>
                 ))}
               </ul>
 
-              <p className="pt-1 text-xs font-medium leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.preventiveSection.closing}
+              {/* Key Benefits */}
+              <h3 className="text-xl font-bold text-[#00583F]">
+                Key Benefits of Choosing HIFU Treatment
+              </h3>
+              <ul className="space-y-2">
+                {[
+                  "100% Non-Invasive & Needle-Free: No scalpels, sutures, cannulas, foreign substances, or surgical incisions are involved.",
+                  "Zero Social Downtime: Walk out of the clinic and return immediately to work, meetings, social events, or travel.",
+                  "Natural, Progressive Enhancement: Results unfold organically over two to three months as your own collagen matures, ensuring friends notice you look refreshed rather than \"done.\"",
+                  "Long-Lasting Results: A single comprehensive session delivers visible tightening that lasts 12 to 18 months depending on age, skin quality, and lifestyle.",
+                  "Safe for All Skin Tones (Fitzpatrick I–VI): Unlike certain heat-based lasers that risk hyperpigmentation on darker skin tones, ultrasound energy is color-blind and completely safe for melanin-rich Indian and global skin types.",
+                  "Single-Session Convenience: Most patients achieve their desired lift with just one 45-to-60-minute session per year.",
+                ].map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-start gap-2.5 rounded-sm border border-[#E8DCD0] bg-[#D6B65C] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
+                  >
+                    <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#00583F]" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+
+              {/* Ideal Candidate */}
+              <h3 className="text-xl font-bold text-[#00583F]">
+                Who Is an Ideal Candidate for HIFU?
+              </h3>
+              <p className="text-xs font-bold text-[#00583F] sm:text-sm">Best-Suited Candidates</p>
+              <ul className="space-y-2">
+                {[
+                  "Men and women aged 30 to 65 noticing early-to-moderate skin laxity, lowered brows, softening jawline definition, or loose neck skin.",
+                  "Younger individuals in their late 20s or early 30s seeking preventative collagen banking to delay future sagging.",
+                  "Patients who have previously undergone a surgical facelift and want to maintain and prolong their surgical results non-invasively.",
+                  "Individuals seeking noticeable lifting who are unwilling or medically unable to undergo invasive surgery.",
+                ].map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-start gap-2.5 rounded-sm border border-[#E8DCD0] bg-[#D6B65C] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
+                  >
+                    <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+
+              <p className="text-xs font-bold text-[#00583F] sm:text-sm">
+                Contraindications (Who Should Avoid or Postpone HIFU)
               </p>
+              <ul className="space-y-2">
+                {[
+                  "Individuals with severe, heavy skin laxity or extensive excess neck skin, who will achieve far better outcomes with surgical lifting.",
+                  "Pregnant or breastfeeding women (as a standard medical precaution).",
+                  "Patients with open facial wounds, active cystic acne, cold sores (herpes simplex), or skin infections in the treatment zone.",
+                  "Individuals with cardiac pacemakers, defibrillators, or metallic implants directly beneath the targeted facial area (standard dental fillings and implants are generally safe when shielded properly).",
+                  "Patients with bleeding disorders or active autoimmune conditions affecting wound healing.",
+                ].map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-start gap-2.5 rounded-sm border border-[#E8DCD0] bg-[#D6B65C] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
+                  >
+                    <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#00583F]" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+
+              {/* Step-by-Step */}
+              <h3 className="text-xl font-bold text-[#00583F]">
+                Step-by-Step Walkthrough of a HIFU Session
+              </h3>
+              <ol className="list-decimal space-y-2 pl-5 text-xs leading-[1.8] text-black sm:text-sm">
+                <li>
+                  <strong>Comprehensive Facial Consultation &amp; Assessment:</strong> A qualified dermatologist or aesthetic physician evaluates your skin thickness, degree of laxity, facial fat distribution, and bone structure to design a customized vector map.
+                </li>
+                <li>
+                  <strong>Cleansing &amp; Baseline Photography:</strong> All makeup, sunscreen, and surface oils are gently cleansed. Standardized front and side-profile photographs are taken so you can accurately track your 90-day collagen transformation.
+                </li>
+                <li>
+                  <strong>Optional Topical Comfort Preparation:</strong> While HIFU is well tolerated, a topical numbing cream may be applied for 20 to 30 minutes beforehand for patients with heightened sensitivity along bony areas like the jawline.
+                </li>
+                <li>
+                  <strong>Grid Mapping &amp; Ultrasound Gel Application:</strong> Your provider draws precise treatment grids on the skin to ensure uniform pulse spacing and protect delicate nerve pathways, followed by a cool conductive ultrasound gel.
+                </li>
+                <li>
+                  <strong>Targeted Ultrasound Pulse Delivery:</strong> The practitioner glides the HIFU handpiece smoothly across each marked zone, delivering disciplined lines of ultrasound pulses at 4.5mm, 3.0mm, and 1.5mm depths. Patients typically feel brief, deep warmth or a mild tingling sensation as energy reaches the underlying tissue.
+                </li>
+                <li>
+                  <strong>Soothing Post-Treatment Finish:</strong> Once all planned lines are completed (typically 30 to 60 minutes), the gel is wiped away, a calming hydrating serum and broad-spectrum SPF 50 sunscreen are applied, and you are free to leave.
+                </li>
+              </ol>
+
+              {/* Results & Recovery Timeline Table */}
+              <h3 className="text-xl font-bold text-[#00583F]">
+                Results &amp; Recovery Timeline: What to Expect
+              </h3>
+              <div className="overflow-x-auto rounded-sm border border-[#E8DCD0]">
+                <table className="w-full border-collapse text-left text-[14px] sm:text-[14px]">
+                  <thead className="bg-[#00583F] text-white">
+                    <tr>
+                      <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Timeframe</th>
+                      <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">What Happens Inside Your Skin &amp; Visible Changes</th>
+                    </tr>
+                  </thead>
+                  <tbody className="text-black">
+                    {[
+                      ["Immediately Post-Session", "Skin may show mild pinkness or slight flush for 1–2 hours. A subtle initial firmness is often felt due to immediate heat-induced collagen fiber contraction."],
+                      ["Days 1 to 7", "Zero downtime; normal skincare and makeup resume right away. Mild tenderness along the jawline or cheekbones when pressed is normal and reflects deep tissue activation."],
+                      ["Weeks 4 to 6", "Fibroblasts actively produce fresh collagen and elastin. Skin feels noticeably firmer, smoother, and more elastic, with early softening of fine lines."],
+                      ["Weeks 8 to 12 (Peak Results)", "Full structural lifting becomes clearly visible—brows sit higher, cheeks look supported, the jawline appears sharper, and neck laxity is visibly tighter."],
+                      ["Months 12 to 18", "Newly formed collagen continues supporting the skin. Most patients schedule a single annual maintenance session to sustain peak lift indefinitely."],
+                    ].map(([timeframe, changes], i) => (
+                      <tr key={i} className="border-b border-[#E8DCD0] last:border-b-0 odd:bg-white even:bg-[#F8F5EF]/50">
+                        <td className="px-3 py-2.5 font-semibold text-[#00583F]">{timeframe}</td>
+                        <td className="px-3 py-2.5">{changes}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+
+              {/* Pre-Treatment & Post-Treatment Care */}
+              <h3 className="text-xl font-bold text-[#00583F]">
+                Pre-Treatment &amp; Post-Treatment Care Guidelines
+              </h3>
+              <h4 className="text-sm font-bold text-[#00583F]">Before Your Appointment</h4>
+              <ul className="space-y-2">
+                {[
+                  "Discontinue strong topical retinoids, exfoliating acids (glycolic or salicylic acid), and harsh scrubs on the face for 3 to 5 days prior to treatment to keep the skin barrier calm.",
+                  "Avoid unprotected sunburn or tanning beds for one week before your session.",
+                  "Stay well hydrated by drinking plenty of water during the 48 hours leading up to your appointment, as hydrated tissue responds optimally to ultrasound energy.",
+                  "Wait at least 2 weeks after recent Botox or dermal filler injections before undergoing HIFU over the same area.",
+                ].map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-start gap-2.5 px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
+                  >
+                   
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+
+              <h4 className="text-sm font-bold text-[#00583F]">Aftercare Instructions</h4>
+              <ul className="space-y-2">
+                {[
+                  "Protect with Daily Sunscreen: Apply a broad-spectrum SPF 50 PA+++ sunscreen every morning to protect newly forming collagen from UV breakdown.",
+                  "Prioritize Gentle Hydration: Use a nourishing moisturizer rich in hyaluronic acid, ceramides, or peptides to support skin recovery.",
+                  "Avoid Extreme Heat for 48 Hours: Skip hot saunas, steam rooms, hot tubs, and intense, overheating workouts for 24 to 48 hours after your session.",
+                  "Wash with Cool or Lukewarm Water: Avoid very hot showers directly on the face for the first two days.",
+                  "Support Collagen Internally: Maintain a balanced diet rich in Vitamin C, lean protein, zinc, and antioxidants to fuel optimal collagen synthesis.",
+                ].map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-start gap-2.5 px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
+                  >
+                    
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+
+            
             </article>
+
+          
+
+
+
+          
+
+          
+
+
+
           </div>
 
-          {/* Right Sticky Sidebar: Appointment Form + Sector 75 Noida Map */}
+          {/* Right Sticky Sidebar: Form + Contact */}
           <aside
             id="schedule-appointment"
             className="scroll-mt-24 space-y-6 lg:sticky lg:top-24 lg:col-span-5"
           >
-            <div className="rounded-2xl border border-[#D6B65C]/60 bg-[#F8F5EF] p-6 shadow-sm sm:p-7">
-              <h2 className="text-center font-[family-name:var(--font-cormorant),serif] text-2xl font-bold text-[#00583F] sm:text-[28px]">
+            <div className="rounded-sm border border-[#D6B65C]/60 bg-[#F8F5EF] p-6 shadow-sm sm:p-7">
+              <h2 className="text-center text-2xl font-bold text-[#00583F] sm:text-[28px]">
                 {data.appointmentSidebar.formTitle}
               </h2>
 
@@ -707,7 +543,6 @@ export default function HifuTreatmentPage() {
                     className="w-full rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
                   />
                 </div>
-
                 <div>
                   <input
                     type="email"
@@ -722,7 +557,6 @@ export default function HifuTreatmentPage() {
                     className="w-full rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
                   />
                 </div>
-
                 <div>
                   <input
                     type="tel"
@@ -741,7 +575,6 @@ export default function HifuTreatmentPage() {
                     className="w-full rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
                   />
                 </div>
-
                 <div>
                   <textarea
                     rows={4}
@@ -755,7 +588,6 @@ export default function HifuTreatmentPage() {
                     className="w-full resize-none rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
                   />
                 </div>
-
                 <button
                   type="submit"
                   className="w-full cursor-pointer rounded-lg border border-[#D6B65C] bg-[#00583F] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#D6B65C] hover:text-[#263C32] sm:text-sm"
@@ -771,62 +603,22 @@ export default function HifuTreatmentPage() {
               </form>
             </div>
 
-            <div className="overflow-hidden rounded-2xl border border-[#E8DCD0] bg-[#F8F5EF] shadow-xs">
-              <div className="p-5">
-                <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#00583F]">
-                  {data.appointmentSidebar.clinicLabel}
-                </p>
-                <h3 className="mt-1 font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#00583F]">
-                  {data.appointmentSidebar.clinicAddress}
-                </h3>
-                <p className="mt-1 text-xs text-[#263C32]/85">
-                  {data.appointmentSidebar.clinicHours}
-                </p>
-              </div>
-
-              <div className="h-60 w-full border-y border-[#E8DCD0] bg-white">
-                <iframe
-                  title={data.appointmentSidebar.mapTitle}
-                  src={data.appointmentSidebar.mapEmbedUrl}
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  className="h-full w-full border-0"
-                />
-              </div>
-
-              <div className="p-4 text-center">
-                <a
-                  href={data.appointmentSidebar.directionsUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#00583F] transition hover:text-[#D6B65C]"
-                >
-                  <span>Open in Google Maps</span>
-                  <span aria-hidden="true">&rarr;</span>
-                </a>
-              </div>
-            </div>
+          
           </aside>
         </div>
       </section>
 
-      {/* Frequently Asked Questions Section (/hifu/hifu2.webp) */}
       <section
         aria-labelledby="hifu-faq-heading"
-        className="w-full border-t border-[#E8DCD0] bg-[#F8F5EF] py-12 sm:py-16"
+        className="w-full border-t border-[#E8DCD0] bg-[#D6B65C] py-12 sm:py-16"
       >
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-6 sm:px-8 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-7">
-            <div className="flex items-center gap-2.5">
-              <span className="inline-block h-[2px] w-8 bg-[#D6B65C]" />
-              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#00583F]">
-                Patient Guidance
-              </p>
-            </div>
+           
 
             <h2
               id="hifu-faq-heading"
-              className="mt-2 font-[family-name:var(--font-cormorant),serif] text-3xl font-bold text-[#00583F] sm:text-4xl"
+              className=" text-3xl font-bold text-[#00583F] sm:text-4xl"
             >
               {data.faqSection.heading}
             </h2>
@@ -838,7 +630,7 @@ export default function HifuTreatmentPage() {
                 return (
                   <div
                     key={faq.question}
-                    className={`rounded-xl border transition-colors ${
+                    className={`rounded-sm  border transition-colors ${
                       isOpen
                         ? "border-[#D6B65C] bg-white shadow-2xs"
                         : "border-[#E8DCD0] bg-white/80 hover:border-[#D6B65C]/70"
@@ -875,8 +667,8 @@ export default function HifuTreatmentPage() {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="overflow-hidden rounded-3xl border border-[#E8DCD0] bg-white p-2.5 shadow-sm">
-              <div className="aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#F8F5EF]">
+            <div className="overflow-hidden  border border-[#E8DCD0] bg-white p-2.5 shadow-sm">
+              <div className="aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#F8F5EF]">
                 <img
                   src={data.faqSection.image}
                   alt={data.faqSection.imageAlt}
@@ -889,10 +681,12 @@ export default function HifuTreatmentPage() {
       </section>
 
       {/* Book a Consultation CTA Section (/hifu/hifu3.webp) */}
-      <section className="w-full border-t border-[#E8DCD0] bg-white py-12 sm:py-16">
+          {/* Book a Consultation CTA Section */}
+      <section className="w-full bg-[#D6B65C] py-12 sm:py-16">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-6 sm:px-8 lg:grid-cols-12 lg:gap-12">
+          {/* Left Image */}
           <div className="lg:col-span-6">
-            <div className="overflow-hidden rounded-2xl border border-[#E8DCD0] bg-[#F8F5EF] shadow-xs">
+            <div className="overflow-hidden  shadow-xs">
               <div className="aspect-[16/10] w-full overflow-hidden">
                 <img
                   src={data.consultationCtaSection.image}
@@ -903,31 +697,52 @@ export default function HifuTreatmentPage() {
             </div>
           </div>
 
+          {/* Right Copy + La Medix Contact */}
           <div className="space-y-4 lg:col-span-6">
-            <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl lg:text-[36px]">
-              {data.consultationCtaSection.heading}
+            <h2 className="text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl lg:text-[36px]">
+              Book a Consultation for HIFU Treatment
             </h2>
 
             <div className="space-y-3 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-              {data.consultationCtaSection.paragraphs.map((para, idx) => (
-                <p key={idx}>{para}</p>
-              ))}
+              <p>
+                If you’re noticing early signs of aging and want a non-surgical
+                alternative that delivers gradual, natural tightening, HIFU may
+                be the right choice.
+              </p>
+              <p>
+                At La Medix Clinic, every treatment starts with a personalized
+                consultation. You’ll get honest guidance, realistic
+                expectations, and a treatment plan tailored to your skin.
+              </p>
+              <p>
+                If you’ve been looking for high-quality HIFU treatment in
+                Paschim Vihar, Delhi, this is your next step.
+              </p>
+              <p>
+                Schedule your appointment today and explore how HIFU treatment
+                at La Medix Clinic can help you achieve firmer, more defined
+                skin — safely and effectively.
+              </p>
             </div>
+
+           
 
             <div className="pt-2">
               <a
-                href={data.consultationCtaSection.ctaHref}
+                href="#schedule-appointment"
                 className="inline-flex items-center gap-2.5 rounded-md border border-[#D6B65C] bg-[#00583F] px-6 py-3 text-xs font-bold tracking-wider text-white transition hover:bg-[#D6B65C] hover:text-[#263C32] sm:text-sm"
               >
-                <span>{data.consultationCtaSection.ctaText}</span>
+                <span>MAKE AN APPOINTMENT</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
           </div>
         </div>
       </section>
+      <GetInTouchSection />
+      <Footer/>
 
-      <Footer />
+      
     </main>
   );
 }

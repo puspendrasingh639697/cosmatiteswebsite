@@ -1,15 +1,15 @@
 {
-  "hero": {
-    "eyebrow": "Non-Surgical Lifting & Tightening • Sector 75, Noida",
+    "hero": {
+    "eyebrow": "Non-Surgical Lifting & Tightening • La Medix Clinic",
     "titlePrefix": "HIFU Treatment in Noida at",
-    "titleHighlight": "Dr. Ritesh Aesthetic",
-    "subtitle": "Clinically guided High Intensity Focused Ultrasound (HIFU) skin tightening and lifting in Sector 75, Noida for natural, gradual results without cuts or downtime.",
+    "titleHighlight": "La Medix Clinic",
+    "subtitle": "Clinically guided High Intensity Focused Ultrasound (HIFU) skin tightening and lifting at La Medix Clinic, Meera Bagh, Paschim Vihar, Delhi-87 for natural, gradual results without cuts or downtime.",
     "primaryCtaText": "Book Appointment",
     "primaryCtaHref": "#schedule-appointment",
     "secondaryCtaText": "Explore Details",
     "secondaryCtaHref": "#hifu-overview",
-    "image": "/hifu/hifu1.jpg",
-    "imageAlt": "HIFU treatment in Noida at Dr. Ritesh Aesthetic"
+    "image": "/image/hifetreatment.png",
+    "imageAlt": "HIFU treatment at La Medix Clinic, Paschim Vihar, Delhi"
   },
   "introSection": {
     "heading": "Best Skin Whitening Treatment in Noida",

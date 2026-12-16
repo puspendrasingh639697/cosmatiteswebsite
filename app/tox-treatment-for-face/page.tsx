@@ -2,6 +2,8 @@
 
 import React, { useState, type ChangeEvent, type FormEvent } from "react";
 import toxData from "@/app/data/tox-treatment-for-face.json";
+import GetInTouchSection from "../about/GetInTouchSection";
+import Footer from "../components/Footer";
 
 interface TreatedAreaItem {
   title: string;
@@ -134,66 +136,6 @@ interface ToxPageData {
 
 const data = toxData as ToxPageData;
 
-function Footer() {
-  return (
-    <footer className="w-full border-t border-[#E8DCD0] bg-[#00583F] text-white">
-      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-6 py-10 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:py-12">
-        <div>
-          <h3 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold text-[#D6B65C]">
-            {data.footerSection.brandName}
-          </h3>
-          <p className="mt-2.5 text-xs leading-relaxed text-white/85">
-            {data.footerSection.brandTagline}
-          </p>
-        </div>
-
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.addressTitle}
-          </h4>
-          <address className="mt-2.5 not-italic text-xs leading-relaxed text-white/85">
-            {data.footerSection.addressLines.map((line, idx) => (
-              <span key={idx} className="block">
-                {line}
-              </span>
-            ))}
-          </address>
-        </div>
-
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.phoneTitle}
-          </h4>
-          <a
-            href={data.footerSection.phoneHref}
-            className="mt-2.5 inline-block text-xs font-semibold text-white transition hover:text-[#D6B65C]"
-          >
-            {data.footerSection.phoneDisplay}
-          </a>
-          <p className="mt-1.5 text-[11px] text-white/75">
-            {data.footerSection.hoursNote}
-          </p>
-        </div>
-
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.emailTitle}
-          </h4>
-          <a
-            href={data.footerSection.emailHref}
-            className="mt-2.5 inline-block text-xs font-semibold text-white transition hover:text-[#D6B65C]"
-          >
-            {data.footerSection.emailDisplay}
-          </a>
-        </div>
-      </div>
-
-      <div className="border-t border-white/15 px-6 py-4 text-center text-[11px] text-white/75">
-        {data.footerSection.copyrightText}
-      </div>
-    </footer>
-  );
-}
 
 export default function ToxTreatmentForFacePage() {
   const [name, setName] = useState("");
@@ -216,9 +158,9 @@ export default function ToxTreatmentForFacePage() {
   };
 
   return (
-    <main className="w-full bg-[#F8F5EF] text-[#263C32] font-[family-name:var(--font-jakarta),sans-serif]">
+    <main className="w-full bg-[#F8F5EF] text-[#263C32] sans-serif]">
       {/* Full-Bleed Overlay Banner (/gallery/toxtreatment.jpg) */}
-      <section className="relative flex min-h-[380px] w-full items-center overflow-hidden border-b border-[#E8DCD0] bg-[#263C32] sm:min-h-[430px] lg:min-h-[470px]">
+      <section className="relative flex min-h-[380px] w-full items-center overflow-hidden border-b border-[#E8DCD0] bg-[#263C32] sm:min-h-[430px] lg:min-h-[550px]">
         <img
           src={data.hero.image}
           alt={data.hero.imageAlt}
@@ -239,7 +181,7 @@ export default function ToxTreatmentForFacePage() {
               </p>
             </div>
 
-            <h1 className="mt-2.5 font-[family-name:var(--font-cormorant),serif] text-3xl font-bold leading-[1.15] tracking-tight text-white sm:text-4xl lg:text-[44px]">
+            <h1 className="mt-2.5  text-3xl font-bold leading-[1.15] tracking-tight text-white sm:text-4xl lg:text-[44px]">
               {data.hero.titlePrefix}{" "}
               <span className="text-[#D6B65C]">{data.hero.titleHighlight}</span>
             </h1>
@@ -266,392 +208,200 @@ export default function ToxTreatmentForFacePage() {
           </div>
         </div>
       </section>
+      {/* Tox Treatment Complete Guide Section */}
+      <section className="w-full bg-white py-10 sm:py-14">
+        <div className="mx-auto max-w-7xl px-6 text-black sm:px-8">
+          {/* What Is Facial Tox Treatment */}
+          <h2 className="text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            What Is Facial Tox Treatment?
+          </h2>
+          <p className="mt-4 text-sm leading-[1.8] text-black">
+            Facial Tox treatment refers to targeted micro-injections of purified
+            Botulinum Toxin Type A—a medical neuromodulator protein—into
+            specific facial muscles. Every time you squint, frown, raise your
+            eyebrows, or clench your jaw, underlying muscles contract and fold
+            the overlying skin. Over time, these repeated dynamic movements etch
+            permanent creases known as static wrinkles.
+          </p>
+          <p className="mt-3 text-sm leading-[1.8] text-black">
+            By temporarily blocking localized nerve signals (acetylcholine
+            release) to hyperactive muscles, Tox allows targeted muscles to rest
+            and the overlying skin to smooth out naturally. Modern dosing
+            techniques—often called Baby Tox or Micro-Tox—focus on customized
+            precision rather than high-dose freezing, leaving your face
+            expressive, balanced, and rejuvenated.
+          </p>
 
-      {/* Main Content + Appointment Form & Map Sidebar */}
-      <section
-        id="tox-overview"
-        className="w-full scroll-mt-24 bg-white py-10 sm:py-14"
-      >
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-start gap-8 px-6 sm:px-8 lg:grid-cols-12 lg:gap-10">
-          {/* Left Comprehensive Content Column */}
-          <div className="space-y-10 lg:col-span-7">
-            {/* 1. Intro Heading & Copy */}
-            <article className="space-y-3.5">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl lg:text-[34px]">
-                {data.introSection.heading}
-              </h2>
-
-              <div className="space-y-3.5 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.introSection.paragraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
+          {/* Popular Facial Treatment Areas Table */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Popular Facial Treatment Areas &amp; Aesthetic Benefits
+          </h2>
+          <div className="mt-4 overflow-x-auto rounded-xl border border-[#E8DCD0]">
+            <table className="w-full border-collapse text-left text-xs sm:text-sm">
+              <thead className="bg-[#F8F5EF] text-[#00583F]">
+                <tr>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Treatment Zone</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Targeted Muscle &amp; Concern</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Aesthetic Result &amp; Benefit</th>
+                </tr>
+              </thead>
+              <tbody className="text-black">
+                {[
+                  ["Forehead Lines (Frontalis)", "Horizontal creases formed when raising the eyebrows.", "Creates a smoother, brighter forehead while maintaining natural brow movement."],
+                  ["Glabellar Frown Lines (\"11\" Lines)", "Vertical creases between the eyebrows caused by furrowing or concentrating.", "Softens an angry, stressed, or tired expression for a calmer, approachable look."],
+                  ["Crow's Feet (Lateral Canthal Lines)", "Radiating lines around the outer corners of the eyes when smiling or squinting.", "Smooths eye crinkles while keeping your smile warm and genuine."],
+                  ["Subtle Brow Lift (Chemical Brow Elevation)", "Downward-pulling muscles around the outer brow tail.", "Gently elevates the brow arch by 1–3 mm to open up heavy upper eyelids."],
+                  ["Bunny Lines & Gummy Smile", "Scrunch lines on the nose bridge or excessive upper gum show when smiling.", "Refines nose bridge texture and lowers the upper lip slightly for a balanced smile."],
+                ].map(([zone, concern, result], i) => (
+                  <tr key={i} className="border-b border-[#E8DCD0] last:border-b-0 odd:bg-white even:bg-[#F8F5EF]/50">
+                    <td className="px-3 py-2.5 font-semibold text-[#00583F]">{zone}</td>
+                    <td className="px-3 py-2.5">{concern}</td>
+                    <td className="px-3 py-2.5">{result}</td>
+                  </tr>
                 ))}
-              </div>
-            </article>
-
-            {/* 2. What is Tox Treatment? */}
-            <article className="space-y-3.5 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.whatIsSection.heading}
-              </h2>
-
-              <div className="space-y-3 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.whatIsSection.paragraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
-            </article>
-
-            {/* 3. Benefits of Tox Treatment */}
-            <article className="space-y-3.5 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.benefitsSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.benefitsSection.intro}
-              </p>
-
-              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {data.benefitsSection.bullets.map((bullet) => (
-                  <li
-                    key={bullet}
-                    className="flex items-center gap-2.5 rounded-lg border border-[#E8DCD0] bg-[#F8F5EF] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
-                  >
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
-                    <span>{bullet}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <p className="pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.benefitsSection.closing}
-              </p>
-            </article>
-
-            {/* 4. Areas We Treat */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.areasSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.areasSection.intro}
-              </p>
-
-              <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
-                {data.areasSection.areas.map((area) => (
-                  <div
-                    key={area.title}
-                    className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] p-4 transition hover:border-[#D6B65C]"
-                  >
-                    <h3 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#00583F]">
-                      {area.title}
-                    </h3>
-                    <p className="mt-1.5 text-xs leading-relaxed text-[#263C32]/90">
-                      {area.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
-
-              <p className="pt-1 text-xs font-medium leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.areasSection.closing}
-              </p>
-            </article>
-
-            {/* 5. Tox Treatment Before and After: What to Expect */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.resultsSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.resultsSection.intro}
-              </p>
-
-              <div className="space-y-2.5">
-                {data.resultsSection.timeline.map((item) => (
-                  <div
-                    key={item.window}
-                    className="flex flex-col gap-1 rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4"
-                  >
-                    <span className="shrink-0 text-xs font-bold text-[#00583F] sm:text-sm">
-                      {item.window}
-                    </span>
-                    <span className="text-xs font-medium text-[#263C32] sm:text-right sm:text-sm">
-                      {item.detail}
-                    </span>
-                  </div>
-                ))}
-              </div>
-
-              <div className="space-y-3 pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.resultsSection.closingParagraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
-            </article>
-
-            {/* 6. Tox Treatment Cost and Pricing */}
-            <article className="space-y-3.5 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.costSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.costSection.intro}
-              </p>
-
-              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {data.costSection.factorsBullets.map((factor) => (
-                  <li
-                    key={factor}
-                    className="flex items-center gap-2.5 rounded-lg border border-[#E8DCD0] bg-[#F8F5EF] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
-                  >
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
-                    <span>{factor}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <div className="space-y-3 pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.costSection.closingParagraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
-            </article>
-
-            {/* 7. Why Choose Dr. Ritesh Aesthetics? */}
-            <article className="space-y-3.5 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.whyChooseSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.whyChooseSection.intro}
-              </p>
-
-              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {data.whyChooseSection.bullets.map((bullet) => (
-                  <li
-                    key={bullet}
-                    className="flex items-center gap-2.5 rounded-lg border border-[#E8DCD0] bg-[#F8F5EF] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
-                  >
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#00583F]" />
-                    <span>{bullet}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <div className="space-y-3 pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.whyChooseSection.closingParagraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
-            </article>
-
-            {/* 8. Our Tox Treatment Process */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.processSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.processSection.intro}
-              </p>
-
-              <div className="space-y-3">
-                {data.processSection.steps.map((st) => (
-                  <div
-                    key={st.step}
-                    className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] p-4 transition hover:border-[#D6B65C]"
-                  >
-                    <h3 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#00583F]">
-                      {st.step}
-                    </h3>
-                    <p className="mt-1 text-xs leading-relaxed text-[#263C32]/90 sm:text-[13px]">
-                      {st.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
-
-              <p className="rounded-xl border border-[#D6B65C]/40 bg-[#F8F5EF]/70 p-4 text-xs font-semibold text-[#00583F] sm:text-sm">
-                {data.processSection.closing}
-              </p>
-            </article>
-
-            {/* 9. Who is an Ideal Candidate? */}
-            <article className="space-y-3.5 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.candidateSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.candidateSection.intro}
-              </p>
-
-              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {data.candidateSection.bullets.map((bullet) => (
-                  <li
-                    key={bullet}
-                    className="flex items-center gap-2.5 rounded-lg border border-[#E8DCD0] bg-[#F8F5EF] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
-                  >
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
-                    <span>{bullet}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <div className="space-y-3 pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.candidateSection.closingParagraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
-            </article>
+              </tbody>
+            </table>
           </div>
 
-          {/* Right Sticky Sidebar: Appointment Form + Sector 75 Noida Map */}
-          <aside
-            id="schedule-appointment"
-            className="scroll-mt-24 space-y-6 lg:sticky lg:top-24 lg:col-span-5"
-          >
-            <div className="rounded-2xl border border-[#D6B65C]/60 bg-[#F8F5EF] p-6 shadow-sm sm:p-7">
-              <h2 className="text-center font-[family-name:var(--font-cormorant),serif] text-2xl font-bold text-[#00583F] sm:text-[28px]">
-                {data.appointmentSidebar.formTitle}
-              </h2>
+          {/* Second Table — Lower Face / Neck */}
+          <div className="mt-6 overflow-x-auto rounded-xl border border-[#E8DCD0]">
+            <table className="w-full border-collapse text-left text-xs sm:text-sm">
+              <thead className="bg-[#F8F5EF] text-[#00583F]">
+                <tr>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Treatment Zone</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Targeted Muscle &amp; Concern</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Aesthetic Result &amp; Benefit</th>
+                </tr>
+              </thead>
+              <tbody className="text-black">
+                {[
+                  ["Masseter Reduction (Jawline Slimming & TMJ)", "Enlarged jaw clenching muscles causing a square lower face or teeth grinding.", "Slims a wide jawline into a softer V-contour and relieves jaw tension headaches."],
+                  ["Chin Dimpling & Lip Flip", "Overactive mentalis muscle (\"pebble chin\") or inward-rolling upper lip.", "Smooths uneven chin texture and subtly rolls the upper lip outward for gentle fullness."],
+                  ["Nefertiti Neck Lift (Platysmal Bands)", "Vertical neck cords and downward pull along the jawline.", "Relaxes neck bands and sharpens the jawline-to-neck contour."],
+                ].map(([zone, concern, result], i) => (
+                  <tr key={i} className="border-b border-[#E8DCD0] last:border-b-0 odd:bg-white even:bg-[#F8F5EF]/50">
+                    <td className="px-3 py-2.5 font-semibold text-[#00583F]">{zone}</td>
+                    <td className="px-3 py-2.5">{concern}</td>
+                    <td className="px-3 py-2.5">{result}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
 
-              <form onSubmit={handleSubmit} className="mt-5 space-y-4">
-                <div>
-                  <input
-                    type="text"
-                    required
-                    aria-label={data.appointmentSidebar.namePlaceholder}
-                    placeholder={data.appointmentSidebar.namePlaceholder}
-                    value={name}
-                    onChange={(e: ChangeEvent<HTMLInputElement>) => {
-                      setName(e.target.value);
-                      setSubmitted(false);
-                    }}
-                    className="w-full rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
-                  />
-                </div>
+          {/* FDA-Approved Brands */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            FDA-Approved Neuromodulator Brands Overview
+          </h2>
+          <p className="mt-4 text-sm leading-[1.8] text-black">
+            Several medical-grade Botulinum Toxin Type A formulations are used
+            in aesthetic dermatology. All share the same core mechanism while
+            offering subtle differences in onset speed and diffusion
+            characteristics:
+          </p>
+          <ul className="mt-3 space-y-2 text-sm leading-[1.8] text-black">
+            <li><strong>OnabotulinumtoxinA (Botox):</strong> The most extensively studied global standard, known for predictable, localized precision across upper-face lines and masseters.</li>
+            <li><strong>AbobotulinumtoxinA (Dysport):</strong> Features slightly broader diffusion and rapid onset (often visible within 2–3 days), making it ideal for broader forehead areas.</li>
+            <li><strong>IncobotulinumtoxinA (Xeomin):</strong> A purified &ldquo;naked&rdquo; neuromodulator free of complexing proteins, reducing the likelihood of antibody resistance over long-term use.</li>
+            <li><strong>PrabotulinumtoxinA (Jeuveau) &amp; DaxibotulinumtoxinA (Daxxify):</strong> Newer aesthetic neuromodulators formulated specifically for glabellar and facial lines, with peptide-stabilized options offering extended duration.</li>
+          </ul>
 
-                <div>
-                  <input
-                    type="email"
-                    required
-                    aria-label={data.appointmentSidebar.emailPlaceholder}
-                    placeholder={data.appointmentSidebar.emailPlaceholder}
-                    value={email}
-                    onChange={(e: ChangeEvent<HTMLInputElement>) => {
-                      setEmail(e.target.value);
-                      setSubmitted(false);
-                    }}
-                    className="w-full rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
-                  />
-                </div>
+          {/* Tox vs Fillers Table */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Tox Treatment vs. Dermal Fillers: Understanding the Difference
+          </h2>
+          <div className="mt-4 overflow-x-auto rounded-xl border border-[#E8DCD0]">
+            <table className="w-full border-collapse text-left text-xs sm:text-sm">
+              <thead className="bg-[#F8F5EF] text-[#00583F]">
+                <tr>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Comparison Factor</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Facial Tox (Neuromodulators)</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Dermal Fillers (Hyaluronic Acid)</th>
+                </tr>
+              </thead>
+              <tbody className="text-black">
+                {[
+                  ["Mechanism of Action", "Relaxes hyperactive muscles that cause dynamic expression wrinkles.", "Adds physical volume and structural lift beneath static folds and hollows."],
+                  ["Best Treatment Areas", "Forehead lines, frown lines, crow's feet, bunny lines, masseters, neck bands.", "Cheeks, lips, nasolabial folds, tear troughs, chin projection, jawline."],
+                  ["Onset of Results", "Gradual over 3 to 7 days; full peak effect at 14 days.", "Immediate visible volume; settles fully over 2 weeks."],
+                  ["Duration", "Typically 3 to 4 months (4 to 6 months for masseters).", "Typically 9 to 18+ months depending on product density."],
+                ].map(([factor, tox, filler], i) => (
+                  <tr key={i} className="border-b border-[#E8DCD0] last:border-b-0 odd:bg-white even:bg-[#F8F5EF]/50">
+                    <td className="px-3 py-2.5 font-semibold text-[#00583F]">{factor}</td>
+                    <td className="px-3 py-2.5">{tox}</td>
+                    <td className="px-3 py-2.5">{filler}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
 
-                <div>
-                  <input
-                    type="tel"
-                    required
-                    maxLength={10}
-                    aria-label={data.appointmentSidebar.phonePlaceholder}
-                    placeholder={data.appointmentSidebar.phonePlaceholder}
-                    value={mobile}
-                    onChange={(e: ChangeEvent<HTMLInputElement>) => {
-                      const digitsOnly = e.target.value
-                        .replace(/\D/g, "")
-                        .slice(0, 10);
-                      setMobile(digitsOnly);
-                      setSubmitted(false);
-                    }}
-                    className="w-full rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
-                  />
-                </div>
+          <p className="mt-4 rounded-xl border border-[#D6B65C]/40 bg-[#F8F5EF]/70 p-4 text-xs font-medium leading-[1.75] text-black sm:text-sm">
+            <strong>Preventative &ldquo;Baby Tox&rdquo; Advantage:</strong> Starting conservative micro-doses in your late 20s or early 30s prevents repetitive muscle folding from etching deep, permanent creases into resting skin—requiring fewer units over time.
+          </p>
 
-                <div>
-                  <textarea
-                    rows={4}
-                    aria-label={data.appointmentSidebar.messagePlaceholder}
-                    placeholder={data.appointmentSidebar.messagePlaceholder}
-                    value={message}
-                    onChange={(e: ChangeEvent<HTMLTextAreaElement>) => {
-                      setMessage(e.target.value);
-                      setSubmitted(false);
-                    }}
-                    className="w-full resize-none rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
-                  />
-                </div>
+          {/* Step-by-Step */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Step-by-Step Procedure &amp; Results Timeline
+          </h2>
+          <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm leading-[1.8] text-black">
+            <li><strong>Dynamic Facial Assessment:</strong> Your practitioner asks you to frown, smile, squint, and raise your brows to map muscle strength, facial symmetry, and optimal injection points.</li>
+            <li><strong>Skin Cleansing &amp; Comfort Prep:</strong> Makeup is removed, skin is sanitized with medical antiseptic, and optional ice or numbing cream is applied.</li>
+            <li><strong>Micro-Needle Precision Injections:</strong> Using an ultra-fine insulin-grade needle, tiny measured units are placed into targeted muscles over just 10 to 15 minutes.</li>
+            <li><strong>Zero-Downtime Departure:</strong> Tiny mosquito-bite-like bumps settle within 15 to 30 minutes, allowing you to return immediately to work or daily errands.</li>
+            <li><strong>14-Day Peak Transformation:</strong> Initial muscle softening begins around Day 3 to 5, reaching full smooth results at Day 14, when a quick review ensures ideal symmetry.</li>
+          </ol>
 
-                <button
-                  type="submit"
-                  className="w-full cursor-pointer rounded-lg border border-[#D6B65C] bg-[#00583F] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#D6B65C] hover:text-[#263C32] sm:text-sm"
-                >
-                  {data.appointmentSidebar.submitLabel}
-                </button>
+          {/* Pre & Post Care */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Pre-Treatment &amp; Post-Treatment Care Guidelines
+          </h2>
 
-                {submitted && (
-                  <p className="rounded-lg border border-[#00583F]/25 bg-white px-3.5 py-2.5 text-center text-xs font-semibold text-[#00583F]">
-                    {data.appointmentSidebar.successMessage}
-                  </p>
-                )}
-              </form>
-            </div>
+          <h3 className="mt-4 text-xl font-bold text-[#00583F]">Before Your Appointment</h3>
+          <ul className="mt-3 space-y-2 text-sm leading-[1.8] text-black">
+            <li>Avoid alcohol, aspirin, ibuprofen, naproxen, fish oil, and Vitamin E supplements for 3 to 5 days beforehand (unless medically prescribed) to minimize pinpoint bruising.</li>
+            <li>Arrive with clean skin free of heavy makeup, and postpone treatment if you have active skin infections or cold sores in the target area.</li>
+          </ul>
 
-            <div className="overflow-hidden rounded-2xl border border-[#E8DCD0] bg-[#F8F5EF] shadow-xs">
-              <div className="p-5">
-                <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#00583F]">
-                  {data.appointmentSidebar.clinicLabel}
-                </p>
-                <h3 className="mt-1 font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#00583F]">
-                  {data.appointmentSidebar.clinicAddress}
-                </h3>
-                <p className="mt-1 text-xs text-[#263C32]/85">
-                  {data.appointmentSidebar.clinicHours}
-                </p>
-              </div>
+          <h3 className="mt-6 text-xl font-bold text-[#00583F]">Aftercare Rules (First 4 to 24 Hours)</h3>
+          <ul className="mt-3 space-y-2 text-sm leading-[1.8] text-black">
+            <li><strong>Stay Upright for 4 Hours:</strong> Avoid lying flat, bending over excessively, or resting your forehead on massage tables for at least 4 hours post-injection.</li>
+            <li><strong>Do Not Rub or Massage:</strong> Avoid touching, pressing, or applying facial devices over treated areas for 24 hours so the product stays strictly in the intended muscle.</li>
+            <li><strong>Skip Heavy Exercise &amp; Heat for 24 Hours:</strong> Postpone intense gym workouts, hot yoga, saunas, and steam rooms until the next day.</li>
+            <li><strong>Gentle Facial Expressions:</strong> Normal facial expressions are completely fine; avoid tight hats or headbands across the forehead for the first few hours.</li>
+          </ul>
 
-              <div className="h-60 w-full border-y border-[#E8DCD0] bg-white">
-                <iframe
-                  title={data.appointmentSidebar.mapTitle}
-                  src={data.appointmentSidebar.mapEmbedUrl}
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  className="h-full w-full border-0"
-                />
-              </div>
+          {/* Safety & FAQ */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Safety, Side Effects &amp; Frequently Asked Questions
+          </h2>
+          <div className="mt-4 space-y-4 text-sm leading-[1.8] text-black">
+            <p>
+              <strong>Are there any side effects?</strong><br />
+              When administered by a certified dermatologist or aesthetic physician, facial Tox has a long-established safety record. Temporary minor side effects include pinpoint redness, mild swelling, tiny bruises, or a brief tension headache during the first 24–48 hours. Rare complications such as temporary eyelid or brow heaviness occur primarily from improper placement and resolve naturally as the product wears off.
+            </p>
+            <p>
+              <strong>Will my face look frozen or expressionless?</strong><br />
+              No. A frozen appearance only happens when excessive doses are injected indiscriminately. Customized anatomical dosing softens harsh creases while preserving natural eyebrow movement, smiling warmth, and authentic expressions.
+            </p>
+            <p>
+              <strong>Who should avoid Tox treatment?</strong><br />
+              Tox treatment is not recommended for individuals who are pregnant or breastfeeding, have known allergies to botulinum toxin ingredients, have active skin infections at the injection site, or suffer from neuromuscular disorders such as myasthenia gravis or Lambert-Eaton syndrome.
+            </p>
+          </div>
 
-              <div className="p-4 text-center">
-                <a
-                  href={data.appointmentSidebar.directionsUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#00583F] transition hover:text-[#D6B65C]"
-                >
-                  <span>Open in Google Maps</span>
-                  <span aria-hidden="true">&rarr;</span>
-                </a>
-              </div>
-            </div>
-          </aside>
+         
         </div>
       </section>
 
       {/* Frequently Asked Questions Section (/gallery/botox.webp) */}
       <section
         aria-labelledby="tox-faq-heading"
-        className="w-full border-t border-[#E8DCD0] bg-[#F8F5EF] py-12 sm:py-16"
+        className="w-full bg-[#D6B65C] py-12 sm:py-16"
       >
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-6 sm:px-8 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-7">
-            <div className="flex items-center gap-2.5">
-              <span className="inline-block h-[2px] w-8 bg-[#D6B65C]" />
-              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#00583F]">
-                Patient Guidance
-              </p>
-            </div>
+           
 
             <h2
               id="tox-faq-heading"
@@ -667,7 +417,7 @@ export default function ToxTreatmentForFacePage() {
                 return (
                   <div
                     key={faq.question}
-                    className={`rounded-xl border transition-colors ${
+                    className={`rounded-sm border transition-colors ${
                       isOpen
                         ? "border-[#D6B65C] bg-white shadow-2xs"
                         : "border-[#E8DCD0] bg-white/80 hover:border-[#D6B65C]/70"
@@ -704,8 +454,8 @@ export default function ToxTreatmentForFacePage() {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="overflow-hidden rounded-3xl border border-[#E8DCD0] bg-white p-2.5 shadow-sm">
-              <div className="aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#F8F5EF]">
+            <div className="overflow-hidden  p-2.5 shadow-sm">
+              <div className="aspect-[4/3] w-full overflow-hidden ">
                 <img
                   src={data.faqSection.image}
                   alt={data.faqSection.imageAlt}
@@ -717,11 +467,48 @@ export default function ToxTreatmentForFacePage() {
         </div>
       </section>
 
-      {/* Book Your Consultation Today CTA Section (/gallery/botox1.webp) */}
-      <section className="w-full border-t border-[#E8DCD0] bg-white py-12 sm:py-16">
+          {/* Book Your Consultation Today CTA Section */}
+      <section className="w-full  bg-[#D6B65C] py-12 sm:py-16">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-6 sm:px-8 lg:grid-cols-12 lg:gap-12">
+          {/* Left: La Medix Clinic Contact */}
+          <div className="space-y-4 lg:col-span-6">
+            <h2 className="text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl lg:text-[36px]">
+              Book Your Consultation Today
+            </h2>
+
+            <div className="space-y-3 text-sm leading-[1.8] text-[#263C32]">
+              <p>
+                If you&apos;re ready to refresh your appearance with safe, expert
+                care, it&apos;s time to visit La Medix Clinic.
+              </p>
+              <p>
+                We are located at Meera Bagh, Paschim Vihar, Delhi-87, offering
+                convenient access and a professional clinical environment.
+                Whether you&apos;re exploring options or ready to begin treatment,
+                our team will guide you honestly and transparently.
+              </p>
+              <p>
+                Choosing the right clinic for Tox treatment makes all the
+                difference. Schedule your consultation today and take the first
+                step toward smoother, more confident skin.
+              </p>
+            </div>
+
+
+            <div className="pt-2">
+              <a
+                href="#schedule-appointment"
+                className="inline-flex items-center gap-2.5 rounded-md border border-[#D6B65C] bg-[#00583F] px-6 py-3 text-xs font-bold tracking-wider text-white transition hover:bg-[#D6B65C] hover:text-[#263C32] sm:text-sm"
+              >
+                <span>MAKE AN APPOINTMENT</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          {/* Right: Image */}
           <div className="lg:col-span-6">
-            <div className="overflow-hidden rounded-2xl border border-[#E8DCD0] bg-[#F8F5EF] shadow-xs">
+            <div className="overflow-hidden  shadow-xs">
               <div className="aspect-[16/10] w-full overflow-hidden">
                 <img
                   src={data.consultationCtaSection.image}
@@ -731,32 +518,11 @@ export default function ToxTreatmentForFacePage() {
               </div>
             </div>
           </div>
-
-          <div className="space-y-4 lg:col-span-6">
-            <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl lg:text-[36px]">
-              {data.consultationCtaSection.heading}
-            </h2>
-
-            <div className="space-y-3 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-              {data.consultationCtaSection.paragraphs.map((para, idx) => (
-                <p key={idx}>{para}</p>
-              ))}
-            </div>
-
-            <div className="pt-2">
-              <a
-                href={data.consultationCtaSection.ctaHref}
-                className="inline-flex items-center gap-2.5 rounded-md border border-[#D6B65C] bg-[#00583F] px-6 py-3 text-xs font-bold tracking-wider text-white transition hover:bg-[#D6B65C] hover:text-[#263C32] sm:text-sm"
-              >
-                <span>{data.consultationCtaSection.ctaText}</span>
-                <span aria-hidden="true">&rarr;</span>
-              </a>
-            </div>
-          </div>
         </div>
       </section>
-
-      <Footer />
+      <GetInTouchSection />
+      <Footer/>
+      
     </main>
   );
 }

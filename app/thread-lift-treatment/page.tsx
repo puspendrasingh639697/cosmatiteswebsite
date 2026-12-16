@@ -2,6 +2,8 @@
 
 import React, { useState, type ChangeEvent, type FormEvent } from "react";
 import threadLiftData from "@/app/data/thread-lift-treatment.json";
+import Footer from "../components/Footer";
+import GetInTouchSection from "../about/GetInTouchSection";
 
 interface StepItem {
   step: string;
@@ -146,66 +148,6 @@ interface ThreadLiftPageData {
 
 const data = threadLiftData as ThreadLiftPageData;
 
-function Footer() {
-  return (
-    <footer className="w-full border-t border-[#E8DCD0] bg-[#00583F] text-white">
-      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-6 py-10 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:py-12">
-        <div>
-          <h3 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold text-[#D6B65C]">
-            {data.footerSection.brandName}
-          </h3>
-          <p className="mt-2.5 text-xs leading-relaxed text-white/85">
-            {data.footerSection.brandTagline}
-          </p>
-        </div>
-
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.addressTitle}
-          </h4>
-          <address className="mt-2.5 not-italic text-xs leading-relaxed text-white/85">
-            {data.footerSection.addressLines.map((line, idx) => (
-              <span key={idx} className="block">
-                {line}
-              </span>
-            ))}
-          </address>
-        </div>
-
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.phoneTitle}
-          </h4>
-          <a
-            href={data.footerSection.phoneHref}
-            className="mt-2.5 inline-block text-xs font-semibold text-white transition hover:text-[#D6B65C]"
-          >
-            {data.footerSection.phoneDisplay}
-          </a>
-          <p className="mt-1.5 text-[11px] text-white/75">
-            {data.footerSection.hoursNote}
-          </p>
-        </div>
-
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.emailTitle}
-          </h4>
-          <a
-            href={data.footerSection.emailHref}
-            className="mt-2.5 inline-block text-xs font-semibold text-white transition hover:text-[#D6B65C]"
-          >
-            {data.footerSection.emailDisplay}
-          </a>
-        </div>
-      </div>
-
-      <div className="border-t border-white/15 px-6 py-4 text-center text-[11px] text-white/75">
-        {data.footerSection.copyrightText}
-      </div>
-    </footer>
-  );
-}
 
 export default function ThreadLiftTreatmentPage() {
   const [name, setName] = useState("");
@@ -228,9 +170,9 @@ export default function ThreadLiftTreatmentPage() {
   };
 
   return (
-    <main className="w-full bg-[#F8F5EF] text-[#263C32] font-[family-name:var(--font-jakarta),sans-serif]">
+    <main className="w-full bg-[#F8F5EF] text-[#263C32] ">
       {/* Full-Bleed Overlay Banner (/lip/threadlift.png) */}
-      <section className="relative flex min-h-[380px] w-full items-center overflow-hidden border-b border-[#E8DCD0] bg-[#263C32] sm:min-h-[430px] lg:min-h-[470px]">
+      <section className="relative flex min-h-[380px] w-full items-center overflow-hidden border-b border-[#E8DCD0] bg-[#263C32] sm:min-h-[430px] lg:min-h-[550px]">
         <img
           src={data.hero.image}
           alt={data.hero.imageAlt}
@@ -244,14 +186,9 @@ export default function ThreadLiftTreatmentPage() {
 
         <div className="relative z-10 w-full px-6 py-10 sm:px-10 lg:px-16">
           <div className="max-w-2xl">
-            <div className="flex items-center gap-2.5">
-              <span className="inline-block h-[2px] w-8 bg-[#D6B65C]" />
-              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#D6B65C]">
-                {data.hero.eyebrow}
-              </p>
-            </div>
+           
 
-            <h1 className="mt-2.5 font-[family-name:var(--font-cormorant),serif] text-3xl font-bold leading-[1.15] tracking-tight text-white sm:text-4xl lg:text-[44px]">
+            <h1 className="mt-2.5 text-3xl font-bold leading-[1.15] tracking-tight text-white sm:text-4xl lg:text-[44px]">
               {data.hero.titlePrefix}{" "}
               <span className="text-[#D6B65C]">{data.hero.titleHighlight}</span>
             </h1>
@@ -278,445 +215,204 @@ export default function ThreadLiftTreatmentPage() {
           </div>
         </div>
       </section>
+      {/* Thread Lift Complete Guide Section */}
+      <section className="w-full bg-white py-10 sm:py-14">
+        <div className="mx-auto max-w-6xl px-6 text-black sm:px-8">
+          {/* Eyebrow */}
+          <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#00583F]">
+            Minimally Invasive Facial Contouring &amp; Lifting
+          </p>
 
-      {/* Main Content + Appointment Form & Map Sidebar */}
-      <section
-        id="thread-lift-overview"
-        className="w-full scroll-mt-24 bg-white py-10 sm:py-14"
-      >
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-start gap-8 px-6 sm:px-8 lg:grid-cols-12 lg:gap-10">
-          {/* Left Comprehensive Content Column */}
-          <div className="space-y-10 lg:col-span-7">
-            {/* 1. Intro Heading & Copy */}
-            <article className="space-y-3.5">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl lg:text-[34px]">
-                {data.introSection.heading}
-              </h2>
+          <h2 className="mt-2 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Best Thread Lift Treatment — Instant Non-Surgical Lift &amp; Collagen Support
+          </h2>
 
-              <div className="space-y-3.5 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.introSection.paragraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
+          <p className="mt-2 text-sm font-semibold text-[#00583F]">
+            Complete Website Service Guide: PDO, PLLA &amp; PCL Biodegradable Threads for Mid-Face Elevation, Jawline Sculpting, Fox Eye Lift &amp; Neck Tightening
+          </p>
+
+          <p className="mt-4 text-sm leading-[1.8] text-black">
+            Achieve a visibly lifted, firmer, and more sculpted facial profile in
+            under an hour without scalpels, surgical scars, or weeks of recovery.
+            Thread Lift Treatment uses sterile, medical-grade dissolvable sutures
+            placed delicately beneath the skin to reposition sagging facial
+            tissue immediately while stimulating a long-lasting scaffold of
+            natural collagen and elastin.
+          </p>
+
+          {/* What Is a Thread Lift */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            What Is a Thread Lift Treatment?
+          </h2>
+          <p className="mt-4 text-sm leading-[1.8] text-black">
+            A Thread Lift (often referred to as a &ldquo;lunchtime facelift&rdquo;) is a minimally invasive cosmetic procedure designed to counteract gravity-induced skin laxity in the brows, cheeks, jawline, and neck. Using ultra-fine blunt-tip cannulas or needles, an experienced aesthetic physician inserts biocompatible, absorbable surgical sutures into the subdermal plane.
+          </p>
+          <p className="mt-3 text-sm leading-[1.8] text-black">
+            Unlike traditional facelift surgery—which requires incisions and excision of excess skin—a thread lift delivers a dual-action rejuvenation mechanism:
+          </p>
+          <ul className="mt-3 space-y-2 text-sm leading-[1.8] text-black">
+            <li><strong>Immediate Mechanical Elevation:</strong> Microscopic barbs, cogs, or cones along the thread gently anchor into lax subcutaneous tissue, allowing the practitioner to lift and suspend drooping contours upward immediately.</li>
+            <li><strong>Biological Collagen Neogenesis:</strong> As the body safely absorbs the suture material over 6 to 18 months, fibroblasts surround each thread with a dense, supportive matrix of fresh Type I and Type III collagen, sustaining skin firmness long after the threads dissolve.</li>
+          </ul>
+
+          {/* PDO vs PLLA vs PCL Table */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Types of Thread Materials: PDO vs. PLLA vs. PCL
+          </h2>
+          <p className="mt-4 text-sm leading-[1.8] text-black">
+            Modern aesthetic medicine utilizes three primary FDA-cleared biodegradable polymers—each long trusted in cardiovascular and reconstructive surgery—tailored to different skin thicknesses and longevity goals.
+          </p>
+
+          <div className="mt-4 overflow-x-auto rounded-xl border border-[#E8DCD0]">
+            <table className="w-full border-collapse text-left text-xs sm:text-sm">
+              <thead className="bg-[#F8F5EF] text-[#00583F]">
+                <tr>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Thread Polymer</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Absorption &amp; Longevity</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Key Characteristics</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Best Clinical Applications</th>
+                </tr>
+              </thead>
+              <tbody className="text-black">
+                {[
+                  ["PDO (Polydioxanone)", "Dissolves in 6–8 months; results last 12–15 months.", "Flexible, well-tolerated, strong initial tensile grip, predictable healing.", "First-time thread lift patients, jawline sculpting, cheek lift, under-eye tightening."],
+                ].map(([polymer, longevity, chars, apps], i) => (
+                  <tr key={i} className="border-b border-[#E8DCD0] last:border-b-0 odd:bg-white even:bg-[#F8F5EF]/50">
+                    <td className="px-3 py-2.5 font-semibold text-[#00583F]">{polymer}</td>
+                    <td className="px-3 py-2.5">{longevity}</td>
+                    <td className="px-3 py-2.5">{chars}</td>
+                    <td className="px-3 py-2.5">{apps}</td>
+                  </tr>
                 ))}
-              </div>
-            </article>
-
-            {/* 2. What is Thread Lift Treatment? */}
-            <article className="space-y-3.5 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.whatIsSection.heading}
-              </h2>
-
-              <div className="space-y-3 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.whatIsSection.paragraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
-            </article>
-
-            {/* 3. How Thread Lift Works (Procedure) */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.howItWorksSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.howItWorksSection.intro}
-              </p>
-
-              <div className="space-y-3">
-                {data.howItWorksSection.steps.map((st) => (
-                  <div
-                    key={st.step}
-                    className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] p-4 transition hover:border-[#D6B65C]"
-                  >
-                    <h3 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#00583F]">
-                      {st.step}
-                    </h3>
-                    <p className="mt-1 text-xs leading-relaxed text-[#263C32]/90 sm:text-[13px]">
-                      {st.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
-
-              <p className="rounded-xl border border-[#D6B65C]/40 bg-[#F8F5EF]/70 p-4 text-xs font-medium leading-[1.75] text-[#263C32] sm:text-sm">
-                {data.howItWorksSection.closing}
-              </p>
-            </article>
-
-            {/* 4. Benefits of Thread Lift Treatment */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.benefitsSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.benefitsSection.intro}
-              </p>
-
-              <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
-                {data.benefitsSection.items.map((item) => (
-                  <div
-                    key={item.title}
-                    className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] p-4 transition hover:border-[#D6B65C]"
-                  >
-                    <h3 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#00583F]">
-                      {item.title}
-                    </h3>
-                    <p className="mt-1.5 text-xs leading-relaxed text-[#263C32]/90">
-                      {item.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
-
-              <p className="pt-1 text-xs font-medium leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.benefitsSection.closing}
-              </p>
-            </article>
-
-            {/* 5. Areas That Can Be Treated */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.areasSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.areasSection.intro}
-              </p>
-
-              <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
-                {data.areasSection.areas.map((area) => (
-                  <div
-                    key={area.title}
-                    className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] p-4 transition hover:border-[#D6B65C]"
-                  >
-                    <h3 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#00583F]">
-                      {area.title}
-                    </h3>
-                    <p className="mt-1.5 text-xs leading-relaxed text-[#263C32]/90">
-                      {area.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
-
-              <p className="pt-1 text-xs font-medium leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.areasSection.closing}
-              </p>
-            </article>
-
-            {/* 6. Who is the Ideal Candidate? */}
-            <article className="space-y-3.5 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.candidateSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.candidateSection.lead}
-              </p>
-
-              <p className="text-xs font-semibold text-[#00583F] sm:text-sm">
-                {data.candidateSection.intro}
-              </p>
-
-              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {data.candidateSection.bullets.map((bullet) => (
-                  <li
-                    key={bullet}
-                    className="flex items-center gap-2.5 rounded-lg border border-[#E8DCD0] bg-[#F8F5EF] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
-                  >
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
-                    <span>{bullet}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <p className="pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.candidateSection.closing}
-              </p>
-            </article>
-
-            {/* 7. Thread Lift vs Surgical Facelift */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.comparisonSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.comparisonSection.intro}
-              </p>
-
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                {data.comparisonSection.columns.map((col, idx) => (
-                  <div
-                    key={col.title}
-                    className={`rounded-xl border p-4 transition ${
-                      idx === 0
-                        ? "border-[#D6B65C] bg-[#F8F5EF]"
-                        : "border-[#E8DCD0] bg-[#F8F5EF]/70"
-                    }`}
-                  >
-                    <h3 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#00583F]">
-                      {col.title}
-                    </h3>
-                    <ul className="mt-2.5 space-y-2 text-xs text-[#263C32]">
-                      {col.bullets.map((b) => (
-                        <li key={b} className="flex items-start gap-2">
-                          <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
-                          <span>{b}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
-              </div>
-
-              <p className="pt-1 text-xs font-medium leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.comparisonSection.closing}
-              </p>
-            </article>
-
-            {/* 8. Why Choose Thread Lift Treatment in Noida */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.whyChooseSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.whyChooseSection.intro}
-              </p>
-
-              <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-3">
-                {data.whyChooseSection.items.map((item) => (
-                  <div
-                    key={item.title}
-                    className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] p-4 transition hover:border-[#D6B65C]"
-                  >
-                    <h3 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#00583F]">
-                      {item.title}
-                    </h3>
-                    <p className="mt-1.5 text-xs leading-relaxed text-[#263C32]/90">
-                      {item.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
-
-              <p className="pt-1 text-xs font-medium leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.whyChooseSection.closing}
-              </p>
-            </article>
-
-            {/* 9. Results & What to Expect */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.resultsSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.resultsSection.intro}
-              </p>
-
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-                {data.resultsSection.stages.map((stage) => (
-                  <div
-                    key={stage.title}
-                    className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] p-4 transition hover:border-[#D6B65C]"
-                  >
-                    <h3 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#00583F]">
-                      {stage.title}
-                    </h3>
-                    <ul className="mt-2 space-y-1.5 text-xs text-[#263C32]">
-                      {stage.bullets.map((b) => (
-                        <li key={b} className="flex items-start gap-2">
-                          <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
-                          <span>{b}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
-              </div>
-
-              <p className="rounded-xl border border-[#D6B65C]/40 bg-[#F8F5EF]/70 p-4 text-xs font-medium leading-[1.75] text-[#263C32] sm:text-sm">
-                {data.resultsSection.recoveryNote}
-              </p>
-            </article>
-
-            {/* 10. Thread Lift Treatment Cost in Noida */}
-            <article className="space-y-3.5 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.costSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.costSection.intro}
-              </p>
-
-              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {data.costSection.bullets.map((item) => (
-                  <li
-                    key={item}
-                    className="flex items-center gap-2.5 rounded-lg border border-[#E8DCD0] bg-[#F8F5EF] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
-                  >
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#00583F]" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <p className="pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.costSection.closing}
-              </p>
-            </article>
+              </tbody>
+            </table>
           </div>
 
-          {/* Right Sticky Sidebar: Appointment Form + Sector 75 Noida Map */}
-          <aside
-            id="schedule-appointment"
-            className="scroll-mt-24 space-y-6 lg:sticky lg:top-24 lg:col-span-5"
-          >
-            <div className="rounded-2xl border border-[#D6B65C]/60 bg-[#F8F5EF] p-6 shadow-sm sm:p-7">
-              <h2 className="text-center font-[family-name:var(--font-cormorant),serif] text-2xl font-bold text-[#00583F] sm:text-[28px]">
-                {data.appointmentSidebar.formTitle}
-              </h2>
+          {/* Thread Designs */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Thread Designs &amp; Structural Profiles
+          </h2>
+          <ul className="mt-4 space-y-2 text-sm leading-[1.8] text-black">
+            <li><strong>Cog / Barbed Threads (Molded or Laser-Cut):</strong> Feature tiny bidirectional or multidirectional hooks that grip sagging tissue firmly to provide genuine anti-gravity lifting of heavy cheeks, jowls, and brows.</li>
+            <li><strong>Mono (Smooth) Threads:</strong> Hair-thin, smooth sutures placed in a mesh or cross-hatch grid beneath thin skin to tighten crepey texture, soften fine lines, and improve skin elasticity without pulling.</li>
+            <li><strong>Screw / Tornado Threads:</strong> Single or braided threads intertwined around the insertion needle to create gentle localized volume and collagen density in sunken areas such as nasolabial folds or marionette lines.</li>
+            <li><strong>Cone Threads (Silhouette-Style):</strong> Bidirectional absorbable cones suspended along a PLLA suture that anchor smoothly into deeper facial fat pads for strong mid-face repositioning.</li>
+          </ul>
 
-              <form onSubmit={handleSubmit} className="mt-5 space-y-4">
-                <div>
-                  <input
-                    type="text"
-                    required
-                    aria-label={data.appointmentSidebar.namePlaceholder}
-                    placeholder={data.appointmentSidebar.namePlaceholder}
-                    value={name}
-                    onChange={(e: ChangeEvent<HTMLInputElement>) => {
-                      setName(e.target.value);
-                      setSubmitted(false);
-                    }}
-                    className="w-full rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
-                  />
-                </div>
+          {/* Treatment Areas Table */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Popular Treatment Areas &amp; Aesthetic Benefits
+          </h2>
+          <div className="mt-4 overflow-x-auto rounded-xl border border-[#E8DCD0]">
+            <table className="w-full border-collapse text-left text-xs sm:text-sm">
+              <thead className="bg-[#F8F5EF] text-[#00583F]">
+                <tr>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Target Zone</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Concern Addressed</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Visible Outcome</th>
+                </tr>
+              </thead>
+              <tbody className="text-black">
+                {[
+                  ["Mid-Face & Cheek Lift", "Flattened cheeks and descending malar fat pads deepening smile lines.", "Elevates cheekbones and softens heavy nasolabial folds naturally."],
+                  ["Jawline & Jowl Contouring", "Early jowls, blurred mandibular border, and lower-face heaviness.", "Pulls lax lower tissue upward to restore a crisp, youthful V-line contour."],
+                  ["Brow & Fox Eye Lift", "Drooping outer brow tails and hooded upper eyelid appearance.", "Subtly lifts and elongates the outer brow arch for an open, refreshed gaze."],
+                  ["Double Chin & Neck Lift", "Loose submental skin under the chin and horizontal neck creases.", "Firms the under-chin angle and tightens crepey neck skin."],
+                ].map(([zone, concern, outcome], i) => (
+                  <tr key={i} className="border-b border-[#E8DCD0] last:border-b-0 odd:bg-white even:bg-[#F8F5EF]/50">
+                    <td className="px-3 py-2.5 font-semibold text-[#00583F]">{zone}</td>
+                    <td className="px-3 py-2.5">{concern}</td>
+                    <td className="px-3 py-2.5">{outcome}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
 
-                <div>
-                  <input
-                    type="email"
-                    required
-                    aria-label={data.appointmentSidebar.emailPlaceholder}
-                    placeholder={data.appointmentSidebar.emailPlaceholder}
-                    value={email}
-                    onChange={(e: ChangeEvent<HTMLInputElement>) => {
-                      setEmail(e.target.value);
-                      setSubmitted(false);
-                    }}
-                    className="w-full rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
-                  />
-                </div>
+          <p className="mt-4 rounded-xl border border-[#D6B65C]/40 bg-[#F8F5EF]/70 p-4 text-xs font-medium leading-[1.75] text-black sm:text-sm">
+            <strong>Natural Lift Without Added Bulk:</strong> Unlike dermal fillers—which lift by adding volume—barbed lifting threads physically reposition descended tissue back to its youthful vector without widening the face.
+          </p>
 
-                <div>
-                  <input
-                    type="tel"
-                    required
-                    maxLength={10}
-                    aria-label={data.appointmentSidebar.phonePlaceholder}
-                    placeholder={data.appointmentSidebar.phonePlaceholder}
-                    value={mobile}
-                    onChange={(e: ChangeEvent<HTMLInputElement>) => {
-                      const digitsOnly = e.target.value
-                        .replace(/\D/g, "")
-                        .slice(0, 10);
-                      setMobile(digitsOnly);
-                      setSubmitted(false);
-                    }}
-                    className="w-full rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
-                  />
-                </div>
+          {/* Thread Lift vs Surgical vs Fillers Table */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Thread Lift vs. Surgical Facelift vs. Dermal Fillers
+          </h2>
+          <div className="mt-4 overflow-x-auto rounded-xl border border-[#E8DCD0]">
+            <table className="w-full border-collapse text-left text-xs sm:text-sm">
+              <thead className="bg-[#F8F5EF] text-[#00583F]">
+                <tr>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Feature</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Thread Lift</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Surgical Facelift</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Dermal Fillers</th>
+                </tr>
+              </thead>
+              <tbody className="text-black">
+                {[
+                  ["Primary Action", "Mechanical tissue suspension + collagen stimulation", "Deep SMAS dissection & excess skin removal", "Volume replacement & structural contouring"],
+                  ["Anesthesia", "Local anesthetic injection at entry points", "General anesthesia or IV sedation", "Topical numbing cream + lidocaine in gel"],
+                  ["Procedure Time", "30 to 45 minutes", "2 to 4 hours", "20 to 40 minutes"],
+                  ["Recovery Downtime", "2 to 5 days mild tightness/swelling", "2 to 3 weeks surgical recovery", "1 to 3 days mild swelling"],
+                  ["Longevity", "12 to 24+ months (by thread type)", "8 to 12+ years", "9 to 18 months"],
+                ].map(([feature, thread, surgical, fillers], i) => (
+                  <tr key={i} className="border-b border-[#E8DCD0] last:border-b-0 odd:bg-white even:bg-[#F8F5EF]/50">
+                    <td className="px-3 py-2.5 font-semibold text-[#00583F]">{feature}</td>
+                    <td className="px-3 py-2.5">{thread}</td>
+                    <td className="px-3 py-2.5">{surgical}</td>
+                    <td className="px-3 py-2.5">{fillers}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
 
-                <div>
-                  <textarea
-                    rows={4}
-                    aria-label={data.appointmentSidebar.messagePlaceholder}
-                    placeholder={data.appointmentSidebar.messagePlaceholder}
-                    value={message}
-                    onChange={(e: ChangeEvent<HTMLTextAreaElement>) => {
-                      setMessage(e.target.value);
-                      setSubmitted(false);
-                    }}
-                    className="w-full resize-none rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
-                  />
-                </div>
+          {/* Step-by-Step */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Step-by-Step Procedure &amp; Recovery Timeline
+          </h2>
+          <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm leading-[1.8] text-black">
+            <li><strong>Vector Mapping &amp; Consultation:</strong> Your specialist evaluates skin thickness, degree of tissue descent, and facial symmetry, drawing precise upward lifting vectors on clean skin.</li>
+            <li><strong>Antiseptic Prep &amp; Local Anesthesia:</strong> The skin is thoroughly sanitized, and tiny pinpricks of local anesthetic are placed at entry points so the thread insertion feels comfortable and pressure-only.</li>
+            <li><strong>Cannula Thread Placement:</strong> Fine blunt-tip cannulas guide the threads smoothly along the marked subdermal plane. Once positioned, the cannula is withdrawn, leaving the thread anchored beneath the skin.</li>
+            <li><strong>Tension Adjustment &amp; Trimming:</strong> The practitioner gently engages the cogs to achieve symmetric elevation and trims external thread ends flush beneath the skin surface—requiring zero stitches.</li>
+            <li><strong>Healing &amp; Collagen Maturation:</strong> Immediate lifting is visible right away; mild tightness, puckering, or swelling settles over 5 to 10 days, while peak collagen firming develops between 8 and 12 weeks.</li>
+          </ol>
 
-                <button
-                  type="submit"
-                  className="w-full cursor-pointer rounded-lg border border-[#D6B65C] bg-[#00583F] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#D6B65C] hover:text-[#263C32] sm:text-sm"
-                >
-                  {data.appointmentSidebar.submitLabel}
-                </button>
+          {/* Pre & Post Care */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Pre-Treatment &amp; Post-Treatment Aftercare Rules
+          </h2>
 
-                {submitted && (
-                  <p className="rounded-lg border border-[#00583F]/25 bg-white px-3.5 py-2.5 text-center text-xs font-semibold text-[#00583F]">
-                    {data.appointmentSidebar.successMessage}
-                  </p>
-                )}
-              </form>
-            </div>
+          <h3 className="mt-4 text-xl font-bold text-[#00583F]">Before Your Appointment</h3>
+          <ul className="mt-3 space-y-2 text-sm leading-[1.8] text-black">
+            <li>Avoid alcohol, aspirin, ibuprofen, naproxen, fish oil, Vitamin E, and ginkgo biloba for 3 to 5 days beforehand (unless medically prescribed) to minimize bruising.</li>
+            <li>Reschedule if you have active acne cysts, cold sores, dental infections, or skin inflammation in the treatment zone.</li>
+          </ul>
 
-            <div className="overflow-hidden rounded-2xl border border-[#E8DCD0] bg-[#F8F5EF] shadow-xs">
-              <div className="p-5">
-                <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#00583F]">
-                  {data.appointmentSidebar.clinicLabel}
-                </p>
-                <h3 className="mt-1 font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#00583F]">
-                  {data.appointmentSidebar.clinicAddress}
-                </h3>
-                <p className="mt-1 text-xs text-[#263C32]/85">
-                  {data.appointmentSidebar.clinicHours}
-                </p>
-              </div>
+          <h3 className="mt-6 text-xl font-bold text-[#00583F]">Aftercare Instructions (Crucial for Thread Stability)</h3>
+          <ul className="mt-3 space-y-2 text-sm leading-[1.8] text-black">
+            <li><strong>Sleep Elevated on Your Back:</strong> Sleep with your head propped on two pillows for 5 to 7 nights and avoid sleeping on your side or stomach so pressure does not dislodge newly anchored threads.</li>
+            <li><strong>Limit Wide Facial Movements:</strong> Avoid wide yawning, big laughter, chewing tough/crunchy foods, and dental appointments for 2 weeks.</li>
+            <li><strong>No Facial Massages or Rubbing:</strong> Wash your face with gentle upward strokes and avoid facials, Gua Sha, RF devices, or vigorous scrubbing for 3 to 4 weeks.</li>
+            <li><strong>Skip Strenuous Exercise &amp; Heat:</strong> Avoid heavy gym workouts, running, saunas, and steam rooms for 7 to 10 days.</li>
+          </ul>
 
-              <div className="h-60 w-full border-y border-[#E8DCD0] bg-white">
-                <iframe
-                  title={data.appointmentSidebar.mapTitle}
-                  src={data.appointmentSidebar.mapEmbedUrl}
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  className="h-full w-full border-0"
-                />
-              </div>
-
-              <div className="p-4 text-center">
-                <a
-                  href={data.appointmentSidebar.directionsUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#00583F] transition hover:text-[#D6B65C]"
-                >
-                  <span>Open in Google Maps</span>
-                  <span aria-hidden="true">&rarr;</span>
-                </a>
-              </div>
-            </div>
-          </aside>
+         
         </div>
       </section>
 
       {/* Frequently Asked Questions Section (/lip/threadlift1.webp) */}
       <section
         aria-labelledby="thread-lift-faq-heading"
-        className="w-full border-t border-[#E8DCD0] bg-[#F8F5EF] py-12 sm:py-16"
+        className="w-full  bg-[#D6B65C] py-12 sm:py-16"
       >
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-6 sm:px-8 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-7">
-            <div className="flex items-center gap-2.5">
-              <span className="inline-block h-[2px] w-8 bg-[#D6B65C]" />
-              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#00583F]">
-                Patient Guidance
-              </p>
-            </div>
+           
 
             <h2
               id="thread-lift-faq-heading"
-              className="mt-2 font-[family-name:var(--font-cormorant),serif] text-3xl font-bold text-[#00583F] sm:text-4xl"
+              className="mt-2 text-3xl font-bold text-[#00583F] sm:text-4xl"
             >
               {data.faqSection.heading}
             </h2>
@@ -728,7 +424,7 @@ export default function ThreadLiftTreatmentPage() {
                 return (
                   <div
                     key={faq.question}
-                    className={`rounded-xl border transition-colors ${
+                    className={`rounded-xm border transition-colors ${
                       isOpen
                         ? "border-[#D6B65C] bg-white shadow-2xs"
                         : "border-[#E8DCD0] bg-white/80 hover:border-[#D6B65C]/70"
@@ -765,8 +461,8 @@ export default function ThreadLiftTreatmentPage() {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="overflow-hidden rounded-3xl border border-[#E8DCD0] bg-white p-2.5 shadow-sm">
-              <div className="aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#F8F5EF]">
+            <div className="overflow-hidden  p-2.5 shadow-sm">
+              <div className="aspect-[4/3] w-full overflow-hidden">
                 <img
                   src={data.faqSection.image}
                   alt={data.faqSection.imageAlt}
@@ -778,11 +474,12 @@ export default function ThreadLiftTreatmentPage() {
         </div>
       </section>
 
-      {/* Book Your Consultation Today CTA Section (/lip/threadlift2.webp) */}
-      <section className="w-full border-t border-[#E8DCD0] bg-white py-12 sm:py-16">
+            {/* Book Your Consultation Today CTA Section */}
+      <section className="w-full  bg-[#D6B65C] py-12 sm:py-16">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-6 sm:px-8 lg:grid-cols-12 lg:gap-12">
+          {/* Left Image */}
           <div className="lg:col-span-6">
-            <div className="overflow-hidden rounded-2xl border border-[#E8DCD0] bg-[#F8F5EF] shadow-xs">
+            <div className="overflow-hidden  shadow-xs">
               <div className="aspect-[16/10] w-full overflow-hidden">
                 <img
                   src={data.consultationCtaSection.image}
@@ -793,31 +490,46 @@ export default function ThreadLiftTreatmentPage() {
             </div>
           </div>
 
+          {/* Right Copy + La Medix Contact */}
           <div className="space-y-4 lg:col-span-6">
-            <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl lg:text-[36px]">
-              {data.consultationCtaSection.heading}
+            <h2 className="text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl lg:text-[36px]">
+              Book Your Consultation Today
             </h2>
 
             <div className="space-y-3 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-              {data.consultationCtaSection.paragraphs.map((para, idx) => (
-                <p key={idx}>{para}</p>
-              ))}
+              <p>
+                Book your consultation today for advanced thread lift treatment
+                at La Medix Clinic and take the first step toward a youthful,
+                lifted appearance.
+              </p>
+              <p>
+                This non-surgical facelift helps tighten sagging skin and
+                restore natural contours with minimal downtime. At La Medix
+                Clinic, your treatment is tailored to deliver safe and
+                natural-looking results.
+              </p>
+              <p>
+                Don&apos;t wait — schedule your appointment now and experience
+                expert-led thread lift care at La Medix Clinic.
+              </p>
             </div>
 
             <div className="pt-2">
               <a
-                href={data.consultationCtaSection.ctaHref}
+                href="#schedule-appointment"
                 className="inline-flex items-center gap-2.5 rounded-md border border-[#D6B65C] bg-[#00583F] px-6 py-3 text-xs font-bold tracking-wider text-white transition hover:bg-[#D6B65C] hover:text-[#263C32] sm:text-sm"
               >
-                <span>{data.consultationCtaSection.ctaText}</span>
+                <span>MAKE AN APPOINTMENT</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
           </div>
         </div>
       </section>
+      <GetInTouchSection />
+      <Footer/>
 
-      <Footer />
+    
     </main>
   );
 }

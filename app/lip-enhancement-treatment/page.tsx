@@ -2,6 +2,8 @@
 
 import React, { useState } from "react";
 import lipTreatmentData from "@/app/data/lip-enhancement-treatment.json";
+import GetInTouchSection from "../about/GetInTouchSection";
+import Footer from "../components/Footer";
 
 interface GuideSection {
   id: number;
@@ -121,7 +123,7 @@ export default function LipEnhancementTreatmentPage() {
       {data.faqSection && (
         <section
           aria-labelledby="lip-faq-heading"
-          className="w-full border-t border-[#E8DCD0] bg-[#F8F5EF] py-12 sm:py-16"
+          className="w-full  bg-white py-12 sm:py-16"
         >
           <div className="mx-auto max-w-5xl px-6 sm:px-8">
             <h2
@@ -136,7 +138,7 @@ export default function LipEnhancementTreatmentPage() {
                 return (
                   <div
                     key={faq.question}
-                    className={`rounded-xl border transition-colors ${
+                    className={`rounded-sm border transition-colors ${
                       isOpen
                         ? "border-[#D6B65C] bg-white shadow-2xs"
                         : "border-[#E8DCD0] bg-white/80 hover:border-[#D6B65C]/70"
@@ -171,56 +173,60 @@ export default function LipEnhancementTreatmentPage() {
             </div>
           </div>
         </section>
-      )}
 
-      {/* Footer */}
-      <footer className="w-full border-t border-[#E8DCD0] bg-[#00583F] text-white">
-        <div className="mx-auto max-w-7xl px-6 py-8 sm:px-8">
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            <div>
-              <h3 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold text-[#D6B65C]">
-                La Medix Clinic
-              </h3>
-              <p className="mt-2 text-xs text-white/85">
-                Evidence-based aesthetic care in Paschim Vihar, Delhi.
-              </p>
-            </div>
-            <div>
-              <h4 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#D6B65C]">
-                Address
-              </h4>
-              <p className="mt-2 text-xs text-white/85">
-                Meera Bagh, Paschim Vihar, Delhi-87
-              </p>
-            </div>
-            <div>
-              <h4 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#D6B65C]">
-                Phone
-              </h4>
-              <a
-                href="tel:+918862903624"
-                className="mt-2 inline-block text-xs font-semibold text-white hover:text-[#D6B65C]"
-              >
-                +91 88629 03624
-              </a>
-            </div>
-            <div>
-              <h4 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#D6B65C]">
-                Email
-              </h4>
-              <a
-                href="mailto:lamedixclinic@gmail.com"
-                className="mt-2 inline-block text-xs font-semibold text-white hover:text-[#D6B65C]"
-              >
-                lamedixclinic@gmail.com
-              </a>
-            </div>
+        
+      )}
+            {/* Lip Treatment Section — Heading + Paragraphs Left, Clean Image Right */}
+      <section className="w-full  bg-white py-12 sm:py-16">
+        <div className="mx-auto max-w-7xl px-6 sm:px-8">
+          {/* Top Heading */}
+          <div className="mb-8 text-center">
+          
+
+            <h2 className="mt-2 font-[family-name:var(--font-cormorant),serif] text-3xl font-bold text-[#00583F] sm:text-4xl">
+              Best Lip Treatment — La Medix Clinic
+            </h2>
           </div>
-          <div className="mt-6 border-t border-white/15 pt-4 text-center text-[11px] text-white/75">
-            © 2026 La Medix Clinic. All rights reserved.
+
+          {/* Left Paragraphs + Right Image */}
+          <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
+            {/* Left: Paragraphs */}
+            <div className="space-y-4 lg:col-span-6">
+              <p className="text-sm leading-[1.8] text-[#263C32]">
+                Lip Enhancement Treatment in Noida refers to cosmetic procedures designed to improve the shape, volume, symmetry, and definition of the lips. Most commonly, this involves a lip filler treatment using hyaluronic acid-based fillers.
+              </p>
+
+              <p className="text-sm leading-[1.8] text-[#263C32]">
+                Hyaluronic acid is naturally present in the body. It attracts water and creates softness and hydration. When placed carefully into the lips, it enhances volume while maintaining flexibility and movement.
+              </p>
+
+              <p className="text-sm leading-[1.8] text-[#263C32]">
+                In simple terms, lip enhancement is not about making lips bigger. It’s about improving proportion and balance. A well-done lip enhancement treatment in Noida should look natural and complement your facial features, not overpower them.
+              </p>
+
+              <p className="text-sm leading-[1.8] text-[#263C32]">
+                Here’s the thing. Lips frame your smile. They influence how youthful and balanced your face appears. When done right, enhancement is subtle. People won’t ask what you had done. They’ll simply say you look refreshed.
+              </p>
+
+              <p className="text-sm leading-[1.8] text-[#263C32]">
+                If you’re considering Lip Enhancement Treatment in Noida, this guide will walk you through everything you need to know from someone who works with faces every day. At La Medix Clinic, we combine expert assessment with safe, US FDA-approved fillers for natural-looking results with minimal downtime.
+              </p>
+            </div>
+
+            {/* Right: Image — clean, no frame */}
+            <div className="lg:col-span-6">
+              <img
+                src="/lip/lipbaner1.jpg"
+                alt="Lip Enhancement Treatment at La Medix Clinic"
+                className="block h-auto w-full rounded-xl object-cover"
+              />
+            </div>
           </div>
         </div>
-      </footer>
+      </section>
+
+    <GetInTouchSection />
+    <Footer/>
     </main>
   );
 }

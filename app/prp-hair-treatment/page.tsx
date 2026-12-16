@@ -2,6 +2,8 @@
 
 import React, { useState, type ChangeEvent, type FormEvent } from "react";
 import prpData from "@/app/data/prp-hair-treatment.json";
+import GetInTouchSection from "../about/GetInTouchSection";
+import Footer from "../components/Footer";
 
 interface BenefitCardItem {
   title: string;
@@ -134,66 +136,6 @@ interface PrpPageData {
 
 const data = prpData as PrpPageData;
 
-function Footer() {
-  return (
-    <footer className="w-full border-t border-[#E8DCD0] bg-[#00583F] text-white">
-      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-6 py-10 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:py-12">
-        <div>
-          <h3 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold text-[#D6B65C]">
-            {data.footerSection.brandName}
-          </h3>
-          <p className="mt-2.5 text-xs leading-relaxed text-white/85">
-            {data.footerSection.brandTagline}
-          </p>
-        </div>
-
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.addressTitle}
-          </h4>
-          <address className="mt-2.5 not-italic text-xs leading-relaxed text-white/85">
-            {data.footerSection.addressLines.map((line, idx) => (
-              <span key={idx} className="block">
-                {line}
-              </span>
-            ))}
-          </address>
-        </div>
-
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.phoneTitle}
-          </h4>
-          <a
-            href={data.footerSection.phoneHref}
-            className="mt-2.5 inline-block text-xs font-semibold text-white transition hover:text-[#D6B65C]"
-          >
-            {data.footerSection.phoneDisplay}
-          </a>
-          <p className="mt-1.5 text-[11px] text-white/75">
-            {data.footerSection.hoursNote}
-          </p>
-        </div>
-
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.emailTitle}
-          </h4>
-          <a
-            href={data.footerSection.emailHref}
-            className="mt-2.5 inline-block text-xs font-semibold text-white transition hover:text-[#D6B65C]"
-          >
-            {data.footerSection.emailDisplay}
-          </a>
-        </div>
-      </div>
-
-      <div className="border-t border-white/15 px-6 py-4 text-center text-[11px] text-white/75">
-        {data.footerSection.copyrightText}
-      </div>
-    </footer>
-  );
-}
 
 export default function PrpHairTreatmentPage() {
   const [name, setName] = useState("");
@@ -216,9 +158,9 @@ export default function PrpHairTreatmentPage() {
   };
 
   return (
-    <main className="w-full bg-[#F8F5EF] text-[#263C32] font-[family-name:var(--font-jakarta),sans-serif]">
+    <main className="w-full bg-[#F8F5EF] text-[#263C32] sans-serif]">
       {/* Full-Bleed Overlay Banner (/image/ganja.jpg) */}
-      <section className="relative flex min-h-[380px] w-full items-center overflow-hidden border-b border-[#E8DCD0] bg-[#263C32] sm:min-h-[430px] lg:min-h-[470px]">
+      <section className="relative flex min-h-[380px] w-full items-center overflow-hidden border-b border-[#E8DCD0] bg-[#263C32] sm:min-h-[430px] lg:min-h-[550px]">
         <img
           src={data.hero.image}
           alt={data.hero.imageAlt}
@@ -239,7 +181,7 @@ export default function PrpHairTreatmentPage() {
               </p>
             </div>
 
-            <h1 className="mt-2.5 font-[family-name:var(--font-cormorant),serif] text-3xl font-bold leading-[1.15] tracking-tight text-white sm:text-4xl lg:text-[44px]">
+            <h1 className="mt-2.5 text-3xl font-bold leading-[1.15] tracking-tight text-white sm:text-4xl lg:text-[44px]">
               {data.hero.titlePrefix}{" "}
               <span className="text-[#D6B65C]">{data.hero.titleHighlight}</span>
             </h1>
@@ -267,409 +209,216 @@ export default function PrpHairTreatmentPage() {
         </div>
       </section>
 
-      {/* Main Content + Appointment Form & Map Sidebar */}
-      <section
-        id="prp-overview"
-        className="w-full scroll-mt-24 bg-white py-10 sm:py-14"
-      >
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-start gap-8 px-6 sm:px-8 lg:grid-cols-12 lg:gap-10">
-          {/* Left Comprehensive Content Column */}
-          <div className="space-y-10 lg:col-span-7">
-            {/* 1. Intro Heading & Copy */}
-            <article className="space-y-3.5">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl lg:text-[34px]">
-                {data.introSection.heading}
-              </h2>
+           {/* PRP Complete Guide Section */}
+      <section className="w-full bg-white py-10 sm:py-14">
+        <div className="mx-auto max-w-8xl px-6 text-black sm:px-8">
+          {/* What Is PRP */}
+          <h2 className="text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            What Is PRP (Platelet-Rich Plasma) Treatment?
+          </h2>
+          <p className="mt-4 text-sm leading-[1.8] text-black">
+            Platelet-Rich Plasma (PRP) therapy is a regenerative medical and
+            aesthetic procedure derived from a small sample of the patient&apos;s
+            own blood. Human blood consists of red blood cells, white blood
+            cells, plasma, and platelets. While platelets are widely known for
+            clotting blood, they also store high concentrations of bioactive
+            proteins and healing growth factors.
+          </p>
+          <p className="mt-3 text-sm leading-[1.8] text-black">
+            By spinning a blood sample in a medical-grade centrifuge,
+            practitioners isolate and concentrate these platelets—typically
+            achieving 3 to 5 times the baseline platelet concentration—suspended
+            in nutrient-rich plasma. When re-introduced into targeted areas of
+            the scalp or skin, this golden serum triggers localized cellular
+            regeneration, improved blood supply, and collagen synthesis.
+          </p>
 
-              <div className="space-y-3.5 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.introSection.paragraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
+          {/* Key Bioactive Growth Factors */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Key Bioactive Growth Factors Inside PRP
+          </h2>
+          <ul className="mt-4 space-y-2 text-sm leading-[1.8] text-black">
+            <li><strong>PDGF (Platelet-Derived Growth Factor):</strong> Stimulates cell replication, hair follicle dermal papilla growth, and new blood vessel formation.</li>
+            <li><strong>VEGF (Vascular Endothelial Growth Factor):</strong> Enhances microcirculation and oxygen delivery to weakened hair roots and aging skin tissue.</li>
+            <li><strong>TGF-β (Transforming Growth Factor-Beta):</strong> Regulates collagen and elastin matrix remodeling for firmer, thicker skin.</li>
+            <li><strong>EGF (Epidermal Growth Factor):</strong> Accelerates surface skin renewal, smoothing fine lines, dullness, and uneven texture.</li>
+            <li><strong>IGF-1 (Insulin-Like Growth Factor-1):</strong> Supports healthy hair shaft thickness and extends the active growth (anagen) phase of hair follicles.</li>
+          </ul>
+
+          {/* Major Applications Table */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Major Applications of PRP Treatment
+          </h2>
+          <div className="mt-4 overflow-x-auto rounded-xl border border-[#E8DCD0]">
+            <table className="w-full border-collapse text-left text-xs sm:text-sm">
+              <thead className="bg-[#F8F5EF] text-[#00583F]">
+                <tr>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Treatment Area</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Target Concerns Addressed</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Clinical Benefits &amp; Expected Outcome</th>
+                </tr>
+              </thead>
+              <tbody className="text-black">
+                {[
+                  [
+                    "PRP Hair Restoration (Scalp Therapy)",
+                    "Androgenetic alopecia (male & female pattern thinning), excessive hair shedding, post-stress hair fall, and weak transplant grafts.",
+                    "Reduces active hair fall, thickens miniaturized hair strands, increases scalp density, and supports hair transplant recovery.",
+                  ],
+                  [
+                    "PRP Facial Rejuvenation (Vampire Facial / Skin PRP)",
+                    "Dull skin tone, fine lines, enlarged pores, sun damage, and early loss of facial elasticity.",
+                    "Boosts natural collagen and elastin, refines skin texture, restores healthy luminosity, and improves overall firmness.",
+                  ],
+                  [
+                    "PRP for Acne Scars (Often paired with Microneedling)",
+                    "Atrophic rolling scars, boxcar scars, and uneven post-acne skin texture.",
+                    "Accelerates wound healing inside micro-channels and fills depressed scar tissue with fresh collagen.",
+                  ],
+                  [
+                    "Under-Eye PRP (Tear Trough & Dark Circles)",
+                    "Thin, crepey under-eye skin, hollowness, fine crow's feet, and vascular dark circles.",
+                    "Thickens fragile under-eye dermis naturally without the puffiness or Tyndall risk sometimes seen with fillers.",
+                  ],
+                ].map(([area, concerns, benefits], i) => (
+                  <tr key={i} className="border-b border-[#E8DCD0] last:border-b-0 odd:bg-white even:bg-[#F8F5EF]/50">
+                    <td className="px-3 py-2.5 font-semibold text-[#00583F]">{area}</td>
+                    <td className="px-3 py-2.5">{concerns}</td>
+                    <td className="px-3 py-2.5">{benefits}</td>
+                  </tr>
                 ))}
-              </div>
-            </article>
-
-            {/* 2. What is PRP Hair Treatment? */}
-            <article className="space-y-3.5 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.whatIsSection.heading}
-              </h2>
-
-              <div className="space-y-3 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.whatIsSection.paragraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
-
-              <ul className="space-y-2">
-                {data.whatIsSection.steps.map((st) => (
-                  <li
-                    key={st}
-                    className="flex items-center gap-2.5 rounded-lg border border-[#E8DCD0] bg-[#F8F5EF] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
-                  >
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
-                    <span>{st}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <div className="space-y-3 pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.whatIsSection.closingParagraphs.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
-            </article>
-
-            {/* 3. Why PRP is the Best Non-Surgical Hair Treatment */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.whyBestSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.whyBestSection.intro}
-              </p>
-
-              <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
-                {data.whyBestSection.items.map((item) => (
-                  <div
-                    key={item.title}
-                    className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] p-4 transition hover:border-[#D6B65C]"
-                  >
-                    <h3 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#00583F]">
-                      {item.title}
-                    </h3>
-                    <p className="mt-1.5 text-xs leading-relaxed text-[#263C32]/90">
-                      {item.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
-
-              <p className="pt-1 text-xs font-medium leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.whyBestSection.closing}
-              </p>
-            </article>
-
-            {/* 4. Who Is an Ideal Candidate? */}
-            <article className="space-y-3.5 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.candidateSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.candidateSection.lead}
-              </p>
-
-              <p className="text-xs font-semibold text-[#00583F] sm:text-sm">
-                {data.candidateSection.intro}
-              </p>
-
-              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {data.candidateSection.bullets.map((bullet) => (
-                  <li
-                    key={bullet}
-                    className="flex items-center gap-2.5 rounded-lg border border-[#E8DCD0] bg-[#F8F5EF] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
-                  >
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
-                    <span>{bullet}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <p className="pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.candidateSection.closing}
-              </p>
-            </article>
-
-            {/* 5. Step in PRP Procedure: */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.procedureSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.procedureSection.intro}
-              </p>
-
-              <div className="space-y-3">
-                {data.procedureSection.steps.map((st) => (
-                  <div
-                    key={st.step}
-                    className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] p-4 transition hover:border-[#D6B65C]"
-                  >
-                    <h3 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#00583F]">
-                      {st.step}
-                    </h3>
-                    <p className="mt-1 text-xs leading-relaxed text-[#263C32]/90 sm:text-[13px]">
-                      {st.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
-
-              <p className="rounded-xl border border-[#D6B65C]/40 bg-[#F8F5EF]/70 p-4 text-xs font-medium leading-[1.75] text-[#263C32] sm:text-sm">
-                {data.procedureSection.closing}
-              </p>
-            </article>
-
-            {/* 6. PRP Hair Treatment Before and After Results */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.resultsSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.resultsSection.intro}
-              </p>
-
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-                {data.resultsSection.stages.map((stage) => (
-                  <div
-                    key={stage.title}
-                    className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] p-4 transition hover:border-[#D6B65C]"
-                  >
-                    <h3 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#00583F]">
-                      {stage.title}
-                    </h3>
-                    <ul className="mt-2 space-y-1.5 text-xs text-[#263C32]">
-                      {stage.bullets.map((b) => (
-                        <li key={b} className="flex items-start gap-2">
-                          <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
-                          <span>{b}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
-              </div>
-
-              <div className="space-y-2.5 pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.resultsSection.closingLines.map((line, idx) => (
-                  <p key={idx}>{line}</p>
-                ))}
-              </div>
-            </article>
-
-            {/* 7. PRP Hair Treatment Cost in Noida */}
-            <article className="space-y-3.5 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.costSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.costSection.intro}
-              </p>
-
-              <p className="text-xs font-semibold text-[#00583F] sm:text-sm">
-                {data.costSection.priceIntro}
-              </p>
-
-              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {data.costSection.priceRanges.map((rng) => (
-                  <li
-                    key={rng}
-                    className="flex items-center gap-2.5 rounded-lg border border-[#D6B65C]/60 bg-[#F8F5EF] px-3.5 py-2.5 text-xs font-semibold text-[#00583F] sm:text-sm"
-                  >
-                    <span className="h-2 w-2 shrink-0 rounded-full bg-[#D6B65C]" />
-                    <span>{rng}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <p className="pt-1 text-xs font-semibold text-[#00583F] sm:text-sm">
-                {data.costSection.priceDependsIntro}
-              </p>
-
-              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {data.costSection.priceDependsBullets.map((item) => (
-                  <li
-                    key={item}
-                    className="flex items-center gap-2.5 rounded-lg border border-[#E8DCD0] bg-[#F8F5EF] px-3.5 py-2 text-xs font-medium text-[#263C32] sm:text-sm"
-                  >
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#00583F]" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <p className="pt-1 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.costSection.closing}
-              </p>
-            </article>
-
-            {/* 8. PRP Treatment Cost in Noida – What Affects It? */}
-            <article className="space-y-4 border-t border-[#E8DCD0] pt-8">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
-                {data.costFactorsSection.heading}
-              </h2>
-
-              <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.costFactorsSection.intro}
-              </p>
-
-              <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
-                {data.costFactorsSection.factors.map((fac) => (
-                  <div
-                    key={fac.title}
-                    className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] p-4 transition hover:border-[#D6B65C]"
-                  >
-                    <h3 className="font-[family-name:var(--font-cormorant),serif] text-lg font-bold text-[#00583F]">
-                      {fac.title}
-                    </h3>
-                    <p className="mt-1.5 text-xs leading-relaxed text-[#263C32]/90">
-                      {fac.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
-
-              <p className="pt-1 text-xs font-medium leading-[1.8] text-[#263C32] sm:text-sm">
-                {data.costFactorsSection.closing}
-              </p>
-            </article>
+              </tbody>
+            </table>
           </div>
 
-          {/* Right Sticky Sidebar: Appointment Form + Sector 75 Noida Map */}
-          <aside
-            id="schedule-appointment"
-            className="scroll-mt-24 space-y-6 lg:sticky lg:top-24 lg:col-span-5"
-          >
-            <div className="rounded-2xl border border-[#D6B65C]/60 bg-[#F8F5EF] p-6 shadow-sm sm:p-7">
-              <h2 className="text-center font-[family-name:var(--font-cormorant),serif] text-2xl font-bold text-[#00583F] sm:text-[28px]">
-                {data.appointmentSidebar.formTitle}
-              </h2>
+          {/* Step-by-Step PRP Procedure */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Step-by-Step PRP Procedure Walkthrough
+          </h2>
+          <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm leading-[1.8] text-black">
+            <li><strong>Clinical Consultation &amp; Scalp/Skin Mapping:</strong> A dermatologist or trichologist examines your hair follicle density or skin concerns, reviews medical history, and outlines a customized session schedule.</li>
+            <li><strong>Simple Blood Draw:</strong> A small volume of blood (typically 10 mL to 20 mL, similar to a routine lab test) is drawn cleanly from your arm into specialized sterile PRP tubes.</li>
+            <li><strong>Precision Centrifugation:</strong> The collection tubes are placed in a calibrated medical centrifuge and spun at controlled speeds for 8 to 15 minutes to separate red blood cells from platelet-rich plasma.</li>
+            <li><strong>Area Cleansing &amp; Topical Numbing:</strong> The scalp or face is cleansed with antiseptic, and a topical anesthetic cream is applied for 20 to 30 minutes to ensure maximum comfort.</li>
+            <li><strong>Targeted Micro-Injections or Microneedling:</strong> The concentrated PRP is carefully injected into thinning scalp zones using ultra-fine needles or applied across facial skin with medical microneedling.</li>
+            <li><strong>Soothing Finish:</strong> The area is gently cleaned, and patients receive clear post-care instructions before returning home the same day.</li>
+          </ol>
+          <p className="mt-3 text-sm leading-[1.8] text-black">
+            <strong>100% Natural &amp; Biocompatible:</strong> Because PRP is prepared exclusively from your own blood, there is virtually zero risk of allergic reaction, rejection, or foreign-body granulomas.
+          </p>
 
-              <form onSubmit={handleSubmit} className="mt-5 space-y-4">
-                <div>
-                  <input
-                    type="text"
-                    required
-                    aria-label={data.appointmentSidebar.namePlaceholder}
-                    placeholder={data.appointmentSidebar.namePlaceholder}
-                    value={name}
-                    onChange={(e: ChangeEvent<HTMLInputElement>) => {
-                      setName(e.target.value);
-                      setSubmitted(false);
-                    }}
-                    className="w-full rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
-                  />
-                </div>
+          {/* PRP vs Others Table */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            PRP vs. Other Hair &amp; Skin Treatments
+          </h2>
+          <div className="mt-4 overflow-x-auto rounded-xl border border-[#E8DCD0]">
+            <table className="w-full border-collapse text-left text-xs sm:text-sm">
+              <thead className="bg-[#F8F5EF] text-[#00583F]">
+                <tr>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Comparison Factor</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">PRP Therapy</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">GFC (Growth Factor Concentrate)</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Topical Medications / Serums</th>
+                </tr>
+              </thead>
+              <tbody className="text-black">
+                {[
+                  [
+                    "Source",
+                    "Autologous (patient's own blood)",
+                    "Autologous acellular growth factor extract",
+                    "Synthetic or botanical topical formulas",
+                  ],
+                  [
+                    "Delivery Depth",
+                    "Direct intradermal / follicular delivery",
+                    "Direct intradermal delivery",
+                    "Surface epidermal absorption",
+                  ],
+                  [
+                    "Sessions Required",
+                    "4 to 6 sessions spaced 4 weeks apart",
+                    "3 to 4 sessions spaced 4 weeks apart",
+                    "Daily continuous home application",
+                  ],
+                  [
+                    "Downtime",
+                    "Minimal (mild redness/tenderness for 24 hrs)",
+                    "Minimal (less than 24 hrs)",
+                    "None",
+                  ],
+                ].map(([factor, prp, gfc, topical], i) => (
+                  <tr key={i} className="border-b border-[#E8DCD0] last:border-b-0 odd:bg-white even:bg-[#F8F5EF]/50">
+                    <td className="px-3 py-2.5 font-semibold text-[#00583F]">{factor}</td>
+                    <td className="px-3 py-2.5">{prp}</td>
+                    <td className="px-3 py-2.5">{gfc}</td>
+                    <td className="px-3 py-2.5">{topical}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
 
-                <div>
-                  <input
-                    type="email"
-                    required
-                    aria-label={data.appointmentSidebar.emailPlaceholder}
-                    placeholder={data.appointmentSidebar.emailPlaceholder}
-                    value={email}
-                    onChange={(e: ChangeEvent<HTMLInputElement>) => {
-                      setEmail(e.target.value);
-                      setSubmitted(false);
-                    }}
-                    className="w-full rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
-                  />
-                </div>
+          {/* Candidates & Contraindications */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Ideal Candidates &amp; Contraindications
+          </h2>
 
-                <div>
-                  <input
-                    type="tel"
-                    required
-                    maxLength={10}
-                    aria-label={data.appointmentSidebar.phonePlaceholder}
-                    placeholder={data.appointmentSidebar.phonePlaceholder}
-                    value={mobile}
-                    onChange={(e: ChangeEvent<HTMLInputElement>) => {
-                      const digitsOnly = e.target.value
-                        .replace(/\D/g, "")
-                        .slice(0, 10);
-                      setMobile(digitsOnly);
-                      setSubmitted(false);
-                    }}
-                    className="w-full rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
-                  />
-                </div>
+          <h3 className="mt-4 text-xl font-bold text-[#00583F]">
+            Who Benefits Most from PRP?
+          </h3>
+          <ul className="mt-3 space-y-2 text-sm leading-[1.8] text-black">
+            <li>Men and women experiencing early-to-moderate hair thinning where active follicles are still present.</li>
+            <li>Patients seeking natural skin rejuvenation, acne scar improvement, or under-eye strengthening without synthetic fillers.</li>
+            <li>Individuals undergoing hair transplantation who want faster graft healing and stronger regrowth.</li>
+          </ul>
 
-                <div>
-                  <textarea
-                    rows={4}
-                    aria-label={data.appointmentSidebar.messagePlaceholder}
-                    placeholder={data.appointmentSidebar.messagePlaceholder}
-                    value={message}
-                    onChange={(e: ChangeEvent<HTMLTextAreaElement>) => {
-                      setMessage(e.target.value);
-                      setSubmitted(false);
-                    }}
-                    className="w-full resize-none rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
-                  />
-                </div>
+          <h3 className="mt-6 text-xl font-bold text-[#00583F]">
+            Who Should Avoid PRP Treatment?
+          </h3>
+          <ul className="mt-3 space-y-2 text-sm leading-[1.8] text-black">
+            <li>Patients with active scalp or facial infections, open wounds, or severe uncontrolled autoimmune skin disorders.</li>
+            <li>Individuals with low platelet counts (thrombocytopenia), bleeding or clotting disorders, or active blood cancers.</li>
+            <li>Pregnant or breastfeeding women, or individuals taking systemic blood-thinning medications that cannot be safely paused.</li>
+            <li>Completely bald areas with long-standing scarred or absent hair follicles (where surgical hair transplant is more appropriate).</li>
+          </ul>
 
-                <button
-                  type="submit"
-                  className="w-full cursor-pointer rounded-lg border border-[#D6B65C] bg-[#00583F] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#D6B65C] hover:text-[#263C32] sm:text-sm"
-                >
-                  {data.appointmentSidebar.submitLabel}
-                </button>
+          {/* Pre & Post Care */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Pre-Treatment &amp; Post-Treatment Care Guidelines
+          </h2>
 
-                {submitted && (
-                  <p className="rounded-lg border border-[#00583F]/25 bg-white px-3.5 py-2.5 text-center text-xs font-semibold text-[#00583F]">
-                    {data.appointmentSidebar.successMessage}
-                  </p>
-                )}
-              </form>
-            </div>
+          <h3 className="mt-4 text-xl font-bold text-[#00583F]">
+            Before Your PRP Session
+          </h3>
+          <ul className="mt-3 space-y-2 text-sm leading-[1.8] text-black">
+            <li><strong>Hydrate Well:</strong> Drink plenty of water for 24 to 48 hours prior to your appointment to make blood collection smooth and optimize plasma yield.</li>
+            <li><strong>Avoid Anti-Inflammatory Medications:</strong> Unless prescribed by a physician, avoid NSAIDs (ibuprofen, aspirin, naproxen) for 3 to 5 days before treatment, as they can blunt platelet activation.</li>
+            <li><strong>Clean Hair &amp; Skin:</strong> Wash your hair on the morning of scalp PRP without applying styling gels, oils, or hair fibers.</li>
+          </ul>
 
-            <div className="overflow-hidden rounded-2xl border border-[#E8DCD0] bg-[#F8F5EF] shadow-xs">
-              <div className="p-5">
-                <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#00583F]">
-                  {data.appointmentSidebar.clinicLabel}
-                </p>
-                <h3 className="mt-1 font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#00583F]">
-                  {data.appointmentSidebar.clinicAddress}
-                </h3>
-                <p className="mt-1 text-xs text-[#263C32]/85">
-                  {data.appointmentSidebar.clinicHours}
-                </p>
-              </div>
+          <h3 className="mt-6 text-xl font-bold text-[#00583F]">
+            After Your PRP Session
+          </h3>
+          <ul className="mt-3 space-y-2 text-sm leading-[1.8] text-black">
+            <li><strong>Wait Before Washing:</strong> Avoid washing your hair or applying harsh cleansers to the face for at least 12 to 24 hours after treatment.</li>
+            <li><strong>Skip Heat &amp; Heavy Sweating:</strong> Avoid intense workouts, saunas, steam rooms, and swimming pools for 24 to 48 hours.</li>
+            <li><strong>Sun Protection:</strong> For facial PRP, apply a gentle broad-spectrum SPF 50 sunscreen starting the next morning and avoid direct midday sun for 3 days.</li>
+            <li><strong>Avoid Harsh Actives:</strong> Pause retinoids, exfoliating acids, and chemical hair dyes for 3 to 5 days post-procedure.</li>
+          </ul>
 
-              <div className="h-60 w-full border-y border-[#E8DCD0] bg-white">
-                <iframe
-                  title={data.appointmentSidebar.mapTitle}
-                  src={data.appointmentSidebar.mapEmbedUrl}
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  className="h-full w-full border-0"
-                />
-              </div>
-
-              <div className="p-4 text-center">
-                <a
-                  href={data.appointmentSidebar.directionsUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#00583F] transition hover:text-[#D6B65C]"
-                >
-                  <span>Open in Google Maps</span>
-                  <span aria-hidden="true">&rarr;</span>
-                </a>
-              </div>
-            </div>
-          </aside>
         </div>
       </section>
 
-      {/* Frequently Asked Questions Section (/image/ganja1.webp) */}
+          {/* Frequently Asked Questions Section (/image/ganja1.webp) */}
       <section
         aria-labelledby="prp-faq-heading"
-        className="w-full border-t border-[#E8DCD0] bg-[#F8F5EF] py-12 sm:py-16"
+        className="w-full  bg-[#D6B65C] py-12 sm:py-16"
       >
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-6 sm:px-8 lg:grid-cols-12 lg:gap-12">
-          <div className="lg:col-span-7">
-            <div className="flex items-center gap-2.5">
-              <span className="inline-block h-[2px] w-8 bg-[#D6B65C]" />
-              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#00583F]">
-                Patient Guidance
-              </p>
-            </div>
+          {/* Left: FAQ Accordion (7 Q) */}
+          <div className="lg:col-span-6">
+           
 
             <h2
               id="prp-faq-heading"
@@ -679,7 +428,7 @@ export default function PrpHairTreatmentPage() {
             </h2>
 
             <div className="mt-6 space-y-3">
-              {data.faqSection.items.map((faq, index) => {
+              {data.faqSection.items.slice(0, 7).map((faq, index) => {
                 const isOpen = openFaqIndex === index;
 
                 return (
@@ -721,13 +470,14 @@ export default function PrpHairTreatmentPage() {
             </div>
           </div>
 
-          <div className="lg:col-span-5">
-            <div className="overflow-hidden rounded-3xl border border-[#E8DCD0] bg-white p-2.5 shadow-sm">
-              <div className="aspect-[4/3] w-full overflow-hidden rounded-2xl bg-[#F8F5EF]">
+          {/* Right: Bigger Image (lg:col-span-6, taller aspect) */}
+          <div className="lg:col-span-6">
+            <div className="overflow-hidden p-3 shadow-md">
+              <div className="aspect-[4/3] w-full overflow-hidden">
                 <img
                   src={data.faqSection.image}
                   alt={data.faqSection.imageAlt}
-                  className="block h-full w-full select-none object-cover object-center"
+                  className="block h-full w-full scale-105 select-none object-cover object-center"
                 />
               </div>
             </div>
@@ -735,11 +485,12 @@ export default function PrpHairTreatmentPage() {
         </div>
       </section>
 
-      {/* Book a Consultation CTA Section (/image/ganja2.webp) */}
-      <section className="w-full border-t border-[#E8DCD0] bg-white py-12 sm:py-16">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-6 sm:px-8 lg:grid-cols-12 lg:gap-12">
+           {/* Book a Consultation CTA Section */}
+      <section className="w-full  bg-[#D6B65C] py-12 sm:py-16">
+        <div className="mx-auto grid max-w-8xl grid-cols-1 items-center gap-8 px-6 sm:px-8 lg:grid-cols-12 lg:gap-12">
+          {/* Left Image */}
           <div className="lg:col-span-6">
-            <div className="overflow-hidden rounded-2xl border border-[#E8DCD0] bg-[#F8F5EF] shadow-xs">
+            <div className="overflow-hidden shadow-xs">
               <div className="aspect-[16/10] w-full overflow-hidden">
                 <img
                   src={data.consultationCtaSection.image}
@@ -750,23 +501,38 @@ export default function PrpHairTreatmentPage() {
             </div>
           </div>
 
+          {/* Right Copy + CTA */}
           <div className="space-y-4 lg:col-span-6">
-            <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl lg:text-[36px]">
-              {data.consultationCtaSection.heading}
+            <h2 className="text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl lg:text-[36px]">
+              Book a Consultation for PRP Treatment
             </h2>
 
-            <div className="space-y-3 text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-              {data.consultationCtaSection.paragraphs.map((para, idx) => (
-                <p key={idx}>{para}</p>
-              ))}
+            <div className="space-y-3 text-sm leading-[1.8] text-[#263C32]">
+              <p>
+                Hair fall does not fix itself. The earlier you act, the better
+                your results.
+              </p>
+              <p>
+                If you are searching for the best PRP treatment, schedule a
+                consultation at La Medix Clinic, Meera Bagh, Paschim Vihar,
+                Delhi-87. A proper scalp evaluation, honest guidance, and a
+                customized plan can make all the difference.
+              </p>
+              <p>
+                Visit the clinic at Meera Bagh, Paschim Vihar, Delhi-87, and
+                take the first step toward stronger, healthier hair.
+              </p>
+              <p>
+                Your hair deserves medical precision, not guesswork.
+              </p>
             </div>
 
             <div className="pt-2">
               <a
-                href={data.consultationCtaSection.ctaHref}
+                href="#schedule-appointment"
                 className="inline-flex items-center gap-2.5 rounded-md border border-[#D6B65C] bg-[#00583F] px-6 py-3 text-xs font-bold tracking-wider text-white transition hover:bg-[#D6B65C] hover:text-[#263C32] sm:text-sm"
               >
-                <span>{data.consultationCtaSection.ctaText}</span>
+                <span>MAKE AN APPOINTMENT</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
@@ -774,7 +540,10 @@ export default function PrpHairTreatmentPage() {
         </div>
       </section>
 
-      <Footer />
+      <GetInTouchSection />
+      <Footer/>
+
+  
     </main>
   );
 }

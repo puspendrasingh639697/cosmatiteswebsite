@@ -2,6 +2,7 @@
 
 import React, { useState, type ChangeEvent, type FormEvent } from "react";
 import chemicalPeelData from "@/app/data/chemical-peel-treatment.json";
+import Footer from "../components/Footer";
 
 interface PeelTypeItem {
   title: string;
@@ -86,66 +87,7 @@ interface ChemicalPeelPageData {
 
 const data = chemicalPeelData as ChemicalPeelPageData;
 
-function Footer() {
-  return (
-    <footer className="w-full border-t border-[#E8DCD0] bg-[#00583F] text-white">
-      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-6 py-10 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:py-12">
-        <div>
-          <h3 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold text-[#D6B65C]">
-            {data.footerSection.brandName}
-          </h3>
-          <p className="mt-2.5 text-xs leading-relaxed text-white/85">
-            {data.footerSection.brandTagline}
-          </p>
-        </div>
 
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.addressTitle}
-          </h4>
-          <address className="mt-2.5 not-italic text-xs leading-relaxed text-white/85">
-            {data.footerSection.addressLines.map((line, idx) => (
-              <span key={idx} className="block">
-                {line}
-              </span>
-            ))}
-          </address>
-        </div>
-
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.phoneTitle}
-          </h4>
-          <a
-            href={data.footerSection.phoneHref}
-            className="mt-2.5 inline-block text-xs font-semibold text-white transition hover:text-[#D6B65C]"
-          >
-            {data.footerSection.phoneDisplay}
-          </a>
-          <p className="mt-1.5 text-[11px] text-white/75">
-            {data.footerSection.hoursNote}
-          </p>
-        </div>
-
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.emailTitle}
-          </h4>
-          <a
-            href={data.footerSection.emailHref}
-            className="mt-2.5 inline-block text-xs font-semibold text-white transition hover:text-[#D6B65C]"
-          >
-            {data.footerSection.emailDisplay}
-          </a>
-        </div>
-      </div>
-
-      <div className="border-t border-white/15 px-6 py-4 text-center text-[11px] text-white/75">
-        {data.footerSection.copyrightText}
-      </div>
-    </footer>
-  );
-}
 
 export default function ChemicalPeelTreatmentPage() {
   const [name, setName] = useState("");
@@ -168,9 +110,9 @@ export default function ChemicalPeelTreatmentPage() {
   };
 
   return (
-    <main className="w-full bg-[#F8F5EF] text-[#263C32] font-[family-name:var(--font-jakarta),sans-serif]">
+    <main className="w-full bg-[#F8F5EF] text-[#263C32]">
       {/* Full-Bleed Overlay Banner (/lip/chemicalpel.png) */}
-      <section className="relative flex min-h-[380px] w-full items-center overflow-hidden border-b border-[#E8DCD0] bg-[#263C32] sm:min-h-[430px] lg:min-h-[470px]">
+      <section className="relative flex min-h-[380px] w-full items-center overflow-hidden border-b border-[#E8DCD0] bg-[#263C32] sm:min-h-[430px] lg:min-h-[570px]">
         <img
           src={data.hero.image}
           alt={data.hero.imageAlt}
@@ -184,12 +126,7 @@ export default function ChemicalPeelTreatmentPage() {
 
         <div className="relative z-10 w-full px-6 py-10 sm:px-10 lg:px-16">
           <div className="max-w-2xl">
-            <div className="flex items-center gap-2.5">
-              <span className="inline-block h-[2px] w-8 bg-[#D6B65C]" />
-              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#D6B65C]">
-                {data.hero.eyebrow}
-              </p>
-            </div>
+            
 
             <h1 className="mt-2.5 font-[family-name:var(--font-cormorant),serif] text-3xl font-bold leading-[1.15] tracking-tight text-white sm:text-4xl lg:text-[44px]">
               {data.hero.titlePrefix}{" "}
@@ -219,305 +156,233 @@ export default function ChemicalPeelTreatmentPage() {
         </div>
       </section>
 
-      {/* Main Content + Appointment Form & Map Sidebar */}
+            {/* Chemical Peel Complete Guide Section */}
       <section
         id="chemical-peel-overview"
         className="w-full scroll-mt-24 bg-white py-10 sm:py-14"
       >
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-start gap-8 px-6 sm:px-8 lg:grid-cols-12 lg:gap-10">
-          {/* Left Content Column */}
-          <div className="space-y-10 lg:col-span-7">
-            {/* Revitalize Your Skin & Types of Chemical Peels */}
-            <article className="space-y-5">
-              <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl lg:text-[34px]">
-                {data.revitalizeSection.heading}
-              </h2>
+        <div className="mx-auto max-w-6xl px-6 text-black sm:px-8">
+          {/* Eyebrow */}
+          <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#00583F]">
+            Clinical Dermatology &amp; Skin Resurfacing
+          </p>
 
-              <div className="space-y-2.5">
-                <h3 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#00583F]">
-                  {data.revitalizeSection.subHeading}
-                </h3>
-                <p className="text-xs leading-[1.8] text-[#263C32] sm:text-sm">
-                  {data.revitalizeSection.description}
-                </p>
-              </div>
-
-              <div className="space-y-3 pt-2">
-                <h3 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#00583F]">
-                  {data.revitalizeSection.typesHeading}
-                </h3>
-
-                <div className="space-y-2.5">
-                  {data.revitalizeSection.types.map((peelType) => (
-                    <div
-                      key={peelType.title}
-                      className="rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] px-4 py-3.5 transition hover:border-[#D6B65C]"
-                    >
-                      <span className="text-xs font-bold text-[#00583F] sm:text-sm">
-                        {peelType.title}:{" "}
-                      </span>
-                      <span className="text-xs font-medium text-[#263C32] sm:text-sm">
-                        {peelType.description}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </article>
-
-            {/* Benefits of Chemical Peels + Post-Treatment Care (/lip/chemicalpel1.webp) */}
-            <article className="grid grid-cols-1 items-center gap-6 border-t border-[#E8DCD0] pt-8 md:grid-cols-12">
-              <div className="md:col-span-5">
-                <div className="overflow-hidden rounded-2xl border border-[#E8DCD0] bg-[#F8F5EF] p-2 shadow-xs">
-                  <div className="aspect-[4/5] w-full overflow-hidden rounded-xl">
-                    <img
-                      src={data.benefitsAndCareSection.image}
-                      alt={data.benefitsAndCareSection.imageAlt}
-                      className="block h-full w-full select-none object-cover object-center"
-                    />
-                  </div>
-                </div>
-              </div>
-
-              <div className="space-y-5 md:col-span-7">
-                <div className="space-y-2.5">
-                  <h2 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold text-[#00583F] sm:text-3xl">
-                    {data.benefitsAndCareSection.benefitsHeading}
-                  </h2>
-
-                  <ol className="space-y-2 text-xs leading-[1.7] text-[#263C32] sm:text-sm">
-                    {data.benefitsAndCareSection.benefits.map((benefit) => (
-                      <li key={benefit.title}>
-                        <span className="font-bold text-[#00583F]">
-                          {benefit.title}:
-                        </span>{" "}
-                        <span>{benefit.description}</span>
-                      </li>
-                    ))}
-                  </ol>
-                </div>
-
-                <div className="space-y-2 border-t border-[#E8DCD0] pt-4">
-                  <h3 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#00583F]">
-                    {data.benefitsAndCareSection.careHeading}
-                  </h3>
-
-                  <ul className="space-y-2 text-xs leading-[1.7] text-[#263C32] sm:text-sm">
-                    {data.benefitsAndCareSection.careBullets.map((bullet) => (
-                      <li key={bullet} className="flex items-start gap-2.5">
-                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#D6B65C]" />
-                        <span>{bullet}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <div className="pt-1">
-                  <a
-                    href={data.benefitsAndCareSection.ctaHref}
-                    className="inline-flex items-center gap-2 rounded-md border border-[#D6B65C] bg-[#00583F] px-5 py-2.5 text-xs font-bold tracking-wider text-white transition hover:bg-[#D6B65C] hover:text-[#263C32] sm:text-sm"
-                  >
-                    <span>{data.benefitsAndCareSection.ctaText}</span>
-                    <span aria-hidden="true">&rarr;</span>
-                  </a>
-                </div>
-              </div>
-            </article>
-          </div>
-
-          {/* Right Sticky Sidebar: Appointment Form + Sector 75 Noida Map */}
-          <aside
-            id="schedule-appointment"
-            className="scroll-mt-24 space-y-6 lg:sticky lg:top-24 lg:col-span-5"
-          >
-            <div className="rounded-2xl border border-[#D6B65C]/60 bg-[#F8F5EF] p-6 shadow-sm sm:p-7">
-              <h2 className="text-center font-[family-name:var(--font-cormorant),serif] text-2xl font-bold text-[#00583F] sm:text-[28px]">
-                {data.appointmentSidebar.formTitle}
-              </h2>
-
-              <form onSubmit={handleSubmit} className="mt-5 space-y-4">
-                <div>
-                  <input
-                    type="text"
-                    required
-                    aria-label={data.appointmentSidebar.namePlaceholder}
-                    placeholder={data.appointmentSidebar.namePlaceholder}
-                    value={name}
-                    onChange={(e: ChangeEvent<HTMLInputElement>) => {
-                      setName(e.target.value);
-                      setSubmitted(false);
-                    }}
-                    className="w-full rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
-                  />
-                </div>
-
-                <div>
-                  <input
-                    type="email"
-                    required
-                    aria-label={data.appointmentSidebar.emailPlaceholder}
-                    placeholder={data.appointmentSidebar.emailPlaceholder}
-                    value={email}
-                    onChange={(e: ChangeEvent<HTMLInputElement>) => {
-                      setEmail(e.target.value);
-                      setSubmitted(false);
-                    }}
-                    className="w-full rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
-                  />
-                </div>
-
-                <div>
-                  <input
-                    type="tel"
-                    required
-                    maxLength={10}
-                    aria-label={data.appointmentSidebar.phonePlaceholder}
-                    placeholder={data.appointmentSidebar.phonePlaceholder}
-                    value={mobile}
-                    onChange={(e: ChangeEvent<HTMLInputElement>) => {
-                      const digitsOnly = e.target.value
-                        .replace(/\D/g, "")
-                        .slice(0, 10);
-                      setMobile(digitsOnly);
-                      setSubmitted(false);
-                    }}
-                    className="w-full rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
-                  />
-                </div>
-
-                <div>
-                  <textarea
-                    rows={4}
-                    aria-label={data.appointmentSidebar.messagePlaceholder}
-                    placeholder={data.appointmentSidebar.messagePlaceholder}
-                    value={message}
-                    onChange={(e: ChangeEvent<HTMLTextAreaElement>) => {
-                      setMessage(e.target.value);
-                      setSubmitted(false);
-                    }}
-                    className="w-full resize-none rounded-lg border border-[#E8DCD0] bg-white px-4 py-3 text-xs text-[#263C32] placeholder:text-[#263C32]/55 outline-none transition focus:border-[#00583F] sm:text-sm"
-                  />
-                </div>
-
-                <button
-                  type="submit"
-                  className="w-full cursor-pointer rounded-lg border border-[#D6B65C] bg-[#00583F] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#D6B65C] hover:text-[#263C32] sm:text-sm"
-                >
-                  {data.appointmentSidebar.submitLabel}
-                </button>
-
-                {submitted && (
-                  <p className="rounded-lg border border-[#00583F]/25 bg-white px-3.5 py-2.5 text-center text-xs font-semibold text-[#00583F]">
-                    {data.appointmentSidebar.successMessage}
-                  </p>
-                )}
-              </form>
-            </div>
-
-            <div className="overflow-hidden rounded-2xl border border-[#E8DCD0] bg-[#F8F5EF] shadow-xs">
-              <div className="p-5">
-                <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#00583F]">
-                  {data.appointmentSidebar.clinicLabel}
-                </p>
-                <h3 className="mt-1 font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#00583F]">
-                  {data.appointmentSidebar.clinicAddress}
-                </h3>
-                <p className="mt-1 text-xs text-[#263C32]/85">
-                  {data.appointmentSidebar.clinicHours}
-                </p>
-              </div>
-
-              <div className="h-60 w-full border-y border-[#E8DCD0] bg-white">
-                <iframe
-                  title={data.appointmentSidebar.mapTitle}
-                  src={data.appointmentSidebar.mapEmbedUrl}
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  className="h-full w-full border-0"
-                />
-              </div>
-
-              <div className="p-4 text-center">
-                <a
-                  href={data.appointmentSidebar.directionsUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#00583F] transition hover:text-[#D6B65C]"
-                >
-                  <span>Open in Google Maps</span>
-                  <span aria-hidden="true">&rarr;</span>
-                </a>
-              </div>
-            </div>
-          </aside>
-        </div>
-      </section>
-
-      {/* Frequently Asked Questions Accordion */}
-      <section
-        aria-labelledby="chemical-peel-faq-heading"
-        className="w-full border-t border-[#E8DCD0] bg-[#F8F5EF] py-12 sm:py-16"
-      >
-        <div className="mx-auto max-w-7xl px-6 sm:px-8">
-          <div className="flex items-center gap-2.5">
-            <span className="inline-block h-[2px] w-8 bg-[#D6B65C]" />
-            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#00583F]">
-              Patient Guidance
-            </p>
-          </div>
-
-          <h2
-            id="chemical-peel-faq-heading"
-            className="mt-2 font-[family-name:var(--font-cormorant),serif] text-3xl font-bold text-[#00583F] sm:text-4xl"
-          >
-            {data.faqSection.heading}
+          <h2 className="mt-2 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Best Chemical Peel Treatment — Renewed Tone, Texture &amp; Clarity
           </h2>
 
-          <div className="mt-6 space-y-3">
-            {data.faqSection.items.map((faq, index) => {
-              const isOpen = openFaqIndex === index;
+          <p className="mt-2 text-sm font-semibold text-[#00583F]">
+            Complete Website Service Guide: Superficial, Medium &amp; Deep Peels for Acne, Hyperpigmentation, Melasma, Fine Lines &amp; Dull Skin
+          </p>
 
-              return (
-                <div
-                  key={faq.question}
-                  className={`rounded-xl border transition-colors ${
-                    isOpen
-                      ? "border-[#D6B65C] bg-white shadow-2xs"
-                      : "border-[#E8DCD0] bg-white/80 hover:border-[#D6B65C]/70"
-                  }`}
-                >
-                  <button
-                    type="button"
-                    onClick={() => handleToggleFaq(index)}
-                    aria-expanded={isOpen}
-                    className="flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left"
-                  >
-                    <span className="text-xs font-bold text-[#00583F] sm:text-sm">
-                      {faq.question}
-                    </span>
-                    <span
-                      aria-hidden="true"
-                      className="text-lg font-bold leading-none text-[#00583F] select-none"
+          <p className="mt-4 text-sm leading-[1.8] text-black">
+            Reveal brighter, smoother, and more even-toned skin through medically
+            supervised Chemical Peel Treatment. By applying a precisely
+            formulated exfoliating solution to the skin, chemical peels dissolve
+            dull surface cells, accelerate healthy epidermal turnover, and
+            stimulate dermal renewal to address pigmentation, congestion, uneven
+            texture, and early photoaging.
+          </p>
+
+          {/* What Is a Chemical Peel */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            What Is a Chemical Peel Treatment?
+          </h2>
+          <p className="mt-4 text-sm leading-[1.8] text-black">
+            A Chemical Peel is a controlled dermatological skin-resurfacing
+            procedure in which a calibrated acid or enzymatic solution is applied
+            to clean skin for a carefully monitored duration. The solution
+            loosens bonds between dead corneocytes on the surface and, depending
+            on its strength and depth, encourages controlled regeneration of
+            fresher, healthier skin layers beneath.
+          </p>
+          <p className="mt-3 text-sm leading-[1.8] text-black">
+            Rather than acting as a harsh &ldquo;burn,&rdquo; modern clinical peels are
+            selected according to skin type, barrier health, and specific
+            concerns—ranging from gentle, zero-downtime glow peels to targeted
+            medium-depth resurfacing peels.
+          </p>
+
+          {/* Peel Depths Table */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Peel Depths: Superficial, Medium &amp; Deep
+          </h2>
+          <div className="mt-4 overflow-x-auto rounded-xl border border-[#E8DCD0]">
+            <table className="w-full border-collapse text-left text-xs sm:text-sm">
+              <thead className="bg-[#F8F5EF] text-[#00583F]">
+                <tr>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Peel Depth</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Target Skin Layer</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Primary Concerns Treated</th>
+                  <th className="border-b border-[#E8DCD0] px-3 py-2.5 font-bold">Recovery &amp; Downtime</th>
+                </tr>
+              </thead>
+              <tbody className="text-black">
+                {[
+                  ["Superficial Peels", "Outer epidermis (stratum corneum & upper epidermis)", "Dullness, mild acne, clogged pores, uneven tone, rough texture.", "Minimal to none; light flaking for 2–4 days; serial sessions recommended."],
+                  ["Medium-Depth Peels", "Full epidermis into upper papillary dermis", "Stubborn hyperpigmentation, melasma (carefully selected), moderate acne marks, fine lines.", "Noticeable redness, darkening, and peeling for 5–7 days; social downtime advised."],
+                  ["Deep Peels", "Deep reticular dermis", "Severe photoaging, deep etched wrinkles, pronounced textural irregularities.", "Extended medical recovery, swelling, and strict post-procedure care; higher risk profile."],
+                ].map(([depth, layer, concerns, downtime], i) => (
+                  <tr key={i} className="border-b border-[#E8DCD0] last:border-b-0 odd:bg-white even:bg-[#F8F5EF]/50">
+                    <td className="px-3 py-2.5 font-semibold text-[#00583F]">{depth}</td>
+                    <td className="px-3 py-2.5">{layer}</td>
+                    <td className="px-3 py-2.5">{concerns}</td>
+                    <td className="px-3 py-2.5">{downtime}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          {/* Common Ingredients */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Common Chemical Peel Ingredients &amp; How They Work
+          </h2>
+          <ul className="mt-4 space-y-2 text-sm leading-[1.8] text-black">
+            <li><strong>Alpha Hydroxy Acids (AHAs — Glycolic, Lactic, Mandelic Acid):</strong> Water-soluble acids that exfoliate surface dead skin cells, improve brightness, and boost hydration (especially lactic and mandelic acids, which are gentler and well suited for sensitive or melanin-rich skin).</li>
+            <li><strong>Beta Hydroxy Acid (BHA — Salicylic Acid):</strong> Oil-soluble acid that penetrates sebum-filled pores to clear blackheads, whiteheads, excess oil, and acne-prone congestion while offering calming anti-inflammatory properties.</li>
+            <li><strong>Trichloroacetic Acid (TCA):</strong> Versatile resurfacing agent used in tailored concentrations to address stubborn discoloration, sun damage, and uneven skin texture.</li>
+            <li><strong>Specialized Pigment-Targeting Blends (e.g., Kojic, Azelaic, Phytic, or Retinoic Blends):</strong> Multi-ingredient clinical formulations designed to regulate excess melanin production and improve blotchy tone safely.</li>
+          </ul>
+
+          {/* Skin Concerns Addressed */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Skin Concerns Addressed by Chemical Peels
+          </h2>
+          <ul className="mt-4 space-y-2 text-sm leading-[1.8] text-black">
+            <li><strong>Hyperpigmentation &amp; Post-Inflammatory Marks:</strong> Helps fade dark spots left behind after acne breakouts, minor injuries, or sun exposure.</li>
+            <li><strong>Melasma &amp; Uneven Complexion:</strong> Supports gradual tone balancing when combined with strict daily sun protection and dermatologist-guided pigment care.</li>
+            <li><strong>Acne &amp; Clogged Pores:</strong> Clears follicular debris, reduces surface oiliness, and refines pore appearance.</li>
+            <li><strong>Fine Lines, Dullness &amp; Rough Texture:</strong> Encourages fresh cell turnover for smoother, softer, more radiant-looking skin.</li>
+            <li><strong>Skin Tone &amp; Melanin Safety:</strong> In melanin-rich skin tones, aggressive or poorly matched peels can trigger post-inflammatory hyperpigmentation (PIH). Proper pre-conditioning, gentle acid selection (such as mandelic, lactic, or low-strength salicylic/blended peels), and diligent sunscreen use are essential.</li>
+          </ul>
+
+          {/* Step-by-Step */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Step-by-Step Procedure &amp; Session Experience
+          </h2>
+          <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm leading-[1.8] text-black">
+            <li><strong>Skin Evaluation &amp; Preparation:</strong> A dermatologist assesses your skin type, sensitivity, active breakouts, and pigment history to choose the right peel formulation and strength.</li>
+            <li><strong>Cleansing &amp; Degreasing:</strong> Makeup, sunscreen, and excess surface sebum are thoroughly cleansed so the peel penetrates evenly.</li>
+            <li><strong>Peel Application &amp; Monitoring:</strong> The solution is applied in measured layers while your provider monitors skin response, tingling, or warmth—and neutralizes or removes it at the exact right endpoint.</li>
+            <li><strong>Soothing &amp; Sun Protection:</strong> Calming recovery care and broad-spectrum sunscreen are applied before you head home.</li>
+          </ol>
+
+          {/* Pre & Post Care */}
+          <h2 className="mt-10 text-2xl font-bold leading-snug text-[#00583F] sm:text-3xl">
+            Pre-Treatment &amp; Post-Treatment Care Guidelines
+          </h2>
+
+          <h3 className="mt-4 text-xl font-bold text-[#00583F]">Before Your Peel</h3>
+          <ul className="mt-3 space-y-2 text-sm leading-[1.8] text-black">
+            <li>Pause strong topical retinoids, exfoliating acids, scrubs, and waxing or threading on the treatment area for 3 to 5 days prior unless instructed otherwise.</li>
+            <li>Avoid unprotected sun exposure and tanning, and inform your doctor about any history of cold sores, recent procedures, or oral/topical medications.</li>
+          </ul>
+
+          <h3 className="mt-6 text-xl font-bold text-[#00583F]">Aftercare Rules</h3>
+          <ul className="mt-3 space-y-2 text-sm leading-[1.8] text-black">
+            <li><strong>Do Not Pick or Peel Flaking Skin:</strong> Let peeling or flaking shed naturally so underlying new skin heals smoothly without dark marks or scarring.</li>
+            <li><strong>Prioritize Gentle Hydration &amp; Sunscreen:</strong> Use a mild cleanser, barrier-repair moisturizer, and broad-spectrum SPF 50 daily; avoid harsh actives, saunas, steam, and heavy sweating until skin fully recovers.</li>
+          </ul>
+
+        
+        </div>
+      </section>
+           {/* Frequently Asked Questions Accordion (10 Q) */}
+      <section
+        aria-labelledby="chemical-peel-faq-heading"
+        className="w-full  bg-[#D6B65C] py-12 sm:py-16"
+      >
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-6 sm:px-8 lg:grid-cols-12 lg:gap-12">
+          {/* Left: Image */}
+          <div className="lg:col-span-5">
+            <div className="overflow-hidden  p-2.5 shadow-sm">
+              <div className="aspect-[4/3] w-full overflow-hidden ">
+                <img
+                  src="/gallery/gallery1.png"
+                  alt="Chemical Peel Treatment at La Medix Clinic"
+                  className="block h-full w-full select-none object-cover object-center"
+                />
+              </div>
+            </div>
+          </div>
+
+          {/* Right: FAQ Accordion (10 Q) */}
+          <div className="lg:col-span-7">
+            
+
+            <h2
+              id="chemical-peel-faq-heading"
+              className="mt-2 text-3xl font-bold text-[#00583F] sm:text-4xl"
+            >
+              Frequently Asked Questions (Patient FAQ)
+            </h2>
+
+            <div className="mt-6 space-y-3">
+              {[
+                ...data.faqSection.items,
+                {
+                  question: "How many chemical peel sessions will I need?",
+                  answer:
+                    "While a single peel can leave skin looking fresher, most concerns like acne congestion, uneven tone, or dark spots respond best to a series of 3 to 6 sessions spaced 2 to 4 weeks apart, depending on peel depth and skin response.",
+                },
+                {
+                  question: "Does a chemical peel hurt?",
+                  answer:
+                    "Superficial and medium peels commonly cause temporary tingling, stinging, or mild warmth during application that subsides quickly once neutralized or removed.",
+                },
+                {
+                  question: "Who should avoid chemical peels?",
+                  answer:
+                    "Chemical peels may be postponed or avoided if you have active skin infections, open wounds, severe eczema/dermatitis flares, recent isotretinoin use (as advised by your dermatologist), pregnancy/breastfeeding for certain active ingredients, or a history of poor scar healing.",
+                },
+              ]
+                .slice(0, 10)
+                .map((faq, index) => {
+                  const isOpen = openFaqIndex === index;
+
+                  return (
+                    <div
+                      key={faq.question}
+                      className={`rounded-sm border transition-colors ${
+                        isOpen
+                          ? "border-[#D6B65C] bg-white shadow-2xs"
+                          : "border-[#E8DCD0] bg-white/80 hover:border-[#D6B65C]/70"
+                      }`}
                     >
-                      {isOpen ? "−" : "+"}
-                    </span>
-                  </button>
+                      <button
+                        type="button"
+                        onClick={() => handleToggleFaq(index)}
+                        aria-expanded={isOpen}
+                        className="flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left"
+                      >
+                        <span className="text-xs font-bold text-[#00583F] sm:text-sm">
+                          {faq.question}
+                        </span>
+                        <span
+                          aria-hidden="true"
+                          className="text-lg font-bold leading-none text-[#00583F] select-none"
+                        >
+                          {isOpen ? "−" : "+"}
+                        </span>
+                      </button>
 
-                  {isOpen && (
-                    <div className="border-t border-[#E8DCD0] px-5 pt-3 pb-4">
-                      <p className="text-xs leading-[1.75] text-[#263C32] sm:text-sm">
-                        {faq.answer}
-                      </p>
+                      {isOpen && (
+                        <div className="border-t border-[#E8DCD0] px-5 pt-3 pb-4">
+                          <p className="text-xs leading-[1.75] text-[#263C32] sm:text-sm">
+                            {faq.answer}
+                          </p>
+                        </div>
+                      )}
                     </div>
-                  )}
-                </div>
-              );
-            })}
+                  );
+                })}
+            </div>
           </div>
         </div>
       </section>
-
-      <Footer />
+      <Footer/>
+      
     </main>
   );
 }
