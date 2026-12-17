@@ -53,10 +53,10 @@ function Footer() {
             </Link>
 
             <p className="max-w-sm text-xs leading-relaxed text-white/85">
-              Sector 75, Noida &amp; Meera Bagh, Paschim Vihar, Delhi-87
+             Address: Sunder Vihar, 14/468, opp. Meera Bagh, Block 14, Sunder Vihar, Paschim Vihar, Delhi, 110087
             </p>
             <p className="text-xs font-medium text-[#D6B65C]">
-              +91 88629 03624
+              088826 64322
             </p>
           </div>
 

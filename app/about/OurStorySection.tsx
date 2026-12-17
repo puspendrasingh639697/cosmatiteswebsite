@@ -23,9 +23,7 @@ export default function OurStorySection() {
 
         {/* RIGHT COLUMN: Top Heading, Story Copy, Address & WhatsApp Contact, Single Book Button */}
         <div className="w-full space-y-4 bg-white px-6 py-10 sm:px-10 md:px-12 lg:px-14 lg:py-12">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#00583F]">
-            La Medix Clinic &bull; Noida &amp; Delhi-87
-          </p>
+        
 
           <h2
             id="our-story-heading"
@@ -38,20 +36,20 @@ export default function OurStorySection() {
 
         <p className="max-w-xl text-sm leading-[1.78] text-black sm:text-base">
   La Medix Clinic was founded with a clear commitment.
-  Everyone deserves safe and attentive aesthetic care.
-  We also believe in thoughtful family health guidance.
-  True confidence begins when you feel comfortable in your skin.
-  Our journey started with a passion for honest clinical care.
-  We focus on natural balance rather than artificial excess.
-  Every visitor is welcomed with warmth, respect, and clarity.
-  We listen carefully before suggesting any skin or hair plan.
-  Modern technology is paired with hygienic clinical standards.
-  Each treatment is tailored to individual comfort and goals.
-  We serve families across Sector 75, Noida with dedication.
-  We also welcome guests at Meera Bagh, Paschim Vihar, Delhi-87.
-  Transparent advice helps you make confident decisions.
-  Personalised care remains at the heart of every visit.
-  At La Medix Clinic, your care always comes first.
+Everyone deserves safe and attentive aesthetic care.
+We also believe in thoughtful family health guidance.
+True confidence begins when you feel comfortable in your skin.
+Our journey started with a passion for honest clinical care.
+We focus on natural balance rather than artificial excess.
+Every visitor is welcomed with warmth, respect, and clarity.
+We listen carefully before suggesting any skin or hair plan.
+Modern technology is paired with hygienic clinical standards.
+Each treatment is tailored to individual comfort and goals.
+We proudly serve families at Sunder Vihar, 14/468, opp. Meera Bagh,
+Block 14, Sunder Vihar, Paschim Vihar, Delhi, 110087.
+Transparent advice helps you make confident decisions.
+Personalised care remains at the heart of every visit.
+At La Medix Clinic, your care always comes first.
 </p>
 
          

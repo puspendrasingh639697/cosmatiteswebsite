@@ -20,9 +20,9 @@ const reviews: ReviewItem[] = [
     timeAgo: "2 years ago",
     rating: 5,
     excerpt:
-      "Visiting La Medix Clinic in Meera Bagh, Paschim Vihar, Delhi-87 for laser hair reduction has been a great experience...",
+      "Visiting La Medix Clinic in Sunder Vihar, Paschim Vihar, Delhi for laser hair reduction has been a great experience...",
     fullReview:
-      "Visiting La Medix Clinic in Meera Bagh, Paschim Vihar, Delhi-87 for laser hair reduction has been a great experience. The clinic maintains high hygiene standards, modern equipment, and clear guidance at every visit.",
+      "Visiting La Medix Clinic in Sunder Vihar, Paschim Vihar, Delhi for laser hair reduction has been a great experience. The clinic maintains high hygiene standards, modern equipment, and clear guidance at every visit.",
   },
   {
     id: 2,
@@ -42,9 +42,9 @@ const reviews: ReviewItem[] = [
     timeAgo: "2 years ago",
     rating: 5,
     excerpt:
-      "Had a very comfortable skin session at La Medix Clinic, Meera Bagh, Delhi-87. Everything felt smooth and well-managed...",
+      "Had a very comfortable skin session at La Medix Clinic, Sunder Vihar, Paschim Vihar, Delhi. Everything felt smooth and well-managed...",
     fullReview:
-      "Had a very comfortable skin session at La Medix Clinic, Meera Bagh, Delhi-87. Everything felt smooth and well-managed from appointment to aftercare, leaving my skin refreshed.",
+      "Had a very comfortable skin session at La Medix Clinic, Sunder Vihar, Paschim Vihar, Delhi. Everything felt smooth and well-managed from appointment to aftercare, leaving my skin refreshed.",
   },
   {
     id: 4,
@@ -53,9 +53,9 @@ const reviews: ReviewItem[] = [
     timeAgo: "1 year ago",
     rating: 5,
     excerpt:
-      "Warm and professional care at La Medix Clinic in Delhi-87. My HydraFacial session was gentle and gave an instant glow...",
+      "Warm and professional care at La Medix Clinic in Paschim Vihar, Delhi. My HydraFacial session was gentle and gave an instant glow...",
     fullReview:
-      "Warm and professional care at La Medix Clinic in Delhi-87. My HydraFacial session was gentle, relaxing, and gave an instant, healthy glow without any irritation.",
+      "Warm and professional care at La Medix Clinic in Paschim Vihar, Delhi. My HydraFacial session was gentle, relaxing, and gave an instant, healthy glow without any irritation.",
   },
 ];
 
@@ -148,7 +148,7 @@ export default function PatientReviewsSlider() {
 
             <p className="mt-1.5 text-xs text-[#374151]">
               Based on{" "}
-              <strong className="font-bold text-[#111827]">106 reviews</strong>
+              <strong className="font-bold text-[#111827]">301 reviews</strong>
             </p>
 
             <img
@@ -160,12 +160,12 @@ export default function PatientReviewsSlider() {
 
           {/* Right 3 Cards + Left/Right Slider Arrows */}
           <div className="relative w-full flex-1">
-            {/* Left Arrow */}
+            {/* Left Arrow — Dark Green */}
             <button
               type="button"
               onClick={handlePrev}
               aria-label="Previous reviews"
-              className="absolute top-1/2 -left-3.5 z-10 hidden h-8 w-8 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-gray-200 bg-white text-[#00583F] shadow-xs transition hover:border-[#00583F] hover:bg-[#00583F] hover:text-white active:scale-95 sm:flex"
+              className="absolute top-1/2 -left-3.5 z-10 hidden h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-[#00583F] bg-[#00583F] text-white shadow-md transition hover:bg-[#D6B65C] hover:text-[#00583F] active:scale-95 sm:flex"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -182,12 +182,12 @@ export default function PatientReviewsSlider() {
               </svg>
             </button>
 
-            {/* Right Arrow */}
+            {/* Right Arrow — Dark Green */}
             <button
               type="button"
               onClick={handleNext}
               aria-label="Next reviews"
-              className="absolute top-1/2 -right-3.5 z-10 hidden h-8 w-8 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-gray-200 bg-white text-[#00583F] shadow-xs transition hover:border-[#00583F] hover:bg-[#00583F] hover:text-white active:scale-95 sm:flex"
+              className="absolute top-1/2 -right-3.5 z-10 hidden h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-[#00583F] bg-[#00583F] text-white shadow-md transition hover:bg-[#D6B65C] hover:text-[#00583F] active:scale-95 sm:flex"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -277,19 +277,19 @@ export default function PatientReviewsSlider() {
               })}
             </div>
 
-            {/* Mobile Prev / Next Buttons */}
+            {/* Mobile Prev / Next Buttons — Dark Green */}
             <div className="mt-4 flex items-center justify-center gap-3 sm:hidden">
               <button
                 type="button"
                 onClick={handlePrev}
-                className="rounded-full border border-gray-300 bg-white px-4 py-1.5 text-xs font-medium text-[#00583F]"
+                className="rounded-full border border-[#00583F] bg-[#00583F] px-4 py-1.5 text-xs font-semibold text-white transition hover:bg-[#D6B65C] hover:text-[#00583F]"
               >
                 &lsaquo; Prev
               </button>
               <button
                 type="button"
                 onClick={handleNext}
-                className="rounded-full border border-gray-300 bg-white px-4 py-1.5 text-xs font-medium text-[#00583F]"
+                className="rounded-full border border-[#00583F] bg-[#00583F] px-4 py-1.5 text-xs font-semibold text-white transition hover:bg-[#D6B65C] hover:text-[#00583F]"
               >
                 Next &rsaquo;
               </button>

@@ -36,7 +36,7 @@ const NAV_LINKS = [
   { label: "About Us", href: "/about" },
   { label: "Hair Transplant", href: "/hair-transplant" },
   { label: "Dimple Creation", href: "/dimple-creation" },
-  { label: "Gallery", href: "/gallery" },
+  
   { label: "Contact Us", href: "/contact-us" },
 ];
 
@@ -57,7 +57,7 @@ export default function Header() {
 {/* Brand Logo */}
 <Link href="/" className="flex shrink-0 items-center">
   <img
-    src="/image/logo.jpg"
+    src="/icons/logo1.jpg"
     alt="Dr. Ritesh Aesthetics Logo"
     className="h-11 w-auto max-w-[190px]  object-contain sm:h-12"
   />
