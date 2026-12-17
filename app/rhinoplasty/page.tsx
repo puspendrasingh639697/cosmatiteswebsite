@@ -97,66 +97,7 @@ interface RhinoplastyPageData {
 
 const data = rhinoplastyData as RhinoplastyPageData;
 
-function Footer() {
-  return (
-    <footer className="w-full border-t border-[#E8DCD0] bg-[#00583F] text-white">
-      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-6 py-10 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:py-12">
-        <div>
-          <h3 className="font-[family-name:var(--font-cormorant),serif] text-2xl font-bold text-[#D6B65C]">
-            {data.footerSection.brandName}
-          </h3>
-          <p className="mt-2.5 text-xs leading-relaxed text-white/85">
-            {data.footerSection.brandTagline}
-          </p>
-        </div>
 
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.addressTitle}
-          </h4>
-          <address className="mt-2.5 not-italic text-xs leading-relaxed text-white/85">
-            {data.footerSection.addressLines.map((line, idx) => (
-              <span key={idx} className="block">
-                {line}
-              </span>
-            ))}
-          </address>
-        </div>
-
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.phoneTitle}
-          </h4>
-          <a
-            href={data.footerSection.phoneHref}
-            className="mt-2.5 inline-block text-xs font-semibold text-white transition hover:text-[#D6B65C]"
-          >
-            {data.footerSection.phoneDisplay}
-          </a>
-          <p className="mt-1.5 text-[11px] text-white/75">
-            {data.footerSection.hoursNote}
-          </p>
-        </div>
-
-        <div>
-          <h4 className="font-[family-name:var(--font-cormorant),serif] text-xl font-bold text-[#D6B65C]">
-            {data.footerSection.emailTitle}
-          </h4>
-          <a
-            href={data.footerSection.emailHref}
-            className="mt-2.5 inline-block text-xs font-semibold text-white transition hover:text-[#D6B65C]"
-          >
-            {data.footerSection.emailDisplay}
-          </a>
-        </div>
-      </div>
-
-      <div className="border-t border-white/15 px-6 py-4 text-center text-[11px] text-white/75">
-        {data.footerSection.copyrightText}
-      </div>
-    </footer>
-  );
-}
 
 export default function RhinoplastyPage() {
   const [name, setName] = useState("");
@@ -544,7 +485,7 @@ export default function RhinoplastyPage() {
         </div>
       </section>
 
-      <Footer />
+    
     </main>
   );
 }

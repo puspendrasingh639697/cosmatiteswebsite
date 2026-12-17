@@ -1,15 +1,15 @@
 {
-  "hero": {
-    "eyebrow": "Lip Aesthetics & Contouring • Dr. Ritesh Aesthetics",
+    "hero": {
+    "eyebrow": "Lip Aesthetics • La Medix Clinic",
     "titlePrefix": "Lip Augmentation and",
     "titleHighlight": "Reduction",
-    "subtitle": "Personalized lip enhancement and reduction solutions at Dr. Ritesh Aesthetics—designed to create a fuller, more youthful appearance or a balanced, natural lip profile.",
+    "subtitle": "Personalized lip enhancement and reduction solutions at La Medix Clinic, Meera Bagh, Paschim Vihar, Delhi-87—designed to create a fuller, more youthful appearance or a balanced, natural lip profile.",
     "primaryCtaText": "Book Appointment",
     "primaryCtaHref": "#schedule-appointment",
     "secondaryCtaText": "Explore Details",
     "secondaryCtaHref": "#lip-overview",
-    "image": "/lip/threadlift3.png",
-    "imageAlt": "Lip Augmentation and Reduction treatment at Dr. Ritesh Aesthetics"
+    "image": "/skincare/lipkallo.png",
+    "imageAlt": "Lip Augmentation and Reduction treatment at La Medix Clinic, Paschim Vihar, Delhi"
   },
   "overviewSection": {
     "heading": "Lip Augmentation and Reduction",
