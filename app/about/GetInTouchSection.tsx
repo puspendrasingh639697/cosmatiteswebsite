@@ -32,10 +32,10 @@
 //                   Address
 //                 </p>
 //                 <p className="mt-0.5 leading-relaxed">
-//                   Meera Bagh, Paschim Vihar, Delhi-87
+//                   Meera Bagh, Paschim Vihar, Delhi
 //                 </p>
 //                 <p className="leading-relaxed">
-//                   Spectrum Metro Mall, Sector 75, Noida
+//                   Spectrum Metro Mall, 
 //                 </p>
 //               </div>
 

@@ -52,7 +52,7 @@
 //               <p className="max-w-xl text-xs leading-relaxed text-white/90 sm:text-sm md:text-[15px]">
 //                 Permanent, natural-looking Sapphire FUE, Direct Hair
 //                 Implantation (DHI), and GFC follicular growth care at La Medix
-//                 Clinic across Sector 75, Noida and Meera Bagh, Paschim Vihar,
+//                 Clinic across Sector 75,  Delhi  and Meera Bagh, Paschim Vihar,
 //                 Delhi-87.
 //               </p>
 

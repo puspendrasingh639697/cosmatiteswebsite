@@ -1,9 +1,9 @@
 {
   "hero": {
-    "eyebrow": "Non-Invasive Skin Rejuvenation • Noida",
+    "eyebrow": "Non-Invasive Skin Rejuvenation •  Delhi ",
     "titlePrefix": "Hydrafacial Treatment in",
-    "titleHighlight": "Noida",
-    "subtitle": "Achieve Glowing, Healthy Skin with Hydrafacial in Noida — a multi-step, non-invasive treatment designed to cleanse, exfoliate, extract impurities, and hydrate all skin types with zero downtime.",
+    "titleHighlight": " Delhi ",
+    "subtitle": "Achieve Glowing, Healthy Skin with Hydrafacial in  Delhi — a multi-step, non-invasive treatment designed to cleanse, exfoliate, extract impurities, and hydrate all skin types with zero downtime.",
     "primaryCtaText": "Book Appointment",
     "primaryCtaHref": "#schedule-appointment",
     "secondaryCtaText": "Explore Details",
@@ -11,7 +11,7 @@
     "showImage": false
   },
   "overviewSection": {
-    "heading": "Achieve Glowing, Healthy Skin with Hydrafacial in Noida",
+    "heading": "Achieve Glowing, Healthy Skin with Hydrafacial in  Delhi ",
     "subHeading": "Achieve Glowing, Healthy Skin with Hydrafacial",
     "description": "Your skin goes through a lot every day, from environmental pollutants to the effects of aging. A Hydrafacial at  Aesthetics is a multi-step, non-invasive skin treatment designed to cleanse, exfoliate, and hydrate your skin, leaving it rejuvenated and refreshed. This treatment is suitable for all skin types and addresses a range of concerns, including fine lines, acne, and dullness.",
     "howItWorksHeading": "How Hydrafacial Works",
@@ -37,7 +37,7 @@
   },
   "suitableAndCareSection": {
     "image": "/skincare/hydrafacial.webp",
-    "imageAlt": "Hydrafacial treatment session in Noida at Aesthetics",
+    "imageAlt": "Hydrafacial treatment session in  Delhi  at Aesthetics",
     "suitableHeading": "Who Is Hydrafacial Suitable For?",
     "suitableDescription": "Hydrafacial is ideal for anyone looking to enhance their skin's appearance without undergoing more invasive procedures. It's especially beneficial for those dealing with acne, pimples, fine lines, enlarged pores, or dull skin.",
     "recoveryHeading": "Recovery and Aftercare:",
@@ -74,11 +74,11 @@
     "submitLabel": "Submit",
     "successMessage": "Thank you! Your appointment request has been recorded.",
     "clinicLabel": "Clinic Location",
-    "clinicAddress": "Dr. Ritesh Aesthetics, Spectrum Metro Mall, Sector 75, Noida",
-    "clinicHours": "Non-Invasive Hydrafacial & Skin Rejuvenation • Noida",
-    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75 Noida Map",
-    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+Noida,+Uttar+Pradesh&output=embed",
-    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+Noida"
+    "clinicAddress": "Dr. Ritesh Aesthetics, Spectrum Metro Mall, Sector 75,  Delhi ",
+    "clinicHours": "Non-Invasive Hydrafacial & Skin Rejuvenation •  Delhi ",
+    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75  Delhi  Map",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+ Delhi ,+Uttar+Pradesh&output=embed",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+ Delhi "
   },
   "faqSection": {
     "heading": "Frequently Asked Questions",
@@ -100,11 +100,11 @@
   },
   "footerSection": {
     "brandName": "Dr. Ritesh Aesthetics",
-    "brandTagline": "Spectrum Metro Mall, Sector 75, Noida • Multi-step Hydrafacial & personalized skin care.",
+    "brandTagline": "Spectrum Metro Mall, Sector 75,  Delhi  • Multi-step Hydrafacial & personalized skin care.",
     "addressTitle": "Address",
     "addressLines": [
       "Spectrum Metro Mall,",
-      "Sector 75, Noida,",
+      "Sector 75,  Delhi ,",
       "Uttar Pradesh"
     ],
     "phoneTitle": "Phone",

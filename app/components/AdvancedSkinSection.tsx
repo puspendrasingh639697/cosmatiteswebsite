@@ -28,7 +28,7 @@ export default function AdvancedSkinSection() {
           <div className="mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12">
             <div className="max-w-[340px] space-y-3 sm:max-w-[420px] sm:space-y-4 lg:max-w-[470px]">
               <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#00583F]">
-                La Medix • Noida
+                La Medix • Delhi 
               </p>
 
               <h2 className="font-[family-name:var(--font-cormorant),serif] text-3xl font-semibold leading-[1.15] text-[#00583F] sm:text-4xl lg:text-[42px]">

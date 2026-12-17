@@ -585,7 +585,7 @@ export default function GfcTreatmentPage() {
                 regrowth.
               </p>
               <p>
-                At La Medix Clinic, Meera Bagh, Paschim Vihar, Delhi-87, your
+                At La Medix Clinic, Meera Bagh, Paschim Vihar, Delhi, your
                 treatment begins with a personalized consultation to assess your
                 scalp and hair condition.
               </p>

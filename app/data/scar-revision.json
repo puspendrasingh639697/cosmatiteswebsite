@@ -1,8 +1,8 @@
 {
   "hero": {
-    "eyebrow": "Scar Care & Skin Texture • Noida",
+    "eyebrow": "Scar Care & Skin Texture •  Delhi ",
     "titlePrefix": "Scar Revision in",
-    "titleHighlight": "Noida",
+    "titleHighlight": " Delhi ",
     "subtitle": "Transform Scars into Smooth, Even-Toned Skin — tailored cosmetic and revision care at  Aesthetics to minimize scar visibility and enhance skin texture and tone.",
     "primaryCtaText": "Book Appointment",
     "primaryCtaHref": "#schedule-appointment",
@@ -114,11 +114,11 @@
     "submitLabel": "Submit",
     "successMessage": "Thank you! Your appointment request has been recorded.",
     "clinicLabel": "Clinic Location",
-    "clinicAddress": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75, Noida",
-    "clinicHours": "Scar Revision & Skin Texture Consultations • Noida",
-    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75 Noida Map",
-    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+Noida,+Uttar+Pradesh&output=embed",
-    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+Noida"
+    "clinicAddress": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75,  Delhi ",
+    "clinicHours": "Scar Revision & Skin Texture Consultations •  Delhi ",
+    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75  Delhi  Map",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+ Delhi ,+Uttar+Pradesh&output=embed",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+ Delhi "
   },
   "faqSection": {
     "heading": "FAQs about Scar Revision",
@@ -136,12 +136,12 @@
   },
   "footerSection": {
     "brandName": "Dr. Ritesh Aesthetics",
-    "brandTagline": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75, Noida.",
+    "brandTagline": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75,  Delhi .",
     "addressTitle": "Address",
     "addressLines": [
       "Shop No C-23, C-Tower, 5th",
       "Floor, Spectrum Metro Mall,",
-      "Sector 75, Noida"
+      "Sector 75,  Delhi "
     ],
     "phoneTitle": "Phone",
     "phoneDisplay": "+91 9999236389",

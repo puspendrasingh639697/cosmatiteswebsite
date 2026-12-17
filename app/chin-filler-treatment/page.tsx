@@ -560,7 +560,7 @@ export default function ChinFillerTreatmentPage() {
                 treatment designed around your natural facial structure.
               </p>
               <p>
-                Conveniently located at Meera Bagh, Paschim Vihar, Delhi-87,
+                Conveniently located at Meera Bagh, Paschim Vihar, Delhi,
                 our clinic is open 7 days a week to accommodate your schedule.
               </p>
               <p>

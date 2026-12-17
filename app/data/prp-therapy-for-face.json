@@ -1,8 +1,8 @@
 {
   "hero": {
-    "eyebrow": "Platelet-Rich Plasma & Skin Repair • Noida",
+    "eyebrow": "Platelet-Rich Plasma & Skin Repair •  Delhi ",
     "titlePrefix": "PRP Therapy for Face in",
-    "titleHighlight": "Noida",
+    "titleHighlight": " Delhi ",
     "subtitle": "Natural Skin Rejuvenation with PRP (Skin Repair) Therapy — stimulating collagen production with your own platelet-rich plasma for smoother, firmer, and more youthful-looking skin.",
     "primaryCtaText": "Book Appointment",
     "primaryCtaHref": "#schedule-appointment",
@@ -38,7 +38,7 @@
   },
   "resultsAndCareSection": {
     "image": "/lip/ppt.webp",
-    "imageAlt": "PRP Therapy for Face facial rejuvenation treatment in Noida at Aesthetics",
+    "imageAlt": "PRP Therapy for Face facial rejuvenation treatment in  Delhi  at Aesthetics",
     "resultsHeading": "Results :",
     "resultsDescription": "Skin Repair Treatment results gradually appear as your skin responds to the therapy. Most patients see firmer, smoother, and more youthful skin within a few weeks. The full effects typically last 12 to 18 months, and follow-up sessions can be scheduled to maintain and enhance results.",
     "recoveryHeading": "Recovery and Aftercare",
@@ -57,11 +57,11 @@
     "submitLabel": "Submit",
     "successMessage": "Thank you! Your appointment request has been recorded.",
     "clinicLabel": "Clinic Location",
-    "clinicAddress": "Dr. Ritesh Aesthetics, Spectrum Metro Mall, Sector 75, Noida",
-    "clinicHours": "PRP Skin Repair & Rejuvenation • Noida",
-    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75 Noida Map",
-    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+Noida,+Uttar+Pradesh&output=embed",
-    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+Noida"
+    "clinicAddress": "Dr. Ritesh Aesthetics, Spectrum Metro Mall, Sector 75,  Delhi ",
+    "clinicHours": "PRP Skin Repair & Rejuvenation •  Delhi ",
+    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75  Delhi  Map",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+ Delhi ,+Uttar+Pradesh&output=embed",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+ Delhi "
   },
   "faqSection": {
     "heading": "Frequently Asked Questions",
@@ -91,11 +91,11 @@
   },
   "footerSection": {
     "brandName": "Dr. Ritesh Aesthetics",
-    "brandTagline": "Spectrum Metro Mall, Sector 75, Noida • Natural PRP Skin Repair & Facial Rejuvenation.",
+    "brandTagline": "Spectrum Metro Mall, Sector 75,  Delhi  • Natural PRP Skin Repair & Facial Rejuvenation.",
     "addressTitle": "Address",
     "addressLines": [
       "Spectrum Metro Mall,",
-      "Sector 75, Noida,",
+      "Sector 75,  Delhi ,",
       "Uttar Pradesh"
     ],
     "phoneTitle": "Phone",

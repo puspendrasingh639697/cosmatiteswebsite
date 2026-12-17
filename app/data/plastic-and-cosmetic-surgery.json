@@ -1,9 +1,9 @@
 {
   "hero": {
-    "eyebrow": "Cosmetic & Reconstructive Care • Noida",
+    "eyebrow": "Cosmetic & Reconstructive Care •  Delhi ",
     "titlePrefix": "Plastic and Cosmetic",
     "titleHighlight": "Surgery",
-    "subtitle": "Trusted Plastic and Cosmetic Surgery in Noida for Natural-Looking Results — safe, tailored aesthetic and reconstructive care at Aesthetics.",
+    "subtitle": "Trusted Plastic and Cosmetic Surgery in  Delhi  for Natural-Looking Results — safe, tailored aesthetic and reconstructive care at Aesthetics.",
     "primaryCtaText": "Book Appointment",
     "primaryCtaHref": "#schedule-appointment",
     "secondaryCtaText": "Explore Services",
@@ -11,7 +11,7 @@
     "showImage": false
   },
   "overviewSection": {
-    "heading": "Trusted Plastic and Cosmetic Surgery in Noida for Natural-Looking Results",
+    "heading": "Trusted Plastic and Cosmetic Surgery in  Delhi  for Natural-Looking Results",
     "subHeading": "Transform Your Appearance and Enhance Your Confidence",
     "description": "At Aesthetics, we specialize in a wide range of cosmetic and reconstructive procedures designed to enhance your natural beauty, boost your confidence, and help you feel more comfortable in your own skin. Whether you’re considering treatments for aesthetic enhancement or reconstructive purposes, our experienced team is committed to delivering outstanding results with safety and precision.",
     "servicesHeading": "Our Services Include:",
@@ -128,7 +128,7 @@
   },
   "recoverySection": {
     "image": "/lip/plastic.webp",
-    "imageAlt": "Facial aesthetic planning and recovery care at Aesthetics in Noida",
+    "imageAlt": "Facial aesthetic planning and recovery care at Aesthetics in  Delhi ",
     "heading": "Recovery and Aftercare :",
     "description": "Recovery times vary depending on the procedure, and our team will provide you with specific instructions to ensure optimal healing. This may include:",
     "bullets": [
@@ -150,11 +150,11 @@
     "submitLabel": "Submit",
     "successMessage": "Thank you! Your appointment request has been recorded.",
     "clinicLabel": "Clinic Location",
-    "clinicAddress": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75, Noida",
-    "clinicHours": "Cosmetic & Reconstructive Consultations • Noida",
-    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75 Noida Map",
-    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+Noida,+Uttar+Pradesh&output=embed",
-    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+Noida"
+    "clinicAddress": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75,  Delhi ",
+    "clinicHours": "Cosmetic & Reconstructive Consultations •  Delhi ",
+    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75  Delhi  Map",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+ Delhi ,+Uttar+Pradesh&output=embed",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+ Delhi "
   },
   "faqSection": {
     "heading": "Frequently Asked Questions",
@@ -180,12 +180,12 @@
   },
   "footerSection": {
     "brandName": "Dr. Ritesh Aesthetics",
-    "brandTagline": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75, Noida.",
+    "brandTagline": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75,  Delhi .",
     "addressTitle": "Address",
     "addressLines": [
       "Shop No C-23, C-Tower, 5th",
       "Floor, Spectrum Metro Mall,",
-      "Sector 75, Noida"
+      "Sector 75,  Delhi "
     ],
     "phoneTitle": "Phone",
     "phoneDisplay": "+91 9999236389",

@@ -193,7 +193,7 @@ export default function LipEnhancementTreatmentPage() {
             {/* Left: Paragraphs */}
             <div className="space-y-4 lg:col-span-6">
               <p className="text-sm leading-[1.8] text-[#263C32]">
-                Lip Enhancement Treatment in Noida refers to cosmetic procedures designed to improve the shape, volume, symmetry, and definition of the lips. Most commonly, this involves a lip filler treatment using hyaluronic acid-based fillers.
+                Lip Enhancement Treatment in  Delhi  refers to cosmetic procedures designed to improve the shape, volume, symmetry, and definition of the lips. Most commonly, this involves a lip filler treatment using hyaluronic acid-based fillers.
               </p>
 
               <p className="text-sm leading-[1.8] text-[#263C32]">
@@ -201,7 +201,7 @@ export default function LipEnhancementTreatmentPage() {
               </p>
 
               <p className="text-sm leading-[1.8] text-[#263C32]">
-                In simple terms, lip enhancement is not about making lips bigger. It’s about improving proportion and balance. A well-done lip enhancement treatment in Noida should look natural and complement your facial features, not overpower them.
+                In simple terms, lip enhancement is not about making lips bigger. It’s about improving proportion and balance. A well-done lip enhancement treatment in  Delhi  should look natural and complement your facial features, not overpower them.
               </p>
 
               <p className="text-sm leading-[1.8] text-[#263C32]">
@@ -209,7 +209,7 @@ export default function LipEnhancementTreatmentPage() {
               </p>
 
               <p className="text-sm leading-[1.8] text-[#263C32]">
-                If you’re considering Lip Enhancement Treatment in Noida, this guide will walk you through everything you need to know from someone who works with faces every day. At La Medix Clinic, we combine expert assessment with safe, US FDA-approved fillers for natural-looking results with minimal downtime.
+                If you’re considering Lip Enhancement Treatment in  Delhi , this guide will walk you through everything you need to know from someone who works with faces every day. At La Medix Clinic, we combine expert assessment with safe, US FDA-approved fillers for natural-looking results with minimal downtime.
               </p>
             </div>
 

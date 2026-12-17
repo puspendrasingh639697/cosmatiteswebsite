@@ -1,8 +1,8 @@
 {
   "hero": {
-    "eyebrow": "Nasal Aesthetics & Functional Care • Noida",
+    "eyebrow": "Nasal Aesthetics & Functional Care •  Delhi ",
     "titlePrefix": "Rhinoplasty in",
-    "titleHighlight": "Noida",
+    "titleHighlight": " Delhi ",
     "subtitle": "Transform Your Profile with Expert Rhinoplasty — surgical reshaping designed to enhance both appearance and nasal function with natural-looking results at  Aesthetics.",
     "primaryCtaText": "Book Appointment",
     "primaryCtaHref": "#schedule-appointment",
@@ -61,7 +61,7 @@
   },
   "recoveryAndBenefitsSection": {
     "image": "/lip/ppr.webp",
-    "imageAlt": "Rhinoplasty assessment and recovery care at  Aesthetics in Noida",
+    "imageAlt": "Rhinoplasty assessment and recovery care at  Aesthetics in  Delhi ",
     "recoveryHeading": "Recovery and Aftercare",
     "recoveryDescription": "Recovery from rhinoplasty typically takes a few weeks. Initial swelling and bruising may occur, and our team will provide specific instructions for managing discomfort, avoiding certain activities, and attending follow-up appointments to monitor healing.",
     "ctaText": "MAKE AN APPOINTMENT",
@@ -94,11 +94,11 @@
     "submitLabel": "Submit",
     "successMessage": "Thank you! Your appointment request has been recorded.",
     "clinicLabel": "Clinic Location",
-    "clinicAddress": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75, Noida",
-    "clinicHours": "Rhinoplasty & Nasal Consultations • Noida",
-    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75 Noida Map",
-    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+Noida,+Uttar+Pradesh&output=embed",
-    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+Noida"
+    "clinicAddress": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75,  Delhi ",
+    "clinicHours": "Rhinoplasty & Nasal Consultations •  Delhi ",
+    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75  Delhi  Map",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+ Delhi ,+Uttar+Pradesh&output=embed",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+ Delhi "
   },
   "faqSection": {
     "heading": "FAQs about Rhinoplasty",
@@ -120,12 +120,12 @@
   },
   "footerSection": {
     "brandName": "Dr. Ritesh Aesthetics",
-    "brandTagline": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75, Noida.",
+    "brandTagline": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75,  Delhi .",
     "addressTitle": "Address",
     "addressLines": [
       "Shop No C-23, C-Tower, 5th",
       "Floor, Spectrum Metro Mall,",
-      "Sector 75, Noida"
+      "Sector 75,  Delhi "
     ],
     "phoneTitle": "Phone",
     "phoneDisplay": "+91 9999236389",

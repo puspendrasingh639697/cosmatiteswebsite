@@ -23,7 +23,7 @@ export default function TreatmentsShowcase() {
             </h2>
             <div className="mx-auto mt-3 h-[2px] w-16 rounded-full bg-[#D6B65C]" />
             <p className="mt-4 font-[family-name:var(--font-jakarta),sans-serif] text-[13px] leading-[1.78] text-white sm:text-[14px] md:text-[15px]">
-              La Medix in Noida provides a variety of modern aesthetic treatments
+              La Medix in  Delhi  provides a variety of modern aesthetic treatments
               such as Botox, dermal fillers, lip fillers, and laser hair
               reduction. These treatments address anti-aging, body contouring, and
               a variety of skincare concerns. Whether you wish to look refreshed or

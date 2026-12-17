@@ -482,7 +482,7 @@ export default function ToxTreatmentForFacePage() {
                 care, it&apos;s time to visit La Medix Clinic.
               </p>
               <p>
-                We are located at Meera Bagh, Paschim Vihar, Delhi-87, offering
+                We are located at Meera Bagh, Paschim Vihar, Delhi, offering
                 convenient access and a professional clinical environment.
                 Whether you&apos;re exploring options or ready to begin treatment,
                 our team will guide you honestly and transparently.

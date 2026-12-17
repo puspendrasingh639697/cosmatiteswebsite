@@ -519,7 +519,7 @@ export default function PrpHairTreatmentPage() {
                 customized plan can make all the difference.
               </p>
               <p>
-                Visit the clinic at Meera Bagh, Paschim Vihar, Delhi-87, and
+                Visit the clinic at Meera Bagh, Paschim Vihar, Delhi, and
                 take the first step toward stronger, healthier hair.
               </p>
               <p>

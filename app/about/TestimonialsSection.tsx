@@ -48,7 +48,7 @@ const TESTIMONIALS: TestimonialItem[] = [
   {
     id: "priya-v",
     quote: "Very hygienic clinic and honest guidance without any pressure.",
-    author: "Priya V., Noida",
+    author: "Priya V.,  Delhi ",
     treatment: "Chemical Peel & Brightening",
     image:
       "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80",

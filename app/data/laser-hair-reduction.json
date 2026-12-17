@@ -1,9 +1,9 @@
 {
   "hero": {
-    "eyebrow": "Long-Term Hair Reduction • Noida",
+    "eyebrow": "Long-Term Hair Reduction •  Delhi ",
     "titlePrefix": "Laser Hair Reduction in",
-    "titleHighlight": "Noida",
-    "subtitle": "Get Smooth, Hair-Free Skin with Laser Hair Reduction in Noida — targeting hair follicles with precision while keeping surrounding skin unharmed.",
+    "titleHighlight": " Delhi ",
+    "subtitle": "Get Smooth, Hair-Free Skin with Laser Hair Reduction in  Delhi  — targeting hair follicles with precision while keeping surrounding skin unharmed.",
     "primaryCtaText": "Book Appointment",
     "primaryCtaHref": "#schedule-appointment",
     "secondaryCtaText": "Explore Details",
@@ -11,7 +11,7 @@
     "showImage": false
   },
   "overviewSection": {
-    "heading": "Get Smooth, Hair-Free Skin with Laser Hair Reduction in Noida",
+    "heading": "Get Smooth, Hair-Free Skin with Laser Hair Reduction in  Delhi ",
     "smoothHeading": "Smooth, Hair-Free Skin",
     "smoothDescription": "Tired of constant waxing or shaving? Our laser hair reduction treatments offer a long-term solution for unwanted hair, providing smooth and irritation-free skin.",
     "howItWorksHeading": "How It Works",
@@ -34,7 +34,7 @@
   },
   "benefitsAndAftercareSection": {
     "image": "/lip/Laserhier.webp",
-    "imageAlt": "Laser Hair Reduction treatment session in Noida at Aesthetics",
+    "imageAlt": "Laser Hair Reduction treatment session in  Delhi  at Aesthetics",
     "benefitsHeading": "Benefits of Laser Hair Reduction",
     "benefits": [
       {
@@ -67,11 +67,11 @@
     "submitLabel": "Submit",
     "successMessage": "Thank you! Your appointment request has been recorded.",
     "clinicLabel": "Clinic Location",
-    "clinicAddress": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75, Noida",
-    "clinicHours": "Precision Laser Hair Reduction • Sector 75, Noida",
-    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75 Noida Map",
-    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+Noida,+Uttar+Pradesh&output=embed",
-    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+Noida"
+    "clinicAddress": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75,  Delhi ",
+    "clinicHours": "Precision Laser Hair Reduction • Sector 75,  Delhi ",
+    "mapTitle": "Dr. Ritesh Aesthetics Spectrum Metro Mall Sector 75  Delhi  Map",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Spectrum+Metro+Mall,+Sector+75,+ Delhi ,+Uttar+Pradesh&output=embed",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spectrum+Metro+Mall+Sector+75+ Delhi "
   },
   "faqSection": {
     "heading": "Frequently Asked Questions",
@@ -93,12 +93,12 @@
   },
   "footerSection": {
     "brandName": "Dr. Ritesh Aesthetics",
-    "brandTagline": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75, Noida.",
+    "brandTagline": "Shop No C-23, C-Tower, 5th Floor, Spectrum Metro Mall, Sector 75,  Delhi .",
     "addressTitle": "Address",
     "addressLines": [
       "Shop No C-23, C-Tower, 5th",
       "Floor, Spectrum Metro Mall,",
-      "Sector 75, Noida"
+      "Sector 75,  Delhi "
     ],
     "phoneTitle": "Phone",
     "phoneDisplay": "+91 9999236389",

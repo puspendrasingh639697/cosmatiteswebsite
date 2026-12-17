@@ -41,7 +41,7 @@ export default function DimpleCreationPage() {
         <div className="relative z-10 mx-auto flex min-h-[540px] max-w-7xl flex-col justify-center px-6 py-12 sm:min-h-[620px] sm:px-10 lg:px-8">
           <div className="max-w-2xl space-y-4 sm:space-y-5">
             <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#D6B65C]">
-              La Medix Clinic &bull; Noida &amp; Delhi-87
+              La Medix Clinic &bull;  Delhi  &amp; Delhi-87
             </p>
 
             <h1

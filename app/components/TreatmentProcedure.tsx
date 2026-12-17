@@ -48,7 +48,7 @@ export default function TreatmentProcedure() {
           </h2>
           <div className="mx-auto mt-2.5 h-[2px] w-16 rounded-full bg-[#D6B65C]" />
           <p className="mt-3 text-[13px] leading-[1.65] text-[#263C32] sm:text-[14px]">
-            Meera Bagh, Paschim Vihar, Delhi-87  La Medix delivers
+            Meera Bagh, Paschim Vihar, Delhi La Medix delivers
             personalized skin, hair, and aesthetic care through a transparent
             three-step clinical process:
           </p>

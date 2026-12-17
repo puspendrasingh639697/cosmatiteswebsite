@@ -568,7 +568,7 @@ export default function FaceliftSurgeryPage() {
                 professional evaluation.
               </p>
               <p>
-                La Medix Clinic, Meera Bagh, Paschim Vihar, Delhi-87 offers
+                La Medix Clinic, Meera Bagh, Paschim Vihar, Delhi offers
                 comprehensive consultation, personalized treatment planning,
                 and safe aesthetic procedures in a modern environment.
               </p>
