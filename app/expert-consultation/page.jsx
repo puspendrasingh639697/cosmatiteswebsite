@@ -5,6 +5,7 @@ import Link from "next/link";
 import FacialMappingSection from "./FacialMappingSection";
 import SpecialistTracksSection from "./SpecialistTracksSection";
 import ConsultationProtocolSection from "./ConsultationProtocolSection";
+import GetInTouchSection from '../about/GetInTouchSection'
 import Footer from "../components/Footer";
 
 export default function ExpertConsultationPage() {
@@ -66,6 +67,11 @@ export default function ExpertConsultationPage() {
       <FacialMappingSection />
       <SpecialistTracksSection />
       <GetInTouchSection />
+
+
+
+
+      
       {/* <ConsultationProtocolSection /> */}
 
 

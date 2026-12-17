@@ -6,7 +6,9 @@ export default function ConciergeStudioSection() {
   const [fullName, setFullName] = useState("");
   const [phone, setPhone] = useState("");
   const [email, setEmail] = useState("");
-  const [location, setLocation] = useState("Meera Bagh, Paschim Vihar, Delhi-87");
+  const [location, setLocation] = useState(
+    "Sunder Vihar, 14/468, opp. Meera Bagh, Block 14, Sunder Vihar, Paschim Vihar, Delhi, 110087"
+  );
   const [treatment, setTreatment] = useState("General Inquiry");
   const [preferredDate, setPreferredDate] = useState("");
   const [timeWindow, setTimeWindow] = useState("10:30 AM – 12:30 PM");
@@ -60,7 +62,7 @@ export default function ConciergeStudioSection() {
                   setPhone(e.target.value);
                   setSubmitted(false);
                 }}
-                placeholder="+91 88629 03624"
+                placeholder="088826 64322"
                 className="w-full rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] px-4 py-2.5 text-sm text-black placeholder-black/50 focus:border-[#00583F] focus:outline-none"
               />
             </div>

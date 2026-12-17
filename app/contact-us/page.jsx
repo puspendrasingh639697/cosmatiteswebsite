@@ -1,4 +1,4 @@
-import React from "react";
+// import React from "react";
 import Link from "next/link";
 import ConciergeStudioSection from "./ConciergeStudioSection";
 import FlyInProtocolSection from "./FlyInProtocolSection";
@@ -58,37 +58,9 @@ export default function ContactUsPage() {
                   Reach out to our team — we&apos;re here to help.
                 </p>
 
-                {/* La Medix Contact */}
-                <div className="space-y-1 text-xs text-white/90 sm:text-sm">
-                  <p>📍 La Medix Clinic — Meera Bagh, Paschim Vihar, Delhi-87</p>
-                  <p>
-                    📞 +91 88629 03624 | ✉️ lamedixclinic@gmail.com | 🌐 www.lamedix.com
-                  </p>
-                  <p>🕒 Open 7 Days a Week • 10:00 AM – 8:00 PM</p>
-                </div>
+               
 
-                <div className="flex flex-wrap items-center gap-3 pt-2">
-                  <a
-                    href="tel:+918862903624"
-                    className="inline-flex items-center gap-2 rounded-md border border-[#D6B65C] bg-[#D6B65C] px-5 py-2.5 text-xs font-bold text-[#263C32] transition hover:bg-[#00583F] hover:text-white sm:text-sm"
-                  >
-                    📞 Call Now
-                  </a>
-                  <a
-                    href="https://wa.me/918862903624"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-md border border-white/60 bg-white/10 px-5 py-2.5 text-xs font-bold text-white backdrop-blur-xs transition hover:border-[#D6B65C] hover:bg-[#00583F]/80 sm:text-sm"
-                  >
-                    💬 WhatsApp
-                  </a>
-                  <Link
-                    href="mailto:lamedixclinic@gmail.com"
-                    className="inline-flex items-center gap-2 rounded-md border border-white/60 bg-white/10 px-5 py-2.5 text-xs font-bold text-white backdrop-blur-xs transition hover:border-[#D6B65C] hover:bg-[#00583F]/80 sm:text-sm"
-                  >
-                    ✉️ Email Us
-                  </Link>
-                </div>
+               
               </div>
             </div>
           </div>
@@ -96,9 +68,6 @@ export default function ContactUsPage() {
 
         {/* ================= MULTI-CHANNEL CONCIERGE & APPOINTMENT STUDIO ================= */}
         <ConciergeStudioSection />
-
-        {/* ================= INTERNATIONAL PATIENT & DISCREET VIP FLY-IN PROTOCOL ================= */}
-        
       </main>
 
       {/* ================= EDITORIAL FOOTER ================= */}

@@ -27,7 +27,7 @@ const socialLinks = [
   },
   {
     name: "WhatsApp",
-    href: "https://wa.me/918862903624",
+    href: "https://wa.me/088826 64322",
     icon: "/icons/whatsapp.png",
     external: true,
   },
@@ -46,9 +46,9 @@ function Footer() {
           <div className="space-y-3 lg:col-span-5">
             <Link href="/" className="inline-block">
               <img
-                src="/icons/logo.jpg"
+                src="/icons/logo1.jpg"
                 alt="La Medix Logo"
-                className="h-14 w-auto rounded-md border border-[#D6B65C] bg-white object-contain"
+                className="h-14 w-auto  object-contain"
               />
             </Link>
 
@@ -126,7 +126,7 @@ function Footer() {
               </li>
               <li>
                 <a
-                  href="https://wa.me/918862903624"
+                  href="https://wa.me/088826 64322"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="transition hover:text-[#D6B65C]"

@@ -57,7 +57,7 @@ export default function HomePage() {
         </div>
 
         <Link
-  href="https://wa.me/918862903624"
+  href="https://wa.me/088826 64322"
   target="_blank"
   rel="noopener noreferrer"
   aria-label="Chat on WhatsApp"
