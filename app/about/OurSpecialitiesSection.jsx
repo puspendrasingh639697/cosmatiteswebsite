@@ -3,22 +3,23 @@ import Image from "next/image";
 
 const SPECIALITIES = [
   {
-    title: "Hair Transplant",
+    title: "Expert Consultation",
     image: "/aboutimageall/aboutimage2.png",
     alt: "Hair Transplant procedure at Cosmatites",
   },
   {
-    title: "Dimple Creation",
+    
+    title: "Hair Transplant",
     image: "/aboutimageall/aboutimage3.png",
     alt: "Dimple Creation aesthetic treatment",
   },
   {
-    title: "Skin Care",
+    title: "Dimple Creation",
     image: "/aboutimageall/aboutimage4.png",
     alt: "Skin Care facial treatment",
   },
   {
-    title: "Expert Consultation",
+    title: "Skin Care",
     image: "/aboutimageall/aboutimage5.png",
     alt: "Expert aesthetic consultation",
   },

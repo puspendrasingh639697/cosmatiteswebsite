@@ -156,12 +156,7 @@ export default function HairTransplantPage() {
                   <span aria-hidden="true">&rarr;</span>
                 </Link>
 
-                <a
-                  href="#procedures"
-                  className="inline-flex items-center justify-center rounded-md border border-white/70 bg-black/45 px-5 py-2.5 text-xs font-medium text-white transition-colors hover:border-[#D6B65C] hover:bg-[#00583F] sm:text-sm"
-                >
-                  Explore Procedures
-                </a>
+               
               </div>
             </div>
           </div>

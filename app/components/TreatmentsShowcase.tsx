@@ -70,7 +70,7 @@ export default function TreatmentsShowcase() {
 
               <div className="pt-1">
                 <Link
-                  href="/skin-treatment"
+                  href="/"
                   className="inline-flex items-center gap-2 rounded-md border border-[#D6B65C] bg-[#00583F] px-5 py-2.5 text-[12px] font-semibold text-white shadow-xs transition-colors hover:bg-[#D6B65C] hover:text-[#263C32] sm:text-[14px]"
                 >
                   <span>Explore Treatments</span>

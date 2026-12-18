@@ -148,7 +148,7 @@ export default function PatientReviewsSlider() {
 
             <p className="mt-1.5 text-xs text-[#374151]">
               Based on{" "}
-              <strong className="font-bold text-[#111827]">301 reviews</strong>
+              <strong className="font-bold text-[#111827]">440 reviews</strong>
             </p>
 
             <img

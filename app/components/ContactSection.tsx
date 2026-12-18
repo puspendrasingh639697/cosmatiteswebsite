@@ -27,7 +27,7 @@ export default function ContactSection() {
         {/* Left Side: Full Image Matched to Form Height */}
         <div className="flex h-64 w-full items-center justify-center overflow-hidden border border-[#E8DCD0] bg-white p-2 sm:h-72 lg:h-[395px] lg:w-[45%]">
           <img
-            src="/image/contactus1.jpg"
+            src="/icons/contactusimages.png"
             alt="Hair Wash & Care Steps"
             className="block h-auto max-h-full w-auto max-w-full select-none object-contain brightness-105 contrast-105"
           />
