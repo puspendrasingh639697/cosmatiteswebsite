@@ -552,13 +552,7 @@ export default function Header() {
               >
                 Appointment &rarr;
               </Link>
-              <Link
-                href="/login"
-                onClick={() => setMobileOpen(false)}
-                className="rounded-full border border-[#EBC37A]/50 px-4 py-2.5 text-center text-xs font-semibold text-white"
-              >
-                Login
-              </Link>
+             
             </div>
           </nav>
         </div>

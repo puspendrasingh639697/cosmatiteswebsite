@@ -1,109 +1,323 @@
-import React from "react";
-import FiveStepReservationEngine from "./FiveStepReservationEngine";
-import BookingFaqSection from "./BookingFaqSection";
-import Footer from "../components/Footer";
+"use client";
+
+import React, { useState } from "react";
+import Footer from '../components/Footer'
+
+const TREATMENTS = [
+  "Skin Care",
+  "Expert Consultation",
+  "Hair Transplant",
+  "Dimple Creation",
+  "Hydrafacial",
+  "Laser Hair Reduction",
+  "Acne Scar Treatment",
+  "Lip Enhancement Treatment",
+  "HIFU Treatment",
+  "PRP Hair Treatment",
+  "Rhinoplasty",
+  "Other",
+];
+
+const TIME_SLOTS = [
+  "10:30 AM",
+  "11:30 AM",
+  "12:30 PM",
+  "01:30 PM",
+  "02:30 PM",
+  "03:30 PM",
+  "04:30 PM",
+  "05:30 PM",
+  "06:30 PM",
+  "07:30 PM",
+];
+
+const INITIAL_FORM = {
+  fullName: "",
+  phone: "",
+  email: "",
+  treatment: TREATMENTS[0],
+  otherTreatment: "",
+  date: "",
+  timeSlot: "",
+  notes: "",
+};
+
+/* ---------- Inline Icons ---------- */
+const IconSparkle = ({ className = "" }) => (
+  <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
+    <path
+      d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8L12 2z"
+      fill="currentColor"
+    />
+    <path
+      d="M19 14l.9 2.6L22 17.5l-2.1.9L19 21l-.9-2.6L16 17.5l2.1-.9L19 14z"
+      fill="currentColor"
+      opacity="0.7"
+    />
+  </svg>
+);
+
+const inputClass =
+  "mt-1 w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5 text-sm text-[#1A1A1A] outline-none transition focus:border-[#143628] focus:ring-2 focus:ring-[#143628]/15";
 
 export default function AppointmentPage() {
+  const [formData, setFormData] = useState(INITIAL_FORM);
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+    setFormData((prev) => ({
+      ...prev,
+      [name]: value,
+      ...(name === "treatment" && value !== "Other"
+        ? { otherTreatment: "" }
+        : {}),
+    }));
+  };
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    setSubmitted(true);
+  };
+
+  const selectedTreatment =
+    formData.treatment === "Other"
+      ? formData.otherTreatment.trim() || "Other"
+      : formData.treatment;
+
   return (
-    <div className="min-h-screen w-full bg-[#F8F3EA] text-[#1A1A1A]">
-      <main>
-        {/* ================= APPOINTMENT HERO BANNER (/appointment) ================= */}
-        <section
-          id="sec-appointment-hero"
-          aria-labelledby="appointment-hero-heading"
-          className="relative w-full overflow-hidden bg-[#143628] py-12 text-white sm:py-16 lg:py-20"
-        >
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-10">
-              {/* Left Column: Eyebrow, Title, Subtitle & CTAs */}
-              <div className="space-y-5 lg:col-span-6">
-                <div className="inline-flex items-center gap-2 rounded-full border border-[#EBC37A]/35 bg-[#1B4332] px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-[#EBC37A]">
-                  <span aria-hidden="true">&#9783;</span>
-                  <span>PRIVATE SUITE SCHEDULER &bull; INSTANT PASS</span>
-                </div>
+  <>
+    <div className="min-h-screen w-full bg-white text-[#1A1A1A]">
+      <style>{`
+        @keyframes fadeUp {
+          0% { opacity: 0; transform: translateY(14px); }
+          100% { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes pulseGlow {
+          0%, 100% { box-shadow: 0 0 0 0 rgba(235,195,122,0.45); }
+          50% { box-shadow: 0 0 0 8px rgba(235,195,122,0); }
+        }
+        .fade-up { animation: fadeUp 0.7s ease both; }
+        .d1 { animation-delay: 0.05s; }
+        .d2 { animation-delay: 0.15s; }
+        .glow-pulse { animation: pulseGlow 2.4s ease-in-out infinite; }
+      `}</style>
 
-                <h1
-                  id="appointment-hero-heading"
-                  className="font-serif text-4xl font-bold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-[56px]"
-                >
-                  Reserve Your <span className="italic">Private</span>
-                  <br />
-                  Clinical Suite
-                </h1>
+      {/* 1. Top Image Banner Section */}
+      <section className="relative h-[300px] w-full overflow-hidden bg-[#143628] sm:h-[380px] lg:h-[430px]">
+        <img
+          src="/expertconsultation/expert14.avif"
+          alt="La Medix Clinic Appointment Banner"
+          className="absolute inset-0 h-full w-full object-cover object-center"
+        />
 
-                <p className="max-w-xl text-sm leading-relaxed text-[#F8F3EA]/85 sm:text-base">
-                  Configure your bespoke consultation or procedure slot across
-                  our private sanctuaries—complete with VISIA 3D diagnostics and
-                  zero-overlap VIP entry.
-                </p>
+        {/* Shadow / Gradient Overlay */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/55 to-black/30"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/85 to-transparent"
+        />
 
-                <div className="flex flex-wrap items-center gap-3 pt-1">
-                  <a
-                    href="#reservation-builder"
-                    className="inline-flex items-center gap-2 rounded-xl bg-[#EBC37A] px-5 py-3 text-xs font-bold text-[#143628] shadow-md transition hover:bg-[#dfb362] sm:text-sm"
-                  >
-                    <span>Begin 5-Step Reservation</span>
-                    <span aria-hidden="true">&rarr;</span>
-                  </a>
+        <div className="relative z-20 mx-auto flex h-full max-w-5xl flex-col items-center justify-center px-4 text-center sm:px-6">
+         
 
-                  <a
-                    href="#step-5-patient"
-                    className="inline-flex items-center justify-center rounded-xl border border-[#EBC37A]/35 bg-[#1B4332] px-5 py-3 text-xs font-semibold text-[#F8F3EA] transition hover:border-[#EBC37A] hover:text-[#EBC37A] sm:text-sm"
-                  >
-                    Lookup / Reschedule ID
-                  </a>
-                </div>
-              </div>
+          <h1 className="fade-up d2 mt-4 font-serif text-3xl font-bold tracking-tight text-white drop-shadow-[0_4px_16px_rgba(0,0,0,0.9)] sm:text-5xl lg:text-6xl">
+            Book Your{" "}
+            <span className="italic text-[#EBC37A] drop-shadow-[0_4px_20px_rgba(235,195,122,0.8)]">
+              Appointment
+            </span>
+          </h1>
+        </div>
+      </section>
 
-              {/* Right Column: Featured Suite Banner Image + Golden Ratio Seal Card */}
-              <div className="lg:col-span-6">
-                <div className="relative min-h-[340px] w-full overflow-hidden rounded-3xl border border-[#EBC37A]/40 bg-[#0D231A] shadow-2xl sm:min-h-[420px] lg:min-h-[450px]">
-                  <img
-                    src="/expertconsultation/expert14.avif"
-                    alt="Private clinical consultation and procedure suite at Cosmatites Clinic"
-                    className="block h-full w-full object-cover object-center"
-                    style={{ position: "absolute", inset: 0 }}
-                  />
-
-                  {/* Subtle Contrast Vignette */}
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-[#091912]/45 via-transparent to-transparent"
-                  />
-
-                  {/* Top-Left Golden-Ratio Seal Card */}
-                  <div className="relative z-10 p-4 sm:p-6">
-                    <div className="w-full max-w-sm rounded-2xl border border-[#E5D8C0] bg-[#FCFBF7]/95 p-4 text-[#1A1A1A] shadow-xl backdrop-blur-xs sm:p-5">
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#9A742E]">
-                          GOLDEN-RATIO SEAL &bull; &Phi; 1.618
-                        </span>
-                        <span className="rounded-full bg-[#143628] px-2.5 py-0.5 text-[10px] font-semibold text-[#EBC37A]">
-                          Verified
-                        </span>
-                      </div>
-
-                      <p className="mt-2 font-serif text-base font-bold leading-snug text-[#143628] sm:text-lg">
-                        ISO Class-5 Suites &bull; Same-Day VISIA 3D Diagnostics
-                        &bull; Zero-Wait VIP Entry
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+      {/* 2. White Background Form Section */}
+      <main
+        id="booking-form"
+        className="w-full bg-white px-4 py-10 sm:px-6 sm:py-14"
+      >
+        <div className="mx-auto max-w-xl rounded-md border border-[#143628]/15 bg-white p-6 shadow-[0_20px_60px_-15px_rgba(20,54,40,0.35),0_8px_24px_-8px_rgba(20,54,40,0.25)] sm:p-8">
+          <div>
+            <h2 className="font-serif text-2xl font-bold text-[#143628] sm:text-3xl">
+              Booking Details
+            </h2>
+            <p className="mt-1 text-sm text-[#1A1A1A]/70">
+              Fill your details and confirm your slot.
+            </p>
           </div>
-        </section>
 
-        {/* ================= 5-STEP PRIVATE APPOINTMENT RESERVATION ================= */}
-        <FiveStepReservationEngine />
+          {submitted ? (
+            <div className="mt-6 rounded-xl border border-[#143628]/20 bg-[#F8F3EA] p-5 shadow-[0_10px_30px_-10px_rgba(20,54,40,0.35)]">
+              <p className="font-semibold text-[#143628]">
+                Appointment request submitted
+              </p>
+              <p className="mt-1 text-sm text-[#1A1A1A]/80">
+                {formData.fullName} — {selectedTreatment} on {formData.date}{" "}
+                {formData.timeSlot ? `(${formData.timeSlot})` : ""}
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  setSubmitted(false);
+                  setFormData(INITIAL_FORM);
+                }}
+                className="mt-4 cursor-pointer rounded-lg bg-[#143628] px-4 py-2 text-sm font-semibold text-[#EBC37A] shadow-[0_8px_20px_-6px_rgba(20,54,40,0.5)] transition hover:-translate-y-0.5 hover:shadow-[0_12px_26px_-6px_rgba(20,54,40,0.65)] active:translate-y-0"
+              >
+                Book Another
+              </button>
+            </div>
+          ) : (
+            <form onSubmit={handleSubmit} className="mt-6 space-y-4">
+              <div>
+                <label className="block text-sm font-medium text-[#143628]">
+                  Full Name *
+                </label>
+                <input
+                  type="text"
+                  name="fullName"
+                  required
+                  value={formData.fullName}
+                  onChange={handleChange}
+                  placeholder="Enter your name"
+                  className={inputClass}
+                />
+              </div>
 
-        {/* ================= APPOINTMENT & CLINICAL SCHEDULING FAQ ================= */}
-        <BookingFaqSection />
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                <div>
+                  <label className="block text-sm font-medium text-[#143628]">
+                    Phone Number *
+                  </label>
+                  <input
+                    type="tel"
+                    name="phone"
+                    required
+                    value={formData.phone}
+                    onChange={handleChange}
+                    placeholder="+91 98765 43210"
+                    className={inputClass}
+                  />
+                </div>
+
+                <div>
+                  <label className="block text-sm font-medium text-[#143628]">
+                    Email
+                  </label>
+                  <input
+                    type="email"
+                    name="email"
+                    value={formData.email}
+                    onChange={handleChange}
+                    placeholder="you@example.com"
+                    className={inputClass}
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label className="block text-sm font-medium text-[#143628]">
+                  Treatment *
+                </label>
+                <select
+                  name="treatment"
+                  value={formData.treatment}
+                  onChange={handleChange}
+                  className={inputClass}
+                >
+                  {TREATMENTS.map((item) => (
+                    <option key={item} value={item}>
+                      {item}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              {formData.treatment === "Other" && (
+                <div>
+                  <label className="block text-sm font-medium text-[#143628]">
+                    Specify Treatment *
+                  </label>
+                  <input
+                    type="text"
+                    name="otherTreatment"
+                    required
+                    value={formData.otherTreatment}
+                    onChange={handleChange}
+                    placeholder="Enter treatment name"
+                    className={inputClass}
+                  />
+                </div>
+              )}
+
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                <div>
+                  <label className="block text-sm font-medium text-[#143628]">
+                    Select Date *
+                  </label>
+                  <input
+                    type="date"
+                    name="date"
+                    required
+                    value={formData.date}
+                    onChange={handleChange}
+                    className={inputClass}
+                  />
+                </div>
+
+                <div>
+                  <label className="block text-sm font-medium text-[#143628]">
+                    Available On *
+                  </label>
+                  <select
+                    name="timeSlot"
+                    required
+                    value={formData.timeSlot}
+                    onChange={handleChange}
+                    className={inputClass}
+                  >
+                    <option value="" disabled>
+                      Available On
+                    </option>
+                    {TIME_SLOTS.map((slot) => (
+                      <option key={slot} value={slot}>
+                        {slot}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label className="block text-sm font-medium text-[#143628]">
+                  Message
+                </label>
+                <textarea
+                  name="notes"
+                  rows={3}
+                  value={formData.notes}
+                  onChange={handleChange}
+                  placeholder="Describe your requirement"
+                  className={inputClass}
+                />
+              </div>
+
+              <button
+                type="submit"
+                className="mt-2 w-full cursor-pointer rounded-xl bg-[#143628] px-5 py-3 text-sm font-bold text-[#EBC37A] shadow-[0_12px_30px_-8px_rgba(20,54,40,0.65)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#1b4332] hover:shadow-[0_18px_40px_-8px_rgba(20,54,40,0.8)] active:translate-y-0 active:scale-[0.99]"
+              >
+                Confirm Appointment
+              </button>
+            </form>
+          )}
+        </div>
       </main>
-
-      {/* ================= APPOINTMENT SUITE FOOTER ================= */}
-      <Footer/>
+      
     </div>
+
+    <Footer/>
+  
+  </>
   );
 }
