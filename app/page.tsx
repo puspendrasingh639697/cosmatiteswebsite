@@ -208,19 +208,19 @@ export default function HomePage() {
           </div>
         </div>
 
-        <Link
-          href="https://wa.me/088826 64322"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Chat on WhatsApp"
-          className="fixed right-6 bottom-6 z-40 flex h-12 w-12 items-center justify-center overflow-hidden rounded-full bg-[#25D366] shadow-lg transition-transform hover:scale-105"
-        >
-          <img
-            src="/icons/whatsapp.png"
-            alt="WhatsApp"
-            className="h-7 w-7 object-contain"
-          />
-        </Link>
+      <a
+  href="https://wa.me/918862903624"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Chat on WhatsApp"
+  className="fixed right-6 bottom-6 z-40 flex h-12 w-12 items-center justify-center overflow-hidden rounded-full bg-[#25D366] shadow-lg transition-transform hover:scale-105"
+>
+  <img
+    src="/icons/whatsapp.png"
+    alt="WhatsApp"
+    className="h-7 w-7 object-contain"
+  />
+</a>
       </section>
 
       <AboutPhysician />
