@@ -3,7 +3,7 @@ import Link from "next/link";
 const socialLinks = [
   {
     name: "Facebook",
-    href: "#sec-footer",
+    href: "https://www.facebook.com/profile.php?id=61566592543631",
     icon: "/icons/facebook.png",
     external: false,
   },
@@ -19,12 +19,7 @@ const socialLinks = [
     icon: "/icons/linkedin.png",
     external: false,
   },
-  {
-    name: "Twitter",
-    href: "#sec-footer",
-    icon: "/icons/twitter.png",
-    external: false,
-  },
+
   {
     name: "WhatsApp",
     href: "https://wa.me/088826 64322",

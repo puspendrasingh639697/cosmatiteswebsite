@@ -1,27 +1,31 @@
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 
 const SPECIALITIES = [
   {
     title: "Expert Consultation",
-    image: "/aboutimageall/aboutimage2.png",
-    alt: "Hair Transplant procedure at Cosmatites",
+    image: "/skincare/expert.png",
+    alt: "Expert aesthetic consultation at La Medix",
+    href: "/contact-us",
   },
   {
-    
     title: "Hair Transplant",
-    image: "/aboutimageall/aboutimage3.png",
-    alt: "Dimple Creation aesthetic treatment",
+    image: "/skincare/hairtransplant.png",
+    alt: "Hair Transplant procedure at La Medix",
+    href: "/hair-transplant",
   },
   {
     title: "Dimple Creation",
-    image: "/aboutimageall/aboutimage4.png",
-    alt: "Skin Care facial treatment",
+    image: "/skincare/dimpleeation.png",
+    alt: "Dimple Creation aesthetic treatment at La Medix",
+    href: "/dimple-creation",
   },
   {
     title: "Skin Care",
-    image: "/aboutimageall/aboutimage5.png",
-    alt: "Expert aesthetic consultation",
+    image: "/skincare/skins8.png",
+    alt: "Skin Care facial treatment at La Medix",
+    href: "/skin-care",
   },
 ];
 
@@ -30,7 +34,7 @@ export default function OurSpecialitiesSection() {
     <section
       id="sec-specialities"
       aria-labelledby="specialities-heading"
-      className="w-full  py-12 sm:py-16"
+      className="w-full py-12 sm:py-16"
     >
       <div className="mx-auto max-w-8xl px-4 sm:px-6 lg:px-8">
         {/* Centered Decorative Divider Heading */}
@@ -41,7 +45,7 @@ export default function OurSpecialitiesSection() {
           />
           <h2
             id="specialities-heading"
-            className="text-center  text-2xl font-bold tracking-tight text-[#143628] sm:text-3xl"
+            className="text-center text-2xl font-bold tracking-tight text-[#143628] sm:text-3xl"
           >
             Our Specialities
           </h2>
@@ -51,12 +55,13 @@ export default function OurSpecialitiesSection() {
           />
         </div>
 
-        {/* 4 Speciality Cards */}
+        {/* 4 Interactive Speciality Cards */}
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {SPECIALITIES.map((item) => (
-            <div
+            <Link
               key={item.title}
-              className="group overflow-hidden rounded-sm bg-[#00583F] shadow-xs transition-transform duration-200 hover:-translate-y-1"
+              href={item.href}
+              className="group block overflow-hidden rounded-sm  bg-[#00583F] shadow-xs transition-all duration-200 hover:-translate-y-1  focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D6B65C] active:scale-[0.98]"
             >
               <div className="relative h-56 w-full overflow-hidden bg-[#EAE2D3]">
                 <Image
@@ -67,12 +72,13 @@ export default function OurSpecialitiesSection() {
                   className="object-cover object-center transition-transform duration-300 group-hover:scale-105"
                 />
               </div>
-              <div className="px-4 py-4 text-center">
+
+              <div className="bg-[#00583F] px-2 py-2 text-center transition-colors duration-200 group-hover:bg-[#004632]">
                 <h3 className="font-sans text-sm font-semibold text-white sm:text-base">
                   {item.title}
                 </h3>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
       </div>

@@ -2,24 +2,67 @@
 
 import React, { useState } from "react";
 
+const GOOGLE_SHEETS_WEB_APP_URL =
+  "https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec";
+
 export default function ConciergeStudioSection() {
   const [fullName, setFullName] = useState("");
   const [phone, setPhone] = useState("");
   const [email, setEmail] = useState("");
-  const [location, setLocation] = useState(
-    "Sunder Vihar, 14/468, opp. Meera Bagh, Block 14, Sunder Vihar, Paschim Vihar, Delhi, 110087"
-  );
+  const [location, setLocation] = useState("");
   const [treatment, setTreatment] = useState("General Inquiry");
   const [preferredDate, setPreferredDate] = useState("");
   const [timeWindow, setTimeWindow] = useState("10:30 AM – 12:30 PM");
   const [notes, setNotes] = useState("");
-  const [discreetEntry, setDiscreetEntry] = useState(true);
+  const [discreetEntry, setDiscreetEntry] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [errorMsg, setErrorMsg] = useState("");
 
-  function handleSubmit(e) {
+  async function handleSubmit(e) {
     e.preventDefault();
     if (!fullName.trim() || !phone.trim() || !email.trim()) return;
-    setSubmitted(true);
+
+    setSubmitting(true);
+    setSubmitted(false);
+    setErrorMsg("");
+
+    const payload = {
+      fullName: fullName.trim(),
+      phone: phone.trim(),
+      email: email.trim(),
+      location: location.trim(),
+      treatment,
+      preferredDate,
+      timeWindow,
+      notes: notes.trim(),
+      discreetEntry,
+      source: "lamedix.in/contact-us",
+    };
+
+    try {
+      await fetch(GOOGLE_SHEETS_WEB_APP_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+
+      setSubmitted(true);
+      setPhone("");
+      setEmail("");
+      setLocation("");
+      setTreatment("General Inquiry");
+      setPreferredDate("");
+      setTimeWindow("10:30 AM – 12:30 PM");
+      setNotes("");
+      setDiscreetEntry(false);
+    } catch (err) {
+      console.error("Consultation submit failed:", err);
+      setErrorMsg("Submission failed. Please try again.");
+    } finally {
+      setSubmitting(false);
+    }
   }
 
   return (
@@ -32,7 +75,7 @@ export default function ConciergeStudioSection() {
           Fill in your details and our team will get back to you shortly.
         </p>
 
-        <form onSubmit={handleSubmit} className="mt-6 space-y-4">
+        <form onSubmit={handleSubmit} autoComplete="off" className="mt-6 space-y-4">
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <div>
               <label className="mb-1.5 block text-xs font-semibold text-black">
@@ -40,14 +83,16 @@ export default function ConciergeStudioSection() {
               </label>
               <input
                 type="text"
+                name="fname_field"
+                autoComplete="new-password"
                 required
                 value={fullName}
                 onChange={(e) => {
                   setFullName(e.target.value);
                   setSubmitted(false);
+                  setErrorMsg("");
                 }}
-                placeholder="Enter your full name"
-                className="w-full rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] px-4 py-2.5 text-sm text-black placeholder-black/50 focus:border-[#00583F] focus:outline-none"
+                className="w-full rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] px-4 py-2.5 text-sm text-black focus:border-[#00583F] focus:outline-none"
               />
             </div>
             <div>
@@ -56,14 +101,16 @@ export default function ConciergeStudioSection() {
               </label>
               <input
                 type="tel"
+                name="tel_field"
+                autoComplete="new-password"
                 required
                 value={phone}
                 onChange={(e) => {
                   setPhone(e.target.value);
                   setSubmitted(false);
+                  setErrorMsg("");
                 }}
-                placeholder="088826 64322"
-                className="w-full rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] px-4 py-2.5 text-sm text-black placeholder-black/50 focus:border-[#00583F] focus:outline-none"
+                className="w-full rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] px-4 py-2.5 text-sm text-black focus:border-[#00583F] focus:outline-none"
               />
             </div>
           </div>
@@ -75,14 +122,16 @@ export default function ConciergeStudioSection() {
               </label>
               <input
                 type="email"
+                name="mail_field"
+                autoComplete="new-password"
                 required
                 value={email}
                 onChange={(e) => {
                   setEmail(e.target.value);
                   setSubmitted(false);
+                  setErrorMsg("");
                 }}
-                placeholder="you@example.com"
-                className="w-full rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] px-4 py-2.5 text-sm text-black placeholder-black/50 focus:border-[#00583F] focus:outline-none"
+                className="w-full rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] px-4 py-2.5 text-sm text-black focus:border-[#00583F] focus:outline-none"
               />
             </div>
             <div>
@@ -91,6 +140,8 @@ export default function ConciergeStudioSection() {
               </label>
               <input
                 type="text"
+                name="area_field"
+                autoComplete="new-password"
                 value={location}
                 onChange={(e) => setLocation(e.target.value)}
                 className="w-full rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] px-4 py-2.5 text-sm text-black focus:border-[#00583F] focus:outline-none"
@@ -122,6 +173,7 @@ export default function ConciergeStudioSection() {
               </label>
               <input
                 type="date"
+                autoComplete="off"
                 value={preferredDate}
                 onChange={(e) => setPreferredDate(e.target.value)}
                 className="w-full rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] px-4 py-2.5 text-sm text-black focus:border-[#00583F] focus:outline-none"
@@ -152,10 +204,10 @@ export default function ConciergeStudioSection() {
             </label>
             <textarea
               rows={3}
+              autoComplete="off"
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
-              placeholder="Share your concerns or questions..."
-              className="w-full rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] px-4 py-2.5 text-sm text-black placeholder-black/50 focus:border-[#00583F] focus:outline-none"
+              className="w-full rounded-xl border border-[#E8DCD0] bg-[#F8F5EF] px-4 py-2.5 text-sm text-black focus:border-[#00583F] focus:outline-none"
             />
           </div>
 
@@ -173,10 +225,17 @@ export default function ConciergeStudioSection() {
 
           <button
             type="submit"
-            className="w-full cursor-pointer rounded-lg border border-[#D6B65C] bg-[#00583F] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#D6B65C] hover:text-[#263C32]"
+            disabled={submitting}
+            className="w-full cursor-pointer rounded-lg border border-[#D6B65C] bg-[#00583F] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#D6B65C] hover:text-[#263C32] disabled:cursor-not-allowed disabled:opacity-60"
           >
-            Submit Request
+            {submitting ? "Submitting..." : "Submit Request"}
           </button>
+
+          {errorMsg && (
+            <p className="rounded-lg border border-red-300 bg-red-50 px-4 py-3 text-center text-sm font-semibold text-red-700">
+              {errorMsg}
+            </p>
+          )}
 
           {submitted && (
             <p className="rounded-lg border border-[#00583F]/25 bg-[#F8F5EF] px-4 py-3 text-center text-sm font-semibold text-[#00583F]">
