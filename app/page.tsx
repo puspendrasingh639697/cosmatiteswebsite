@@ -188,13 +188,7 @@ export default function HomePage() {
                 </span>
               </h1>
 
-              <p className="max-w-md text-xs leading-relaxed text-white sm:max-w-lg sm:text-sm lg:text-base">
-                Discover advanced aesthetic and cosmetic treatments designed to
-                enhance your natural beauty. From expert hair transplant
-                procedures and aesthetic dimple creation to advanced skin care
-                treatments, we offer personalized solutions tailored to your
-                unique needs
-              </p>
+             
 
               <div className="flex flex-wrap items-center gap-3 pt-1">
                 <Link

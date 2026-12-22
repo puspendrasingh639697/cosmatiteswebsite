@@ -55,7 +55,7 @@ function Footer() {
               </li>
               <li>
                 <Link
-                  href="/about-us"
+                  href="/about"
                   className="transition hover:text-[#D6B65C]"
                 >
                   About Us
@@ -63,7 +63,7 @@ function Footer() {
               </li>
               <li>
                 <Link
-                  href="/skin-treatment"
+                  href="/skin-care"
                   className="transition hover:text-[#D6B65C]"
                 >
                   Skin Care
@@ -86,7 +86,7 @@ function Footer() {
             <ul className="space-y-1.5 text-xs text-white/80">
               <li>
                 <Link
-                  href="/hair-treatment"
+                  href="/hair-transplant"
                   className="transition hover:text-[#D6B65C]"
                 >
                   Hair Transplant
@@ -102,7 +102,7 @@ function Footer() {
               </li>
               <li>
                 <Link
-                  href="/skin-treatment"
+                  href="/"
                   className="transition hover:text-[#D6B65C]"
                 >
                   Aesthetic Treatments
@@ -110,7 +110,7 @@ function Footer() {
               </li>
               <li>
                 <a
-                  href="https://wa.me/088826 64322"
+                  href="/contact-us"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="transition hover:text-[#D6B65C]"
