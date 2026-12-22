@@ -7,19 +7,8 @@ const socialLinks = [
     icon: "/icons/facebook.png",
     external: false,
   },
-  {
-    name: "Instagram",
-    href: "#sec-footer",
-    icon: "/icons/instagram.png",
-    external: false,
-  },
-  {
-    name: "LinkedIn",
-    href: "#sec-footer",
-    icon: "/icons/linkedin.png",
-    external: false,
-  },
-
+ 
+  
   {
     name: "WhatsApp",
     href: "https://wa.me/088826 64322",
