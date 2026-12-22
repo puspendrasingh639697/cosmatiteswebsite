@@ -11,7 +11,7 @@ const socialLinks = [
   
   {
     name: "WhatsApp",
-    href: "https://wa.me/088826 64322",
+    href: "https://wa.me/918862903624",
     icon: "/icons/whatsapp.png",
     external: true,
   },
